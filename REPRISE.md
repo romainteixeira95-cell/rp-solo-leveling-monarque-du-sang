@@ -4,7 +4,13 @@
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
-**Personnalité de Vlad** — Charismatique, arrogant, calme et réfléchi, séducteur, cruel et impitoyable quand sa colère est provoquée, hédoniste. Père aimant et démonstratif. Prochain point de préparation — raison de son absence dans la guerre des Monarques.
+**Personnalité de Vlad** — Charismatique, arrogant, calme et réfléchi, séducteur, cruel et impitoyable quand sa colère est provoquée, hédoniste. Père aimant et démonstratif.
+
+Lassé par des millénaires de guerre, Vlad a choisi la neutralité et retiré son peuple du conflit pour développer sa civilisation. La naissance de ses derniers enfants a renforcé sa volonté de privilégier leur sécurité et leur éducation.
+
+Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. Un portail rouge ouvrira un passage vers cette dimension. La date, la destination et le mécanisme de cette ouverture restent à définir. Aucun franchissement ni disparition définitive du sceau ne sont acquis.
+
+Prochain point de préparation — motif du scellement par les Dirigeants.
 
 Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la validation de la préparation et le signal explicite du joueur avant toute narration.
 

@@ -53,3 +53,9 @@ Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de nai
 **Particularités physiques de Vlad** — Choix 1-2-5-7. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. La chevalière du portrait n’a pas été sélectionnée.
 
 **Personnalité hors du cercle familial** — Choix 1-2-3-5-6-8. Charismatique, arrogant, calme et réfléchi, séducteur, cruel et impitoyable quand sa colère est provoquée, hédoniste. Père aimant et démonstratif auprès de ses treize enfants.
+
+**Retrait de la guerre** — Choix 1-2-3 et précision libre du joueur « la dimension dans laquelle il vit avec les autres vampires et sceller par les dirigeants et s'ouvrira par un portail rouge ».
+
+Lassé par des millénaires de guerre, Vlad a choisi la neutralité et retiré son peuple du conflit pour développer sa civilisation. La naissance de ses derniers enfants a renforcé sa volonté de privilégier leur sécurité et leur éducation.
+
+Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. Un portail rouge ouvrira un passage vers cette dimension. La date, la destination et le mécanisme de cette ouverture restent à définir. Aucun franchissement ni disparition définitive du sceau ne sont acquis.

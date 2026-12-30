@@ -18,3 +18,9 @@ La Cour royale écarlate rassemble gouvernement, noblesse, armée et société c
 ## Famille
 
 Les [treize enfants](PERSONNAGES/README.md) reconnaissent le roi comme leur père. Il leur témoigne ouvertement son affection. Leur appartenance à la famille royale ne leur attribue automatiquement ni province, ni légion, ni siège au conseil. Les responsabilités individuelles sont celles des fiches validées. La loyauté absolue collective reste non établie.
+
+## Dimension vampirique
+
+Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. Un portail rouge ouvrira un passage vers cette dimension. La date, la destination et le mécanisme de cette ouverture restent à définir. Aucun franchissement ni disparition définitive du sceau ne sont acquis.
+
+Le retrait du conflit est une décision de Vlad. Le motif des Dirigeants et la chronologie précise du scellement restent ouverts.
