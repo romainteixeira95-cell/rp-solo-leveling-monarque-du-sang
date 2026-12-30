@@ -156,3 +156,9 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - LIX · 1 — Même vitesse du temps sur Terre et à Varden.
 - LX · 1-2 — Nuit éternelle, une lune blanche et une écarlate.
 - LXI · 1-2-3 — Forêts ancestrales, lacs et rivières cristallins, montagnes enneigées.
+
+- LXII · 8 — Forêt des Âmes perdues.
+- LXIII · Six espèces sauvages retenues, dragons et griffons exclus.
+- LXIV · 7 — Répartition des rangs déléguée au MJ, consignée dans [la fiche du royaume](ROYAUME.md).
+- LXV · 9 — Aucun compagnon animal personnel pour Vlad.
+- LXVI · 1 — Civilisation médiévale fantastique, épées, armures, chevaux et artisanat traditionnel.

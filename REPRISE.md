@@ -14,7 +14,7 @@ Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. 
 
 Vlad ignorait l’opération au moment du scellement. Vlad a découvert le sceau par la suite. Cette découverte l’a laissé indifférent, car l’isolement convenait à la vie tranquille qu’il souhaitait mener avec ses enfants et son peuple. Sa capacité à rompre le sceau et ses connaissances sur les responsables et leurs motivations restent à établir.
 
-Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliera une forêt à plusieurs kilomètres d’Aureval au cœur de Séoul.
+Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliera la forêt des Âmes perdues, à plusieurs kilomètres d’Aureval, au cœur de Séoul.
 
 Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine. Dans la famille de Vlad, les crocs sont non rétractables, les oreilles légèrement pointues et les ongles peuvent se transformer en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 
@@ -26,11 +26,11 @@ Vesperis est un château monumental doté de nombreuses tours, de fortifications
 
 Varden compte **12 000 000 d’habitants** dont 10 millions de vampires et 2 millions de membres des quatre peuples vassaux. [Population et armée](ROYAUME.md) — Sept corps validés, quatre unités proposées.
 
-Onzième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Armées autonomes spécialisées de 600 000 militaires au total. Les [quatre dirigeants de rang S supérieur](PERSONNAGES/IMAGES/Varden-Dirigeants-vassaux.png) sont validés. Fenrik mesure 2,12 m en humain et 2,50 m en loup-garou.
+Douzième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Armées autonomes spécialisées de 600 000 militaires au total. Les [quatre dirigeants de rang S supérieur](PERSONNAGES/IMAGES/Varden-Dirigeants-vassaux.png) sont validés. Fenrik mesure 2,12 m en humain et 2,50 m en loup-garou.
 
 Vlad a été créé en même temps que les autres Monarques. Depuis la création de ses enfants, il s’est progressivement détaché de leurs guerres. Il n’a jamais tenté de briser le sceau et ignore s’il en est capable. Les responsables du sceau et leurs motivations lui sont indifférents. Capacités assimilées validées dans la fiche de Vlad. Étapes 44 à 46 · Combinaison 1-2-7-6, bipède, 3 m, neuf capacités validées. Étape 47 · Vlad peut déployer ses six ailes seules en conservant son apparence humaine de 1,90 m. [Forme validée pour le moment](PERSONNAGES/IMAGES/Vlad-bestial.png).
 
-Étapes 48 à 51 · Dracul, immense faux forgée dans le sang de Vlad et liée à son âme. Six pouvoirs consignés dans sa fiche. Étapes 52 à 55 · [Modèle 1, Rubis](PERSONNAGES/IMAGES/Dracul-propositions.png), 2 m. Vlad comprend et parle toutes les langues. Alimentation déjà établie, sang de toute origine chaque semaine. Étapes 57 à 61 consignées. Prochaine étape de préparation — nom de la forêt du portail.
+Étapes 48 à 51 · Dracul, immense faux forgée dans le sang de Vlad et liée à son âme. Six pouvoirs consignés dans sa fiche. Étapes 52 à 55 · [Modèle 1, Rubis](PERSONNAGES/IMAGES/Dracul-propositions.png), 2 m. Vlad comprend et parle toutes les langues. Alimentation déjà établie, sang de toute origine chaque semaine. Étapes 57 à 61 consignées. Étapes 62 à 66 · Forêt des Âmes perdues, [six espèces sauvages et leurs rangs](ROYAUME.md), aucun dragon ni griffon, aucun compagnon animal personnel pour Vlad. Varden est une civilisation médiévale fantastique. Étape 67 · Transmission des nouvelles dans le royaume.
 
 ## Ouverture prévue, encore à jouer
 

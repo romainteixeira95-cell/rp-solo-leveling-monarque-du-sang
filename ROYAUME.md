@@ -1,12 +1,29 @@
 # Varden · Royaume des vampires
 
-Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliera une forêt à plusieurs kilomètres d’Aureval au cœur de Séoul.
+Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliera la forêt des Âmes perdues, à plusieurs kilomètres d’Aureval, au cœur de Séoul.
 
 Le temps s’écoule au même rythme que sur Terre. La nuit est permanente sous deux lunes, une blanche et une écarlate. Varden abrite des forêts ancestrales aux arbres gigantesques, des lacs et des rivières aux eaux cristallines ainsi que des montagnes enneigées.
 
 Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux reflètent la lumière des deux lunes.
 
 Vesperis est un château monumental doté de nombreuses tours, de fortifications, de cours intérieures et de quartiers militaires. Vlad et ses treize enfants y résident habituellement. Chaque enfant dispose de ses propres appartements. Le MJ gère les occupations, les déplacements et les initiatives de chaque enfant selon sa personnalité, ses responsabilités et ses loisirs.
+
+## Vie quotidienne
+
+Varden est une civilisation médiévale fantastique. Les habitants utilisent des épées et des armures, se déplacent à cheval et pratiquent un artisanat traditionnel.
+
+## Faune sauvage
+
+Aucun dragon ni griffon à Varden. Les spécimens ancestraux sont particulièrement rares. Les rangs sont des repères pour le MJ.
+
+| Espèce | Habitat principal | Rang ordinaire | Rang ancestral |
+|---|---|---|---|
+| Cerf spectral | Forêts et clairières | E à C | B |
+| Chauve-souris géante | Grottes et montagnes | D à B | A |
+| Loup sanguinaire | Forêts ancestrales | C à B | S |
+| Araignée géante | Profondeurs forestières | C à A | S |
+| Ours démoniaque | Forêts et montagnes | B à A | S |
+| Serpent titanesque | Lacs et rivières | A à S | S supérieur |
 
 ## Population
 
