@@ -1,4 +1,4 @@
-# Reprise active · Préparation
+# Reprise active · Préparation terminée, RP en pause
 
 30 décembre 2026 · Aucune scène jouée. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
@@ -40,11 +40,11 @@ Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes
 
 Personne à Varden ne remarque l’ouverture du portail. Des goules seront les premières à découvrir les chasseurs de la guilde des Chasseurs menés par Choi Jong-In dans la forêt. Les réactions et l’issue de la rencontre sont laissées au MJ. Vlad ignore leur présence au départ.
 
-Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la validation de la préparation et le signal explicite du joueur avant toute narration.
+Étape 81 · La préparation de [Vlad](PERSONNAGES/FICHES/P000.md) et du royaume est terminée. Aucun chapitre commencé. Attendre le signal explicite du joueur avant toute narration. Les propositions non retenues restent hors du récit. Ne pas relancer le questionnaire de création sans demande.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 0/5 | 5 réponses restantes |
+| Sauvegarde périodique | 1/5 | 4 réponses restantes |
 | Double contrôle indépendant | 0/10 | 10e scène |
 | Audit général | 0/50 | 50e scène |
 
