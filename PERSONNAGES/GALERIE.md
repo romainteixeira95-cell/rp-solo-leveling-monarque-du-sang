@@ -11,6 +11,25 @@ Coiffure n° 3 validée. Visage n° 1 validé, Le Séraphin. Rattacher chaque im
 | P000 | [Planche 3 · HRP](IMAGES/Vlad-coiffures-7-9.png) | 🔴 Écartée | Vlad, forme humaine, cheveux noir de jais | Coupe 3 retenue |
 | P000 | [Visages 1 à 3](IMAGES/Vlad-visages-1-3.png) | 🟢 Visage 1 uniquement | Vlad, coupe 3 | Le Séraphin, portrait de gauche. Visages 2 et 3 écartés. |
 | P000 | [Visages 4 à 6](IMAGES/Vlad-visages-4-6.png) | 🔴 Écartée | Vlad, coupe 3 | Visage 1 retenu |
+| P000 | [Iris 1 à 3](IMAGES/Vlad-iris-1-3.png) | 🟡 Proposition | Vlad, Le Séraphin, coupe 3 | HRP, choix en attente |
+| P000 | [Iris 4 à 6](IMAGES/Vlad-iris-4-6.png) | 🟡 Proposition | Vlad, Le Séraphin, coupe 3 | HRP, choix en attente |
+| P000 | [Iris 7 à 9](IMAGES/Vlad-iris-7-9.png) | 🟡 Proposition | Vlad, Le Séraphin, coupe 3 | HRP, choix en attente |
+
+## Vlad · Essais de couleur des yeux
+
+Variante 9, œil droit de Vlad rubis, œil gauche doré. Aucune couleur validée.
+
+### 1. Rouge sang · 2. Rouge rubis · 3. Rouge bordeaux
+
+![1. Rouge sang · 2. Rouge rubis · 3. Rouge bordeaux](IMAGES/Vlad-iris-1-3.png)
+
+### 4. Doré · 5. Bleu glacial · 6. Violet améthyste
+
+![4. Doré · 5. Bleu glacial · 6. Violet améthyste](IMAGES/Vlad-iris-4-6.png)
+
+### 7. Noir abyssal · 8. Rouge cerclé d’or · 9. Hétérochromie rubis et or
+
+![7. Noir abyssal · 8. Rouge cerclé d’or · 9. Hétérochromie rubis et or](IMAGES/Vlad-iris-7-9.png)
 
 ## Vlad · Visage officiel et variantes archivées
 
