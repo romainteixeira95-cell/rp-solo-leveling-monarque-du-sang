@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 1 · Sous les deux lunes** · Trois ans avant le double donjon.
+**Chapitre 3 · Trois petits coups** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -17,3 +17,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 À la clôture de la préparation, le registre compte 19 fiches dont Vlad, ses treize enfants, les quatre dirigeants vassaux et Choi Jong-In. Les fiches sont numérotées pour que leur historique reste identifiable en cas de changement de nom.
 
 [Portrait collectif des treize enfants de Vlad](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) · Proposition visuelle
+
+
+[Chapitres 1 à 3](CHAPITRES/001-003.md) · [Portrait de famille](PERSONNAGES/IMAGES/Vlad-et-les-treize.png)

@@ -22,6 +22,10 @@
 | P015 | [Gorgath](FICHES/P015.md) | Seigneur des Gargouilles | 9 200 / à établir | Validé |
 | P016 | [Nyssara](FICHES/P016.md) | Reine des Spectres | 7 600 / à établir | Validé |
 | P017 | [Morgrath](FICHES/P017.md) | Roi des Goules | 3 900 / à établir | Validé |
-| P018 | [Choi Jong-In](FICHES/P018.md) | Chef de la guilde des Chasseurs | À établir | Expédition prévue |
+| P018 | [Choi Jong-In](FICHES/P018.md) | Chef de la guilde des Chasseurs | À établir | En forêt |
+| P019 | [Première goule](FICHES/P019.md) | Goule de Varden | Inconnu | Chapitre 2 |
+| P020 | [Deuxième goule](FICHES/P020.md) | Goule de Varden | Inconnu | Chapitre 2 |
+| P021 | [Troisième goule](FICHES/P021.md) | Goule de Varden | Inconnu | Chapitre 2 |
+| P022 | [Araignée au billet](FICHES/P022.md) | Créature | Inconnu | Chapitre 3 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P019.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P023.

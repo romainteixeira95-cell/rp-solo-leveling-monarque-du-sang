@@ -148,3 +148,10 @@ Griffes recourbées, fourrure épaisse et crocs découverts. [Essai avant correc
 Modèle 1, Rubis, validé. Dracul mesure 2 m. Les légendes désignent les motifs.
 
 ![Rubis, Couronne, Noctule et Éclipse](IMAGES/Dracul-propositions.png)
+
+
+## Vlad et ses treize enfants
+
+🟡 Portrait de famille hors récit, proposé entre les chapitres 2 et 3. Les fiches priment pour les tailles, les iris, les canines et les ongles courts pointus. Les tenues de cérémonie ne remplacent pas les tenues en cours.
+
+![Vlad et ses treize enfants](IMAGES/Vlad-et-les-treize.png)

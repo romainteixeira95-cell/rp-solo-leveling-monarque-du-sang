@@ -1,6 +1,6 @@
-# Reprise active · Chapitre 1 · Sous les deux lunes
+# Reprise active · Chapitre 3 · Trois petits coups
 
-30 décembre 2026 · Jour 1, première scène jouée. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
+30 décembre 2026 · Jour 1, trois scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -34,21 +34,15 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 1 · État actuel
+## Chapitre 3 · État actuel
 
-À Vesperis, Vlad est assis sur la rambarde du balcon de sa chambre. Il admire le ciel, pensif, en buvant un verre. Pieds nus, il porte une chemise blanche entrouverte et un pantalon noir. La boisson et l’heure restent libres.
-
-Lilith, en chemise de nuit blanche avec son coussin, demande une histoire sur le soleil et tend les bras. Sa dernière réplique est « Papa ? Tu m’écoutes ? ». Vlad n’a pas encore répondu. Aucun choix joué. Menu proposé dans l’ordre — la prendre sur ses genoux, la taquiner sur cette histoire, décrire un lever de soleil, lui demander si elle aimerait le voir, proposer de dormir avec lui, action libre.
-
-Hors de la connaissance de Vlad et de Lilith, le portail a été ouvert sans être repéré à Varden. Choi Jong-In et son groupe sont entrés dans la forêt des Âmes perdues. Choi a ordonné de rester groupés et remarqué les deux lunes. Les goules ne les ont pas encore découverts. Aucun contact.
-
-[Illustrations des trois lieux](ROYAUME.md#galerie-des-lieux--chapitre-1) demandées hors narration. Aucune avance du temps.
+[Chapitres 1 à 3](CHAPITRES/001-003.md). Vlad pieds nus, chemise blanche entrouverte et pantalon noir, assis sur la rambarde. Lilith en chemise de nuit avec son coussin sur ses genoux. Elle vient de raconter le projet de Nero. Une araignée rouge portant un billet attend au seuil de la chambre. Aucune réponse jouée. Choi ignore l’identité des trois goules qui observent son groupe. Au palais, aucun des deux personnages ne sait ce qui se passe en forêt. Le portrait familial est hors récit.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 3/5 | 2 réponses restantes |
-| Double contrôle indépendant | 1/10 | 10e scène |
-| Audit général | 1/50 | 50e scène |
+| Sauvegarde périodique | 0/5 | 5 réponses restantes |
+| Double contrôle indépendant | 3/10 | 10e scène |
+| Audit général | 3/50 | 50e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 
