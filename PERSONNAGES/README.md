@@ -27,5 +27,6 @@
 | P020 | [Deuxième goule](FICHES/P020.md) | Goule de Varden | Inconnu | Chapitre 2 |
 | P021 | [Troisième goule](FICHES/P021.md) | Goule de Varden | Inconnu | Chapitre 2 |
 | P022 | [Araignée au billet](FICHES/P022.md) | Créature | Inconnu | Chapitre 3 |
+| P023 | [Araignée du bureau d’Alaric](FICHES/P023.md) | Créature sanguine | Inconnu | Chapitre 4 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P023.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P024.

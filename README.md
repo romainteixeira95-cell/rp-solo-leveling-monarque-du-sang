@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 3 · Trois petits coups** · Trois ans avant le double donjon.
+**Chapitre 8 · Un jour en Transylvanie** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -20,3 +20,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [Chapitres 1 à 3](CHAPITRES/001-003.md) · [Portrait de famille](PERSONNAGES/IMAGES/Vlad-et-les-treize.png)
+
+
+[Chapitres 4 à 8](CHAPITRES/004-008.md)

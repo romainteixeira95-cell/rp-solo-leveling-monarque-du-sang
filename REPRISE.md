@@ -1,6 +1,6 @@
 # Reprise active · Chapitre 3 · Trois petits coups
 
-30 décembre 2026 · Jour 1, trois scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
+30 décembre 2026 · Jour 1, huit scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -34,15 +34,21 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 3 · État actuel
+## Chapitre 8 · État actuel
 
-[Chapitres 1 à 3](CHAPITRES/001-003.md). Vlad pieds nus, chemise blanche entrouverte et pantalon noir, assis sur la rambarde. Lilith en chemise de nuit avec son coussin sur ses genoux. Elle vient de raconter le projet de Nero. Une araignée rouge portant un billet attend au seuil de la chambre. Aucune réponse jouée. Choi ignore l’identité des trois goules qui observent son groupe. Au palais, aucun des deux personnages ne sait ce qui se passe en forêt. Le portrait familial est hors récit.
+[Chapitres 4 à 8](CHAPITRES/004-008.md)
+
+Jour 1, heure indéterminée. Dans les appartements de Nero à Vesperis, Vlad tient Lilith en chemise de nuit. Alaric a ôté sa cape, Nero et Noé sont présents. Les deux sphères de sang représentent la Terre et le Soleil. Vlad est toujours pieds nus, chemise blanche et pantalon noir. Le verre est resté sur la rambarde de son balcon.
+
+Vlad envisage des vacances en famille et ignore s’il peut briser le sceau. Aucune tentative, détection, décision de voyage ou nomination de régent en cours. Alaric demande à son père de lui montrer sa maison de Transylvanie, le temps d’une journée à deux, si le voyage devient possible. Réponse en attente.
+
+Les trois goules ont découvert les chasseurs sans voir le portail. L’une s’est montrée, une autre commence à reculer. Choi retient son groupe. Aucun combat confirmé. Personne à Vesperis n’a été averti.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
 | Sauvegarde périodique | 0/5 | 5 réponses restantes |
-| Double contrôle indépendant | 3/10 | 10e scène |
-| Audit général | 3/50 | 50e scène |
+| Double contrôle indépendant | 8/10 | 10e scène |
+| Audit général | 8/50 | 50e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 
