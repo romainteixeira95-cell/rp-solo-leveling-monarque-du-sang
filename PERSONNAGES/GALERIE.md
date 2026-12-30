@@ -97,7 +97,7 @@ Griffes déployées, canines apparentes. Le cadrage par rangée ne constitue pas
 
 ## Vlad au balcon de Vesperis · P000
 
-🔵 Illustration de la situation initiale, préparation XXXVII. Le crépuscule, la chemise ivoire et la couleur de la boisson sont des interprétations visuelles. Aucun chapitre joué.
+🔵 Illustration de la situation initiale, préparation XXXVII. Illustration antérieure aux choix de la tenue et du ciel. Pour les prochains visuels, conserver la nuit éternelle aux deux lunes, la chemise blanche entrouverte, le pantalon noir et les pieds nus. La boisson reste indéterminée. Aucun chapitre joué.
 
 ![Vlad au balcon, référence des canines et des ongles](IMAGES/Vlad-balcon-Vesperis-v2.png)
 

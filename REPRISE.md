@@ -18,21 +18,23 @@ Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe un
 
 Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine. Dans la famille de Vlad, les crocs sont non rétractables, les oreilles légèrement pointues et les ongles peuvent se transformer en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 
-Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux captent les dernières lueurs du soir.
+Le temps s’écoule au même rythme que sur Terre. La nuit est permanente sous deux lunes, une blanche et une écarlate. Varden abrite des forêts ancestrales aux arbres gigantesques, des lacs et des rivières aux eaux cristallines ainsi que des montagnes enneigées.
 
-Vesperis est un château monumental doté de nombreuses tours, de fortifications, de cours intérieures et de quartiers militaires. Vlad et ses treize enfants y résident habituellement. Chaque enfant dispose de ses propres appartements. La présence de chacun au début du récit reste à établir.
+Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux reflètent la lumière des deux lunes.
+
+Vesperis est un château monumental doté de nombreuses tours, de fortifications, de cours intérieures et de quartiers militaires. Vlad et ses treize enfants y résident habituellement. Chaque enfant dispose de ses propres appartements. Le MJ gère les occupations, les déplacements et les initiatives de chaque enfant selon sa personnalité, ses responsabilités et ses loisirs.
 
 Varden compte **12 000 000 d’habitants** dont 10 millions de vampires et 2 millions de membres des quatre peuples vassaux. [Population et armée](ROYAUME.md) — Sept corps validés, quatre unités proposées.
 
-Dixième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Armées autonomes spécialisées de 600 000 militaires au total. Les [quatre dirigeants de rang S supérieur](PERSONNAGES/IMAGES/Varden-Dirigeants-vassaux.png) sont validés. Fenrik mesure 2,12 m en humain et 2,50 m en loup-garou.
+Onzième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Armées autonomes spécialisées de 600 000 militaires au total. Les [quatre dirigeants de rang S supérieur](PERSONNAGES/IMAGES/Varden-Dirigeants-vassaux.png) sont validés. Fenrik mesure 2,12 m en humain et 2,50 m en loup-garou.
 
 Vlad a été créé en même temps que les autres Monarques. Depuis la création de ses enfants, il s’est progressivement détaché de leurs guerres. Il n’a jamais tenté de briser le sceau et ignore s’il en est capable. Les responsables du sceau et leurs motivations lui sont indifférents. Capacités assimilées validées dans la fiche de Vlad. Étapes 44 à 46 · Combinaison 1-2-7-6, bipède, 3 m, neuf capacités validées. Étape 47 · Vlad peut déployer ses six ailes seules en conservant son apparence humaine de 1,90 m. [Forme validée pour le moment](PERSONNAGES/IMAGES/Vlad-bestial.png).
 
-Étapes 48 à 51 · Dracul, immense faux forgée dans le sang de Vlad et liée à son âme. Six pouvoirs consignés dans sa fiche. Étapes 52 à 55 · [Modèle 1, Rubis](PERSONNAGES/IMAGES/Dracul-propositions.png), 2 m. Vlad comprend et parle toutes les langues. Alimentation déjà établie, sang de toute origine chaque semaine. Étape 57 · Tenue au balcon à définir.
+Étapes 48 à 51 · Dracul, immense faux forgée dans le sang de Vlad et liée à son âme. Six pouvoirs consignés dans sa fiche. Étapes 52 à 55 · [Modèle 1, Rubis](PERSONNAGES/IMAGES/Dracul-propositions.png), 2 m. Vlad comprend et parle toutes les langues. Alimentation déjà établie, sang de toute origine chaque semaine. Étapes 57 à 61 consignées. Prochaine étape de préparation — nom de la forêt du portail.
 
 ## Ouverture prévue, encore à jouer
 
-À Vesperis, Vlad est assis sur la rambarde du balcon de sa chambre. Il admire le ciel, pensif, en buvant un verre. La boisson, la tenue et l’heure restent libres.
+À Vesperis, Vlad est assis sur la rambarde du balcon de sa chambre. Il admire le ciel, pensif, en buvant un verre. Pieds nus, il porte une chemise blanche entrouverte et un pantalon noir. La boisson et l’heure restent libres.
 
 Personne à Varden ne remarque l’ouverture du portail. Des goules seront les premières à découvrir les chasseurs de la guilde des Chasseurs menés par Choi Jong-In dans la forêt. Les réactions et l’issue de la rencontre sont laissées au MJ. Vlad ignore leur présence au départ.
 

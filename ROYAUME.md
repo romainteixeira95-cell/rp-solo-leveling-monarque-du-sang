@@ -2,9 +2,11 @@
 
 Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliera une forêt à plusieurs kilomètres d’Aureval au cœur de Séoul.
 
-Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux captent les dernières lueurs du soir.
+Le temps s’écoule au même rythme que sur Terre. La nuit est permanente sous deux lunes, une blanche et une écarlate. Varden abrite des forêts ancestrales aux arbres gigantesques, des lacs et des rivières aux eaux cristallines ainsi que des montagnes enneigées.
 
-Vesperis est un château monumental doté de nombreuses tours, de fortifications, de cours intérieures et de quartiers militaires. Vlad et ses treize enfants y résident habituellement. Chaque enfant dispose de ses propres appartements. La présence de chacun au début du récit reste à établir.
+Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux reflètent la lumière des deux lunes.
+
+Vesperis est un château monumental doté de nombreuses tours, de fortifications, de cours intérieures et de quartiers militaires. Vlad et ses treize enfants y résident habituellement. Chaque enfant dispose de ses propres appartements. Le MJ gère les occupations, les déplacements et les initiatives de chaque enfant selon sa personnalité, ses responsabilités et ses loisirs.
 
 ## Population
 

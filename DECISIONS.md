@@ -150,3 +150,9 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - LIII · 1 — Dracul mesure 2 m.
 - LIV · 7 et LV · 8 — Compréhension et expression universelles.
 - LVI · Question redondante écartée. Choix antérieurs 3 puis 8 maintenus, sang de toute origine chaque semaine.
+
+- LVII · 1 — Chemise blanche entrouverte, pantalon noir et pieds nus.
+- LVIII · 7-8 — Routines individuelles des treize enfants déléguées au MJ.
+- LIX · 1 — Même vitesse du temps sur Terre et à Varden.
+- LX · 1-2 — Nuit éternelle, une lune blanche et une écarlate.
+- LXI · 1-2-3 — Forêts ancestrales, lacs et rivières cristallins, montagnes enneigées.
