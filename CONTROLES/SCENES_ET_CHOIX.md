@@ -44,3 +44,7 @@ Corrections actives dès la reprise. Indiquer l’heure indéterminée, resserre
 ## Sauvegarde 66
 
 Deux réponses HRP puis trois scènes valides. Heure indéterminée indiquée, menus de 6, 7 et 5 possibilités avec action libre. Le 64 suit le menu révisé du 63. Au 66, respecter 1 puis 6 sans accord financier ni engagement militaire. Le retour des options financières au 65 reste sans effet. Réduire les interventions de groupe, garder la suite ouverte. Les chapitres 64 et 65 sont synthétisés, avec entrées et embranchements consignés. Maintenir le double contrôle au 70.
+
+## Sauvegarde 71
+
+Double contrôle du 70 confronté avec les échanges du chat. Heure inconnue indiquée, menus de 6, 6, 6, 4 et 5 choix. Le 71 respecte l’ordre observation puis consultation. Pas de suspension ni de validation automatique des équipements. Distinction entre dôme et protection dimensionnelle maintenue. Les chapitres 67 à 70 sont résumés avec décisions et menus, le récit du 71 est conservé. Prochain double contrôle au 80.

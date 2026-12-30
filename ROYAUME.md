@@ -180,3 +180,7 @@ Vampirisation sans consentement interdite. Asile envisageable pour un Monarque r
 ## [Chapitres 54 à 58](CHAPITRES/054-058.md)
 
 Sceau levé et portail rouge fermé au 56. Ciel originel rouge sang, deux lunes argentées. Asile conditionnel égal, aucune hostilité permise. Alaric prépare une proposition de régence pour l’absence commune, sans changement de fonctions à ce stade.
+
+## [Chapitres 67 à 71](CHAPITRES/067-071.md)
+
+Au départ de la famille, Fenrik dirigera l’armée et la sécurité intérieure, Gorgath la défense territoriale et les infrastructures, Nyssara les renseignements, communications et audiences, Morgrath les affaires civiles, politiques et économiques. Vlad arbitre et revient pour chaque audience demandée. Tous les habitants gardent ce droit. Alaric doit diffuser la proclamation. Liaison mentale privée active pour Vlad, ses treize enfants et les quatre régents, messages volontaires uniquement. Protection dimensionnelle future distincte de la barrière sportive du 70.
