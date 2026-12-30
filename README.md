@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 53 · Sous mon toit** · Trois ans avant le double donjon.
+**Chapitre 58 · Une place pour Alaric** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -48,3 +48,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 44 à 48](CHAPITRES/044-048.md) · [Patrimoine privé](PATRIMOINE.md)
 
 [Chapitres 49 à 53](CHAPITRES/049-053.md)
+
+[Chapitres 54 à 58](CHAPITRES/054-058.md)

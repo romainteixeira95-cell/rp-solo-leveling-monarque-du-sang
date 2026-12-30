@@ -84,7 +84,7 @@ Les [treize enfants](PERSONNAGES/README.md) reconnaissent le roi comme leur pèr
 
 ## Dimension vampirique
 
-Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. L’ouverture volontaire du portail rouge par les Dirigeants fait partie de leur plan. Sur Terre, le portail apparaîtra au cœur de Séoul, en Corée du Sud. La date reste à définir. Aucun franchissement ni disparition définitive du sceau ne sont acquis.
+Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. L’ouverture volontaire du portail rouge par les Dirigeants fait partie de leur plan. Sur Terre, le portail est apparu au cœur de Séoul, en Corée du Sud. Au chapitre 56, les sept retirent le sceau et referment le portail.
 
 ### Scellement de la dimension · Faits HRP
 
@@ -176,3 +176,7 @@ Vlad possède d’importantes réserves d’or. Evangeline connaît sa fortune p
 ## [Audience du sommet](CHAPITRES/049-053.md)
 
 Vampirisation sans consentement interdite. Asile envisageable pour un Monarque respectant les lois et les prescriptions de Vlad. Aucune ouverture des frontières décidée.
+
+## [Chapitres 54 à 58](CHAPITRES/054-058.md)
+
+Sceau levé et portail rouge fermé au 56. Ciel originel rouge sang, deux lunes argentées. Asile conditionnel égal, aucune hostilité permise. Alaric prépare une proposition de régence pour l’absence commune, sans changement de fonctions à ce stade.

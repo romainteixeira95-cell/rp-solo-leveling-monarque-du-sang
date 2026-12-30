@@ -157,3 +157,5 @@ Modèle 1, Rubis, validé. Dracul mesure 2 m. Les légendes désignent les motif
 ![Vlad et ses treize enfants](IMAGES/Vlad-et-les-treize.png)
 
 🔵 [Conseil au sommet · 52](IMAGES/Varden-conseil-052.png) · P000 et projections P032 à P038, huit fauteuils. [Scène](../CHAPITRES/049-053.md)
+
+Au [chapitre 56](../CHAPITRES/054-058.md) le ciel redevient rouge sang avec deux lunes argentées. Les vues antérieures, y compris le conseil du 52, restent historiques.
