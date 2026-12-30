@@ -16,6 +16,13 @@ Coiffure n° 3 validée. Visage n° 1 validé, Le Séraphin. Rattacher chaque im
 | P000 | [Iris 7 à 9](IMAGES/Vlad-iris-7-9.png) | 🔴 Écartée | Vlad, Le Séraphin, coupe 3 | Iris 5 retenu |
 | P000 | [Mannequin 1 à 3](IMAGES/Vlad-mannequin-1-3.png) | 🟡 Proposition | Coupe 3, yeux bleu glacial | HRP, choix en attente |
 | P000 | [Mannequin 4 à 6](IMAGES/Vlad-mannequin-4-6.png) | 🟡 Proposition | Coupe 3, yeux bleu glacial | HRP, choix en attente |
+| P000 | [Portrait pensif](IMAGES/Vlad-pensif.png) | 🟡 Proposition | Le Séraphin, yeux bleu glacial | HRP, expression à valider |
+
+## Vlad · Étude d’expression
+
+![Vlad, pensif et sûr de lui](IMAGES/Vlad-pensif.png)
+
+La pose, la tenue et la chevalière restent des propositions.
 
 ## Vlad · Nouveaux visages de mannequin
 
