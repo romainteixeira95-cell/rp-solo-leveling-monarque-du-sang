@@ -80,3 +80,8 @@ Vlad ignorait l’opération au moment du scellement.
 - XIX · 1 — Architecture gothique, flèches sombres, vitraux rubis et ponts suspendus.
 
 **Correction visuelle du premier lot** — Les premiers essais sont écartés. Le joueur demande que les canines et les griffes déployées soient bien visibles sur les treize portraits en pied nommés. Cela ne rend pas les griffes permanentes.
+
+**Format visuel révisé** — Le joueur demande une seule planche réunissant les treize enfants de la tête aux pieds avec leurs prénoms. Cette demande remplace les treize illustrations séparées.
+
+- XX · 1 — Palais sur un éperon rocheux relié aux tours par un grand pont.
+- XXI · 4 — Vesperis.

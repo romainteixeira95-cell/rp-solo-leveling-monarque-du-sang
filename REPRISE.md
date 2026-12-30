@@ -18,12 +18,14 @@ Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe un
 
 Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 
-Premier lot de cinq réponses de fond atteint avec la correction des portraits. Question XX ouverte — emplacement du palais de Vlad. Les premiers essais visuels sont écartés. Refaire les portraits avec canines et griffes déployées nettement visibles.
+Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux captent les dernières lueurs du soir.
+
+Le premier lot de cinq réponses est sauvegardé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Prochain point — résidence des enfants de Vlad.
 
 Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la validation de la préparation et le signal explicite du joueur avant toute narration.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 0/5 | 5 réponses après la première sauvegarde |
+| Sauvegarde périodique | 2/5 | 3 réponses restantes |
 | Double contrôle indépendant | 0/10 | 10e scène |
 | Audit général | 0/50 | 50e scène |

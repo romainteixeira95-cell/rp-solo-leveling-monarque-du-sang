@@ -2,6 +2,8 @@
 
 Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliera une forêt à plusieurs kilomètres d’Aureval au cœur de Séoul.
 
+Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux captent les dernières lueurs du soir.
+
 Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 
 ## Lignée

@@ -79,3 +79,12 @@ La tenue royale reste provisoire. Ignorer les iris rubis. Seule la coupe 3 fait 
 ## Enfants de Vlad · Direction visuelle
 
 Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées. Montrer clairement les deux canines et les griffes déployées dans les portraits en pied. Les essais aux griffes rétractées sont refusés.
+
+### 🟡 Les Treize Premiers-nés · Proposition collective HRP
+
+![Les treize enfants de Vlad](IMAGES/Varden-Treize-Premiers-nes.png)
+
+- Rangée supérieure — Alaric, Seraphina, Valéria, Lucian, Darius, Isabella et Evangeline.
+- Rangée inférieure — Kaïren, Lyria, Nero, Elina, Noé et Lilith.
+
+Griffes déployées, canines apparentes. Le cadrage par rangée ne constitue pas une échelle de taille. Les robes longues masquent certaines chaussures. Les fiches individuelles priment pour les proportions, les tenues restant des propositions. Aucune scène jouée.
