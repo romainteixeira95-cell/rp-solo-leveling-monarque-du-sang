@@ -32,4 +32,6 @@ Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de nai
 
 **Âge apparent de Vlad** — Choix 3, 23 ans sous forme humaine. Son âge réel reste à définir.
 
+**Taille de Vlad** — Choix 4, 1,90 m sous forme humaine.
+
 [Reprise active](REPRISE.md)
