@@ -94,3 +94,9 @@ Griffes déployées, canines apparentes. Le cadrage par rangée ne constitue pas
 🟢 Portrait en pied validé, version 2. Tailles approximatives sur l’image. Fenrik est représenté sous forme humaine (2,12 m). Sa forme lycanthropique mesure 2,50 m. Première version écartée pour les proportions.
 
 ![Gorgath, Morgrath, Fenrik et Nyssara](IMAGES/Varden-Dirigeants-vassaux.png)
+
+## Vlad au balcon de Vesperis · P000
+
+🔵 Illustration de la situation initiale, préparation XXXVII. Le crépuscule, la chemise ivoire et la couleur de la boisson sont des interprétations visuelles. Aucun chapitre joué.
+
+![Vlad pensif sur la rambarde du balcon de sa chambre](IMAGES/Vlad-balcon-Vesperis.png)

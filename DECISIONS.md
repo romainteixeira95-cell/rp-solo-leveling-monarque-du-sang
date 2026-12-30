@@ -103,3 +103,11 @@ Vlad ignorait l’opération au moment du scellement.
 - XXXII · 2 — Comparaison en pied avec prénoms et tailles avant validation. Les quatre profils étaient alors provisoires.
 
 **XXXII · Validation finale** — Les quatre profils et leur portrait collectif sont validés. Fenrik mesure 2,50 m en loup-garou. L’ancienne proposition de 5,60 m est annulée. La forme humaine reste à 2,12 m. Le portrait collectif le montre sous forme humaine.
+
+## Cinquième lot · Ouverture prévue
+
+- XXXIII — Ouverture inaperçue à Varden. Ce sont les intrus qui seront découverts.
+- XXXIV · 5 — Les goules découvrent les humains.
+- XXXV · 6 — [Choi Jong-In](PERSONNAGES/FICHES/P018.md) dirige la guilde des Chasseurs lors de cette expédition propre au RP.
+- XXXVI — « Je te laisse gérer ça ». Aucun résultat prédéterminé.
+- XXXVII — « je suis dans ma chambre assis sur la rambarde du balcon en train d'admirer le ciel en buvant un verre l'air pensif ». Illustration de préparation, sans démarrage de la narration.

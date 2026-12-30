@@ -1,6 +1,6 @@
 # Reprise active · Préparation
 
-30 décembre 2026 · Aucune scène jouée. Aucun lieu initial ou horaire fixé. Le départ est prévu trois ans avant le double donjon.
+30 décembre 2026 · Aucune scène jouée. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -24,7 +24,13 @@ Vesperis est un château monumental doté de nombreuses tours, de fortifications
 
 Varden compte **12 000 000 d’habitants** dont 10 millions de vampires et 2 millions de membres des quatre peuples vassaux. [Population et armée](ROYAUME.md) — Sept corps validés, quatre unités proposées.
 
-Quatrième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Armées autonomes spécialisées de 600 000 militaires au total. Les [quatre dirigeants de rang S supérieur](PERSONNAGES/IMAGES/Varden-Dirigeants-vassaux.png) sont validés. Fenrik mesure 2,12 m en humain et 2,50 m en loup-garou. Prochain point — premiers témoins du portail côté Varden.
+Cinquième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Armées autonomes spécialisées de 600 000 militaires au total. Les [quatre dirigeants de rang S supérieur](PERSONNAGES/IMAGES/Varden-Dirigeants-vassaux.png) sont validés. Fenrik mesure 2,12 m en humain et 2,50 m en loup-garou.
+
+## Ouverture prévue, encore à jouer
+
+À Vesperis, Vlad est assis sur la rambarde du balcon de sa chambre. Il admire le ciel, pensif, en buvant un verre. La boisson, la tenue et l’heure restent libres.
+
+Personne à Varden ne remarque l’ouverture du portail. Des goules seront les premières à découvrir les chasseurs de la guilde des Chasseurs menés par Choi Jong-In dans la forêt. Les réactions et l’issue de la rencontre sont laissées au MJ. Vlad ignore leur présence au départ.
 
 Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la validation de la préparation et le signal explicite du joueur avant toute narration.
 
@@ -33,3 +39,5 @@ Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la v
 | Sauvegarde périodique | 0/5 | 5 réponses restantes |
 | Double contrôle indépendant | 0/10 | 10e scène |
 | Audit général | 0/50 | 50e scène |
+
+[Illustration de préparation au balcon de Vesperis](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis.png)

@@ -22,5 +22,6 @@
 | P015 | [Gorgath](FICHES/P015.md) | Seigneur des Gargouilles | 9 200 / à établir | Validé |
 | P016 | [Nyssara](FICHES/P016.md) | Reine des Spectres | 7 600 / à établir | Validé |
 | P017 | [Morgrath](FICHES/P017.md) | Roi des Goules | 3 900 / à établir | Validé |
+| P018 | [Choi Jong-In](FICHES/P018.md) | Chef de la guilde des Chasseurs | À établir | Expédition prévue |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P018.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P019.
