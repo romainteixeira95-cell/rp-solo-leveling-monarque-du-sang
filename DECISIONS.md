@@ -162,3 +162,8 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - LXIV · 7 — Répartition des rangs déléguée au MJ, consignée dans [la fiche du royaume](ROYAUME.md).
 - LXV · 9 — Aucun compagnon animal personnel pour Vlad.
 - LXVI · 1 — Civilisation médiévale fantastique, épées, armures, chevaux et artisanat traditionnel.
+
+- LXVII · 2-4 — Chauves-souris et spectres messagers.
+- LXVIII · 1-2-5-7-8-9 — Six lois inscrites dans ROYAUME.md.
+- LXIX · 1-2-3-4-5-7 — Monarchie absolue, deux conseils, administration déléguée, droit d’audience et régence d’Alaric.
+- LXX · 1-3 — Chauve-souris aux ailes déployées et goutte de sang cristallisée. Quatre dessins proposés.

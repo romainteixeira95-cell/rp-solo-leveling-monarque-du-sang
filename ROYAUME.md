@@ -109,3 +109,26 @@ Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visible
 Les loups-garous ont des canines beaucoup plus saillantes que celles des vampires. Leurs ongles sont encore plus pointus et forment de véritables griffes.
 
 [Modèle validé pour les canines et les ongles de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png)
+
+## Communications
+
+Les chauves-souris transportent les lettres et les messages officiels. Les spectres transmettent les renseignements confidentiels, sensibles ou urgents.
+
+## Lois fondamentales
+
+1. Il est interdit de tuer un habitant sans justification légitime.
+2. Nul ne peut consommer le sang d’un individu sans son consentement.
+3. Les enfants bénéficient d’une protection absolue.
+4. La circulation est libre sauf dans les zones militaires.
+5. La haute trahison est passible de mort.
+6. Les magistrats rendent la justice sous l’autorité de Vlad.
+
+## Gouvernement
+
+Vlad détient l’autorité suprême. Ses treize enfants participent aux décisions du conseil royal et gèrent les affaires courantes selon leurs spécialités. Les quatre dirigeants vassaux portent les demandes de leurs peuples au conseil des peuples. Chaque habitant peut solliciter une audience auprès de Vlad. [Alaric](PERSONNAGES/FICHES/P001.md) assure la régence en son absence.
+
+## Armoiries
+
+La chauve-souris aux ailes déployées et la goutte de sang cristallisée sont validées. Le modèle reste à choisir.
+
+![Obsidienne, Vermeil, Argent et Étreinte](PERSONNAGES/IMAGES/Varden-armoiries-propositions.png)
