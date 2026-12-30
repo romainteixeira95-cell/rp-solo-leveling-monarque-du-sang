@@ -43,3 +43,5 @@ Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de nai
 [Reprise active](REPRISE.md)
 
 **Coiffure de Vlad** — Choix 3, mi-longs sauvages. Les six visages sont proposés séparément.
+
+**Modèle du visage de Vlad** — Choix 1, Le Séraphin. La validation porte sur les traits du visage. La couleur des iris et la tenue restent ouvertes.
