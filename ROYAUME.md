@@ -21,7 +21,7 @@ Les [treize enfants](PERSONNAGES/README.md) reconnaissent le roi comme leur pèr
 
 ## Dimension vampirique
 
-Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. L’ouverture volontaire du portail rouge par les Dirigeants fait partie de leur plan. La date et le lieu d’ouverture restent à définir. Aucun franchissement ni disparition définitive du sceau ne sont acquis.
+Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. L’ouverture volontaire du portail rouge par les Dirigeants fait partie de leur plan. Sur Terre, le portail apparaîtra au cœur de Séoul, en Corée du Sud. La date reste à définir. Aucun franchissement ni disparition définitive du sceau ne sont acquis.
 
 ### Scellement de la dimension · Faits HRP
 

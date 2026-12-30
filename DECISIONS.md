@@ -58,7 +58,7 @@ Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de nai
 
 Lassé par des millénaires de guerre, Vlad a choisi la neutralité et retiré son peuple du conflit pour développer sa civilisation. La naissance de ses derniers enfants a renforcé sa volonté de privilégier leur sécurité et leur éducation.
 
-Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. L’ouverture volontaire du portail rouge par les Dirigeants fait partie de leur plan. La date et le lieu d’ouverture restent à définir. Aucun franchissement ni disparition définitive du sceau ne sont acquis.
+Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. L’ouverture volontaire du portail rouge par les Dirigeants fait partie de leur plan. Sur Terre, le portail apparaîtra au cœur de Séoul, en Corée du Sud. La date reste à définir. Aucun franchissement ni disparition définitive du sceau ne sont acquis.
 
 **Scellement de la dimension** — Choix 1-4-5-7. Durant la guerre originelle, Vlad a personnellement massacré une grande partie des forces des Dirigeants. Ces derniers voulaient venger leurs pertes. Ils craignaient aussi le potentiel de son assimilation sanguine, la propagation de la vampirisation et la croissance de la civilisation vampire. Ils ont profité du retrait volontaire de Vlad pour sceller la dimension par surprise, à son insu.
 
@@ -67,3 +67,5 @@ Vlad ignorait l’opération au moment du scellement.
 **Réaction au scellement** — Choix 1, indifférence totale. Vlad a découvert le sceau par la suite. Cette découverte l’a laissé indifférent, car l’isolement convenait à la vie tranquille qu’il souhaitait mener avec ses enfants et son peuple. Sa capacité à rompre le sceau et ses connaissances sur les responsables et leurs motivations restent à établir.
 
 **Origine du portail rouge** — Précision libre du joueur « ils non seulement ouvert le portail ce n’était pas un accident cela faisait partie du plan des dirigeants rien de plus ». Aucun accident ni cause supplémentaire. Aucun objectif particulier de prise de contact établi.
+
+**Lieu d’apparition sur Terre** — Choix 1, au cœur de Séoul, en Corée du Sud.
