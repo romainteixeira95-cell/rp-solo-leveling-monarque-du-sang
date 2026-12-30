@@ -1,0 +1,31 @@
+# Journal de préparation
+
+Synthèse HRP. Les numéros renvoient à leur menu d’origine. Aucune scène jouée. Les réponses corrigées remplacent les saisies interrompues.
+
+| Sujet | Choix | Décision |
+|---|---|---|
+| Univers | Solo Leveling, 3 | Univers intégral enrichi. Priorité au manhwa original, complété par le roman, l’anime et Ragnarok. |
+| Canon | Libre | Suivre les événements du récit. Le joueur décide d’intervenir ou non. Respecter les conséquences réelles. |
+| Interface | Libre | Propositions directement dans le chat, sans réponses cliquables. |
+| Départ | Libre | Trois ans avant le double donjon. |
+| Nature et origine | 4 puis 2 | Monarque originel supplémentaire créé par l’Être Absolu. |
+| Autorité et puissance | 2 puis 3 | [Monarque du Sang](PERSONNAGES/FICHES/P000.md), Roi des Vampires, Monarque supérieur. |
+| Pouvoirs | 1-2-3-4-5-6-8-9 | Huit pouvoirs retenus. Domaine écarlate écarté. |
+| Assimilation | 1 puis 9 | Permanente, sans limitation particulière. |
+| Particularités | 1-3-4-5-6-7--8-9 | Huit traits retenus. Crocs rétractables écartés. |
+| Alimentation | 3 puis 8 | Sang de toute origine chaque semaine. |
+| Privation | 1-2-3-6 | Affaiblissement, régénération réduite, soif et risque de frénésie. |
+| Vampirisation | 9 puis 3 | Transmission secondaire selon un rituel commun. |
+| Société | 1-2-3-5-6-7-8-9 | [Organisation du royaume](ROYAUME.md). |
+| Nombre et lien | 9 puis 6 | Treize Premiers-nés considérés comme enfants. |
+| Composition et paternité | 2 puis 1 | Six fils, sept filles. Père aimant et démonstratif. |
+| Naissance | 1-7-9 | Créés individuellement à partir du sang du père au fil des millénaires, élevés depuis le stade de nourrisson. |
+| Âges et croissance | 4 puis 1 | Plusieurs classes d’âge. Croissance humaine jusqu’à maturité puis arrêt du vieillissement. |
+| Création des enfants | 3 | Propositions autonomes du MJ, soumises à validation. |
+| Suivi | Libre | Une fiche par personnage créé ou rencontré, tenue à jour tout au long du RP. |
+
+## Validation en attente
+
+Les treize profils proposés restent révisables, y compris les âges, les prénoms, les pouvoirs, les activités, la fratrie et les portraits. Aucun épisode de leur vie n’a été joué. La publication ne change pas leur statut.
+
+[Reprise active](REPRISE.md)

@@ -1,0 +1,17 @@
+# Conduite de campagne
+
+Campagne indépendante. Ne rien importer des autres RP et ne pas modifier le référentiel commun. À la reprise, lire REPRISE.md, les fiches utiles et le [référentiel](https://github.com/romainteixeira95-cell/referentiels-rp) sur main. Version initiale 10901f6700a5c6de1131f1a2c509ec23cf62a0d3, [prompt en 28 sections vérifié](https://github.com/romainteixeira95-cell/referentiels-rp/blob/dccc330c43871716c41939064ccd9f8737362de4/PROMPTS/CREER_UN_NOUVEAU_RP.txt). Appliquer les 17 rubriques et les 23 modules, y compris les protocoles d’impartialité, de pause, d’autonomie étendue et de clôture.
+
+## Décisions locales
+
+Français, deuxième personne. Une question à la fois en préparation. Choix uniquement en texte numéroté dans le chat, cumulables dans l’ordre indiqué, réponse libre comprise, dix maximum. Aucun bouton. Ne jamais jouer les options écartées. Répliques ordinaires déléguées, décisions importantes et mort définitive du protagoniste réservées au joueur.
+
+Le manhwa original prime sur les compléments du roman, de l’anime et de Ragnarok. Suivre la chronologie canonique, y compris hors champ. Seules les divergences validées et les effets des interventions du joueur modifient cette trajectoire.
+
+## Fiches obligatoires
+
+Dès la création ou la rencontre de chaque personnage, y compris canonique, secondaire, anonyme ou créature individualisée, rechercher ses alias et vérifier les fiches existantes. Créer une fiche distincte avec le prochain identifiant libre dans PERSONNAGES/FICHES et l’inscrire dans PERSONNAGES/README.md. Utiliser un libellé descriptif pour les inconnus. Garder le même identifiant lors d’une révélation. Ne pas révéler les secrets du MJ dans les fiches consultables par le joueur.
+
+Mettre à jour à chaque changement, sourcer les faits par chapitre, distinguer rumeur, proposition, canon et fait local. Conserver corrections et historique. Vérifier les liens réciproques, présences, connaissances et références visuelles. Enregistrer les fiches aux sauvegardes normales et exceptionnelles. Vérifier la version distante avant écriture et relire après publication.
+
+Contrôle avant chaque scène. Compteurs visibles à 5, 10 et 50 scènes valides. Agent indépendant uniquement au double contrôle des dizaines. Ne pas réinitialiser une échéance non vérifiée. Une seule reprise active.
