@@ -89,3 +89,11 @@ Vlad ignorait l’opération au moment du scellement.
 - XXII · 1 — Les treize enfants habitent à Vesperis auprès de Vlad, chacun dans ses appartements.
 - XXIII · 2 — Château monumental, tours, fortifications, cours intérieures et quartiers militaires.
 - XXIV · 5 — Varden compte **10 000 000 de vampires**, toutes générations confondues, civils, nobles et militaires inclus.
+
+## Troisième lot de préparation
+
+- XXV · 4 — 500 000 militaires permanents sur la base des 10 millions de vampires alors recensés.
+- XXVI · 1--3-4-5-7-8-9 — Sept corps militaires validés, détaillés dans [Varden](ROYAUME.md). Ajout libre des gargouilles et des loups-garous.
+- XXVII · 1-2-4-8- — Loups-garous, gargouilles, spectres et goules.
+- XXVIII · 1-2-8-9 — Ces quatre peuples sont sujets de Vlad, vassaux sous leurs propres dirigeants, intégrés à l’armée et à la société. Les quatre noms d’unités suggérés restent ouverts.
+- XXIX · 3 — 1 000 000 de loups-garous, 200 000 gargouilles, 300 000 spectres et 500 000 goules en plus des 10 000 000 de vampires, soit 12 000 000 d’habitants.

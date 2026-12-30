@@ -22,9 +22,9 @@ Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un
 
 Vesperis est un château monumental doté de nombreuses tours, de fortifications, de cours intérieures et de quartiers militaires. Vlad et ses treize enfants y résident habituellement. Chaque enfant dispose de ses propres appartements. La présence de chacun au début du récit reste à établir.
 
-Varden compte **10 000 000 de vampires**, toutes générations confondues, civils, nobles et militaires inclus.
+Varden compte **12 000 000 d’habitants** dont 10 millions de vampires et 2 millions de membres des quatre peuples vassaux. [Population et armée](ROYAUME.md) — Sept corps validés, quatre unités proposées.
 
-Deuxième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Prochain point — effectif de l’armée permanente de Varden.
+Troisième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Prochain point — inclusion des contingents vassaux dans les 500 000 militaires ou ajout à cet effectif.
 
 Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la validation de la préparation et le signal explicite du joueur avant toute narration.
 

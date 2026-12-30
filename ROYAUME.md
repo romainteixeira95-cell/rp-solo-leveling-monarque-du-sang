@@ -8,7 +8,33 @@ Vesperis est un château monumental doté de nombreuses tours, de fortifications
 
 ## Population
 
-Varden compte **10 000 000 de vampires**, toutes générations confondues, civils, nobles et militaires inclus. L’effectif de l’armée permanente reste à déterminer.
+Varden compte **12 000 000 d’habitants**, militaires compris.
+
+| Peuple | Population | Caractéristiques |
+|---|---:|---|
+| Vampires | 10 000 000 | Toutes générations confondues |
+| Loups-garous | 1 000 000 | Métamorphose, force, régénération, clans et meutes |
+| Gargouilles | 200 000 | Corps minéral, vol, pétrification et résistance physique |
+| Spectres | 300 000 | Intangibilité et traversée de la matière |
+| Goules | 500 000 | Nécrophagie et intelligence variable |
+
+Les quatre peuples vassaux reconnaissent la souveraineté de Vlad et conservent leurs dirigeants et leurs traditions. Leurs membres vivent aux côtés des vampires dans les villes et les villages, travaillent et commercent ensemble et servent dans l’armée royale.
+
+## Armée permanente
+
+Le joueur a fixé l’effectif à **500 000 militaires** quand seuls les vampires étaient recensés. Préciser si les contingents des quatre peuples vassaux sont compris dans cet effectif ou s’y ajoutent avant de répartir les troupes.
+
+| Corps validé | Fonction |
+|---|---|
+| Chevaliers écarlates | Infanterie lourde |
+| Mages sanguins | Offensives et protections collectives |
+| Lames de la nuit | Espionnage, infiltration et assassinat |
+| Légions aériennes | Combat aérien et métamorphoses |
+| Garde royale | Protection de Vesperis et de la famille royale |
+| Guérisseurs écarlates | Soins et régénération |
+| Berserkers sanguinaires | Combat en frénésie contrôlée |
+
+**Propositions en attente** — Crocs lunaires (loups-garous), Sentinelles de pierre (gargouilles), Murmures du voile (spectres) et Dévoreurs (goules). Aucune affectation ni aucun effectif attribué à ces unités.
 
 Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 
