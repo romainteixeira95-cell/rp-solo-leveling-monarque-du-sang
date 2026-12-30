@@ -126,3 +126,5 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - XLII · 9 — Indifférence de Vlad aux responsables du sceau et à leurs intentions.
 - XLIII · 1-3-4 — Assimilation permanente de l’Autorité des Dirigeants, de la manipulation spatiale et de la régénération divine.
 - XLIV — Planche comparative des huit formes demandée. Aucune sélection à ce stade.
+
+- XLIV · 1-2-7 — Vampire primordial, Archange déchu et Vampire aristocratique. Rendu à valider.
