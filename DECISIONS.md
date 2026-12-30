@@ -174,3 +174,9 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - LXXIII · Choix délégué — noir, rouge sang et argent.
 - LXXIV · 1-2-4-9 — Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées.
 - LXXV · 1-2-5-7 — Fascination pour la créativité et l’adaptation humaines, goût des fêtes et du sang humain, amusement devant leur imprévisibilité.
+
+- LXXVI · 1 — Dernier séjour terrestre achevé en 1476.
+- LXXVII · 3-7 — Départ par lassitude. Les humains supposent Vlad mort au combat.
+- LXXVIII · 9 — Aucun souvenir matériel rapporté.
+- LXXIX · 3 — Quelques aventures racontées aux treize enfants.
+- LXXX · 8 — Choix délégué au MJ. Tradition orale inégale parmi les cinq peuples, sans connaissance de la Terre moderne.

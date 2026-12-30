@@ -136,3 +136,9 @@ Vlad détient l’autorité suprême. Ses treize enfants participent aux décisi
 Le blason officiel de Varden est **Étreinte**, modèle 4 en bas à droite de la planche. Les ailes noires déployées de la chauve-souris se recourbent autour d’une grande goutte de sang cristallisée, rouge rubis. Leurs pointes se rejoignent presque sous la goutte.
 
 ![Obsidienne, Vermeil, Argent et Étreinte](PERSONNAGES/IMAGES/Varden-armoiries-propositions.png)
+
+## Ce que les habitants savent des humains
+
+Les treize enfants connaissent quelques aventures racontées par Vlad. Des versions de ces histoires circulent oralement dans les cinq peuples. Certains habitants les prennent pour des contes, d’autres croient à l’existence des humains. Ceux qui n’en ont jamais entendu parler peuvent ignorer jusqu’à leur nom.
+
+Ces récits anciens ne renseignent personne sur la Terre moderne. Les goules pourront observer les intrus, leur équipement et leurs actes. Elles ne sauront pas d’emblée les identifier comme chasseurs, déterminer leur rang ou connaître leur provenance.
