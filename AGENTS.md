@@ -17,3 +17,7 @@ Mettre à jour à chaque changement, sourcer les faits par chapitre, distinguer 
 Contrôle avant chaque scène. Sauvegarde toutes les cinq réponses de fond du MJ, préparation et HRP compris. Chaque question de création suivie d’une réponse du joueur compte comme un échange, même en cours de génération. Les messages techniques et les fichiers individuels d’un même lot ne comptent pas séparément. Les sauvegardes exceptionnelles ne décalent pas le cycle. Double contrôle à 10 scènes valides et audit à 50 scènes valides, avec compteurs visibles. Agent indépendant uniquement au double contrôle des dizaines. Ne pas réinitialiser une échéance non vérifiée. Une seule reprise active.
 
 Dans une même scène, intégrer les choix multiples dans leur ordre au fil d’un échange naturel. Éviter les transitions entre les choix. Faire parler Vlad pour les répliques ordinaires.
+
+## Directive HRP en vigueur depuis la pause du chapitre 63
+
+[Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) obligatoire dès la reprise, avant publication, à chaque sauvegarde et au double contrôle des dizaines. Relire et réappliquer les règles au texte et au menu réels. Corriger les écarts avant diffusion. Conserver les décisions du joueur. Appliquer ce complément aux contrôles existants sans les remplacer. Conserver une trace des écarts et corrections à chaque sauvegarde. Aucun menu en HRP. Les consignes locales de choix en texte simple et de sauvegarde par réponses de fond priment sur les réglages généraux.

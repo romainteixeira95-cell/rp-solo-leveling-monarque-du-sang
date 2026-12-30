@@ -38,13 +38,15 @@ Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes
 
 [Chapitres 59 à 63](CHAPITRES/059-063.md)
 
+**Pause HRP après le chapitre 63.** [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) en vigueur. Reprendre au dîner sans rejouer la scène. Heure locale indéterminée. Les numéros du menu déjà présenté restent valides jusqu’à la réponse du joueur. Ne pas réafficher le menu en HRP. Le dernier échange sur les règles ne sélectionne aucun choix. Les deux réponses de fond HRP après le chapitre 63 comptent uniquement pour la sauvegarde. Sauvegarde exceptionnelle de la directive sans remise à zéro.
+
 Jour 1 à Vesperis, dîner toujours en cours. Ciel rouge sang et deux lunes argentées. Vlad humain, pieds nus, chemise ouverte et pantalon noir, Lilith sur ses genoux. Les treize enfants et les chasseurs sont présents. Choi a toujours un verre fissuré. Balthazar attend le choix des équipements après ses estimations, Évangéline explique l’argent de poche. Aucun montant ni catégorie validé. Préparation de la [tonne d’or](PATRIMOINE.md) en cours. Réserve sur accord de Vlad. Trésor après le dîner, puis terrain pour essais et rencontre avec les quatre souverains convoqués.
 
-Les sept projections ont disparu. Sceau levé et portail rouge fermé, aucune protection de remplacement. Seule la destination est repérée. Vlad ouvrira son passage après les préparatifs avec le forgeron et accompagnera les chasseurs avec ses enfants volontaires. Les treize ont confirmé leur participation. Les aînés se relaieront. Projet de maison en montagne avec quatorze chambres. Apprentissage des portails envisagé, sans transmission pour le moment. Alaric prépare une liste complète pour la régence. Quatre premières pistes, personne désigné. Aucun départ ni document délivré. L’état actuel de la fenêtre audiovisuelle reste à vérifier. Aucun savoir du sommet transmis aux humains au-delà de la levée du sceau. Promesses maintenues envers Lilith et Alaric, soleil miniature, araignées et légitime défense à suivre.
+Les sept projections ont disparu. Sceau levé et portail rouge fermé, aucune protection de remplacement. Seule la destination est repérée. Vlad ouvrira son passage après les préparatifs avec le forgeron et accompagnera les chasseurs avec ses enfants volontaires. Les treize ont confirmé leur participation. Les aînés se relaieront. Projet de maison en montagne avec quatorze chambres. Apprentissage des portails envisagé, sans transmission pour le moment. Alaric prépare une liste complète pour la régence. Quatre premières pistes, aucune nomination. Aucun départ ni document délivré. L’état actuel de la fenêtre audiovisuelle reste à vérifier. Aucun savoir du sommet transmis aux humains au-delà de la levée du sceau. Promesses maintenues envers Lilith et Alaric, soleil miniature, araignées et légitime défense à suivre.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 0/5 | 5 réponses restantes |
+| Sauvegarde périodique | 2/5 | 3 réponses de fond restantes |
 | Double contrôle indépendant | 3/10 | 70e scène |
 | Audit général | 13/50 | 100e scène |
 

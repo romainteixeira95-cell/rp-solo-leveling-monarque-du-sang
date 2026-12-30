@@ -2,7 +2,7 @@
 
 **Chapitre 63 · Le prix de la patience** · Trois ans avant le double donjon.
 
-[Reprise active](REPRISE.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
+[Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
 Les fiches distinguent les décisions du joueur des propositions de création. Le registre est tenu selon les [consignes de campagne](AGENTS.md). Les documents initiaux sont des synthèses HRP.
 

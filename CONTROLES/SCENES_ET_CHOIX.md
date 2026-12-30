@@ -1,0 +1,42 @@
+# Contrôle des scènes et des choix de Varden
+
+[Consignes locales](../AGENTS.md) · [État actif](../REPRISE.md) · [Référentiel commun](https://github.com/romainteixeira95-cell/referentiels-rp)
+
+Directive du joueur après le chapitre 63. Appliquer le prompt en 28 sections et les modules existants, en particulier les sections 5 à 18 et 22 à 26 et les modules 19 et 21. Les consignes personnelles du joueur priment. Le contrôle porte sur le récit, les paroles et les propositions effectivement présentées.
+
+## Rythme des vérifications
+
+1. Avant chaque scène, confronter le brouillon à toutes les rubriques ci-dessous et au dernier état valide. Corriger puis relire le résultat en privé. En HRP, rester en pause, sans chapitre ni menu.
+2. À chaque sauvegarde, normale ou exceptionnelle, relire et réappliquer cette grille aux échanges depuis la dernière vérification, au point de reprise et à la suite envisagée. Conserver les textes disponibles, interventions libres, menus numérotés et choix exacts, options écartées, conséquences et corrections. Inscrire dans le suivi la période, les écarts précis, les mesures prises et les éléments invérifiables. Une synthèse seule ne permet pas de vérifier les menus. Vérifier la révision distante puis relire les fichiers publiés.
+3. À chaque dizaine de scènes valides, dès le chapitre 70, recharger les directives du référentiel et les consignes locales. Réappliquer toute la grille aux dix scènes, y compris la scène candidate, même si des sauvegardes les ont déjà couvertes. Le MJ et le contrôleur indépendant examinent séparément les mêmes sources, choix et menus avant confrontation. Rechercher aussi les contre-exemples. Vérifier les corrections sur la scène et son menu avant publication. Garder les rapports détaillés localement et reporter le bilan à la sauvegarde. Si le contrôle est incomplet, le signaler et maintenir l’échéance ouverte.
+4. Maintenir les cycles indépendants. Sauvegarde toutes les cinq réponses de fond, HRP compris selon AGENTS. Double contrôle toutes les dix scènes et audit général toutes les cinquante scènes. À la borne 50, faire les deux contrôles. Les sauvegardes exceptionnelles ne réinitialisent pas le cycle. Aucun contrôle technique ne compte comme une scène.
+
+## Grille obligatoire
+
+- **Présentation.** Français, deuxième personne. Chapitre, titre sans divulgation, lieu précis, jour, date si établie, heure locale ou mention « heure indéterminée ». Signaler langues, changements de point de vue, échanges privés et communications à distance. Dialogue lisible, nom en gras, symbole stable. Ponctuation adaptée au ton, sans exclamations automatiques.
+- **Rythme.** Scènes courtes à moyennes par défaut. Développer moments forts, émotions, rencontres et combats décisifs. Accélérer la routine et les déplacements sans perdre une décision ou ses conséquences. Répondre aux interventions en cours. Éviter les détours qui repoussent sans raison l’action attendue et les fins interrogatives forcées.
+- **Vlad.** Le faire parler et agir naturellement dans les échanges courants. Conserver le sens, le ton et les destinataires des interventions libres. Vérifier les informations transmises avant chaque réplique. Réserver au joueur engagements, alliances, révélations, secrets, choix moraux ou intimes, sentiments décisifs, objectifs, pouvoirs majeurs, transformations volontaires importantes, risques majeurs et mort définitive.
+- **Personnages et monde.** Respecter la personnalité, le vocabulaire, les objectifs, les liens, l’âge et l’autonomie de chacun. Seuls ceux qui ont une raison d’intervenir prennent la parole. Éviter tours de table mécaniques, rires et surprises systématiques, monologues, leçons, nostalgie et rappels répétitifs. Laisser vivre les initiatives hors champ et leurs conséquences. Respecter les limites des connaissances individuelles, des perceptions, de la traduction et des canaux disponibles. Le savoir HRP et celui du lecteur ne deviennent pas celui de Vlad.
+- **Continuité.** Vérifier les quinze points de la section 16. État antérieur, temps, distances, présences, communications, connaissances, secrets, choix ordonnés et exclus, formes compatibles, blessures, pouvoirs et apparences, objets et ressources, engagements, événements externes et cohérence finale. Respecter le manhwa et les divergences acquises, les rapports de force et les conséquences. Distinguer une intention d’un fait. En cas de contradiction déterminante, consulter les sources puis appliquer la pause prévue si nécessaire.
+- **Choix.** Uniquement sous le récit, texte simple numéroté, cumulable, sans boutons, minuterie, suggestion dans la saisie ou réponse préremplie. Action libre comprise et toujours disponible. Aucune proposition en pause HRP ou après clôture. Les possibilités doivent différer par intention, destinataire, information, risque, action ou conséquence. Regrouper les gestes ordinaires compatibles. Distinguer confidence et annonce publique. Éliminer doublons, choix tranchés, fausses alternatives et remplissage. Ne pas favoriser systématiquement une option.
+- **Résolution.** Respecter l’ordre exact des numéros et paroles libres en une scène fluide, sans découpage par numéro. Ne jamais exécuter une option écartée, même par personnage tiers, ellipse, effet indirect ou hors champ. Une réponse libre ne sélectionne aucune option par ressemblance. Signaler une incompatibilité qui change le résultat. Si un choix devient impossible en cours de scène, s’arrêter à cette conséquence sans choisir de remplacement.
+- **Correction.** Revoir toute conséquence dépendant d’une erreur, les fiches et la reprise concernées. Préserver les faits indépendants, la numérotation des menus déjà soumis et les décisions du joueur. Ne pas réécrire silencieusement les chapitres joués. Ne pas compter deux fois une correction. Limiter le bilan visible aux résultats et problèmes utiles.
+
+## Repères pour les menus
+
+En général quatre à six entrées. Aucun minimum à remplir. Dix au maximum absolu, action libre incluse.
+
+| Situation dominante | Total indicatif |
+|---|---|
+| Conversation intime | 3 à 5 |
+| Vie quotidienne | 4 à 6 |
+| Exploration | 5 à 7 |
+| Combat | 4 à 7 |
+| Stratégie | 6 à 9 |
+| Grande réunion | 5 à 9 |
+
+## Suivi initial · pause au chapitre 63
+
+Contrôle du texte disponible des chapitres 59 à 63. Les cinq menus contiennent chacun dix entrées, même pendant le dîner. Les cinq en-têtes omettent l’heure. Les propositions de contacter Go ou de gagner le trésor reviennent aux chapitres 60 à 63. Plusieurs réactions collectives et questions finales ralentissent le repas. Le tour de parole du 59 répondait à une demande explicite de confirmation individuelle.
+
+Corrections actives dès la reprise. Indiquer l’heure indéterminée, resserrer les menus selon les enjeux, préserver les réponses libres et les sujets en attente, varier les réactions, faire avancer la scène sans relance artificielle. Maintenir le choix des équipements et de l’argent de poche ouvert. Aucune scène supplémentaire jouée. Au contrôle du 70, réexaminer les scènes 61 à 70 et relever les éventuelles récidives.
