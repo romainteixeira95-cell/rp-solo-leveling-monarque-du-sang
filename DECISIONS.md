@@ -36,4 +36,6 @@ Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de nai
 
 **Morphologie de Vlad** — Choix 8, physique surnaturel, symétrie presque parfaite, proportions idéalisées et beauté divine. Cette dernière réponse remplace le choix 5.
 
+**Visage de Vlad** — Choix 8, beauté divine, harmonie faciale exceptionnelle, symétrie parfaite et charisme surnaturel.
+
 [Reprise active](REPRISE.md)
