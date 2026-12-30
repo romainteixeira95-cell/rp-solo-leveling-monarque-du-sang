@@ -10,7 +10,11 @@ Lassé par des millénaires de guerre, Vlad a choisi la neutralité et retiré s
 
 Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. Un portail rouge ouvrira un passage vers cette dimension. La date, la destination et le mécanisme de cette ouverture restent à définir. Aucun franchissement ni disparition définitive du sceau ne sont acquis.
 
-Prochain point de préparation — motif du scellement par les Dirigeants.
+**Contexte HRP** — Durant la guerre originelle, Vlad a personnellement massacré une grande partie des forces des Dirigeants. Ces derniers voulaient venger leurs pertes. Ils craignaient aussi le potentiel de son assimilation sanguine, la propagation de la vampirisation et la croissance de la civilisation vampire. Ils ont profité du retrait volontaire de Vlad pour sceller la dimension par surprise, à son insu.
+
+Vlad ignorait l’opération au moment du scellement. Ce qu’il a découvert depuis sur le sceau, ses auteurs et leurs motifs reste à établir.
+
+Prochain point de préparation — ce que Vlad sait du sceau au début du RP.
 
 Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la validation de la préparation et le signal explicite du joueur avant toute narration.
 
