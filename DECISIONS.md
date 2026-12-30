@@ -134,3 +134,8 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - XLIV · Griffes plus imposantes et aspect plus bestial pour la forme originelle. Rendu corrigé à valider.
 
 - XLIV · Le joueur valide pour le moment la version bestiale corrigée de Vlad. Elle devient la référence actuelle de sa forme originelle.
+
+- XLV · Correction du joueur — 3 m en forme originelle, ancienne indication de 5 m annulée.
+- XLVI · 1 à 9 — Les neuf capacités de la forme originelle sont validées dans la fiche de Vlad.
+
+- XLVII · 1 — Seule transformation partielle retenue, le déploiement des six ailes sous apparence humaine.
