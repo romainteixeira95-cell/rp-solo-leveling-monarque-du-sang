@@ -22,11 +22,14 @@
 | P015 | [Gorgath](FICHES/P015.md) | Seigneur des Gargouilles | 9 200 / à établir | Validé |
 | P016 | [Nyssara](FICHES/P016.md) | Reine des Spectres | 7 600 / à établir | Validé |
 | P017 | [Morgrath](FICHES/P017.md) | Roi des Goules | 3 900 / à établir | Validé |
-| P018 | [Choi Jong-In](FICHES/P018.md) | Chef de la guilde des Chasseurs | À établir | En forêt |
+| P018 | [Choi Jong-In](FICHES/P018.md) | Chef de la guilde des Chasseurs | À établir | Invité à Vesperis |
 | P019 | [Première goule](FICHES/P019.md) | Goule de Varden | Inconnu | Chapitre 2 |
 | P020 | [Deuxième goule](FICHES/P020.md) | Goule de Varden | Inconnu | Chapitre 2 |
 | P021 | [Troisième goule](FICHES/P021.md) | Goule de Varden | Inconnu | Chapitre 2 |
 | P022 | [Araignée au billet](FICHES/P022.md) | Créature | Inconnu | Chapitre 3 |
 | P023 | [Araignée du bureau d’Alaric](FICHES/P023.md) | Créature sanguine | Inconnu | Chapitre 4 |
+| P024 | [Premier jeune vampire de la boutique](FICHES/P024.md) | Vampire | Inconnu | Chapitre 21 |
+| P025 | [Second jeune vampire de la boutique](FICHES/P025.md) | Vampire | Inconnu | Chapitre 21 |
+| P026 | [Orven](FICHES/P026.md) | Maître forgeron vampire | Inconnu | Chapitre 22 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P024.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P027.
