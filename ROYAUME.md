@@ -72,3 +72,12 @@ Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. 
 Durant la guerre originelle, Vlad a personnellement massacré une grande partie des forces des Dirigeants. Ces derniers voulaient venger leurs pertes. Ils craignaient aussi le potentiel de son assimilation sanguine, la propagation de la vampirisation et la croissance de la civilisation vampire. Ils ont profité du retrait volontaire de Vlad pour sceller la dimension par surprise, à son insu.
 
 Vlad ignorait l’opération au moment du scellement. Vlad a découvert le sceau par la suite. Cette découverte l’a laissé indifférent, car l’isolement convenait à la vie tranquille qu’il souhaitait mener avec ses enfants et son peuple. Sa capacité à rompre le sceau et ses connaissances sur les responsables et leurs motivations restent à établir.
+
+## Dirigeants vassaux validés
+
+| Dirigeant | Taille | Armée |
+|---|---|---:|
+| [Fenrik](PERSONNAGES/FICHES/P014.md) | 2,12 m en humain, 2,50 m en loup-garou | 50 000 |
+| [Gorgath](PERSONNAGES/FICHES/P015.md) | 4,80 m | 10 000 |
+| [Nyssara](PERSONNAGES/FICHES/P016.md) | 1,82 m | 15 000 |
+| [Morgrath](PERSONNAGES/FICHES/P017.md) | 2,35 m | 25 000 |

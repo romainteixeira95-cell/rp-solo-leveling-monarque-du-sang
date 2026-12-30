@@ -100,4 +100,6 @@ Vlad ignorait l’opération au moment du scellement.
 
 - XXX · 2-5-6 — Mobilisation de 5 % par peuple, armées autonomes et légions spécialisées.
 - XXXI · 2 — Les quatre dirigeants sont de rang S supérieur.
-- XXXII · 2 — Comparaison en pied avec prénoms et tailles avant validation. Les quatre profils sont provisoires.
+- XXXII · 2 — Comparaison en pied avec prénoms et tailles avant validation. Les quatre profils étaient alors provisoires.
+
+**XXXII · Validation finale** — Les quatre profils et leur portrait collectif sont validés. Fenrik mesure 2,50 m en loup-garou. L’ancienne proposition de 5,60 m est annulée. La forme humaine reste à 2,12 m. Le portrait collectif le montre sous forme humaine.

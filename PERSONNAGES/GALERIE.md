@@ -91,6 +91,6 @@ Griffes déployées, canines apparentes. Le cadrage par rangée ne constitue pas
 
 ## Dirigeants vassaux · P014 à P017
 
-🟡 Proposition en pied, version 2. Tailles approximatives sur l’image. Fenrik est sous forme humaine. Première version écartée pour les proportions.
+🟢 Portrait en pied validé, version 2. Tailles approximatives sur l’image. Fenrik est représenté sous forme humaine (2,12 m). Sa forme lycanthropique mesure 2,50 m. Première version écartée pour les proportions.
 
 ![Gorgath, Morgrath, Fenrik et Nyssara](IMAGES/Varden-Dirigeants-vassaux.png)

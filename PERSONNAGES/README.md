@@ -18,9 +18,9 @@
 | P011 | [Elina](FICHES/P011.md) | Fille | 10 / 10 | Validé |
 | P012 | [Noé](FICHES/P012.md) | Fils | 7 / 7 | Validé |
 | P013 | [Lilith](FICHES/P013.md) | Fille | 4 / 4 | Validé |
-| P014 | [Fenrik](FICHES/P014.md) | Roi des Loups-garous | 4 800 / à établir | Proposition |
-| P015 | [Gorgath](FICHES/P015.md) | Seigneur des Gargouilles | 9 200 / à établir | Proposition |
-| P016 | [Nyssara](FICHES/P016.md) | Reine des Spectres | 7 600 / à établir | Proposition |
-| P017 | [Morgrath](FICHES/P017.md) | Roi des Goules | 3 900 / à établir | Proposition |
+| P014 | [Fenrik](FICHES/P014.md) | Roi des Loups-garous | 4 800 / à établir | Validé |
+| P015 | [Gorgath](FICHES/P015.md) | Seigneur des Gargouilles | 9 200 / à établir | Validé |
+| P016 | [Nyssara](FICHES/P016.md) | Reine des Spectres | 7 600 / à établir | Validé |
+| P017 | [Morgrath](FICHES/P017.md) | Roi des Goules | 3 900 / à établir | Validé |
 
 Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P018.
