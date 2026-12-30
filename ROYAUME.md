@@ -42,7 +42,7 @@ Les cinq peuples mobilisent chacun 5 % de leur population, soit **600 000 milita
 
 **Propositions en attente** — Crocs lunaires (loups-garous), Sentinelles de pierre (gargouilles), Murmures du voile (spectres) et Dévoreurs (goules). Ces noms restent provisoires.
 
-Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
+Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine. Dans la famille de Vlad, les crocs sont non rétractables, les oreilles légèrement pointues et les ongles peuvent se transformer en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 
 ## Lignée
 
@@ -81,3 +81,12 @@ Vlad ignorait l’opération au moment du scellement. Vlad a découvert le sceau
 | [Gorgath](PERSONNAGES/FICHES/P015.md) | 4,80 m | 10 000 |
 | [Nyssara](PERSONNAGES/FICHES/P016.md) | 1,82 m | 15 000 |
 | [Morgrath](PERSONNAGES/FICHES/P017.md) | 2,35 m | 25 000 |
+
+
+## Référence visuelle par espèce
+
+Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine.
+
+Les loups-garous ont des canines beaucoup plus saillantes que celles des vampires. Leurs ongles sont encore plus pointus et forment de véritables griffes.
+
+[Modèle validé pour les canines et les ongles de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png)

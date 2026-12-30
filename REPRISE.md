@@ -16,7 +16,7 @@ Vlad ignorait l’opération au moment du scellement. Vlad a découvert le sceau
 
 Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliera une forêt à plusieurs kilomètres d’Aureval au cœur de Séoul.
 
-Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
+Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine. Dans la famille de Vlad, les crocs sont non rétractables, les oreilles légèrement pointues et les ongles peuvent se transformer en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 
 Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux captent les dernières lueurs du soir.
 
@@ -36,8 +36,12 @@ Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la v
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 0/5 | 5 réponses restantes |
+| Sauvegarde périodique | 1/5 | 4 réponses restantes |
 | Double contrôle indépendant | 0/10 | 10e scène |
 | Audit général | 0/50 | 50e scène |
 
-[Illustration de préparation au balcon de Vesperis](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis.png)
+[Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
+
+Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine.
+
+Les loups-garous ont des canines beaucoup plus saillantes que celles des vampires. Leurs ongles sont encore plus pointus et forment de véritables griffes.

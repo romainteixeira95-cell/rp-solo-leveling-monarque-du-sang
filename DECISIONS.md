@@ -111,3 +111,8 @@ Vlad ignorait l’opération au moment du scellement.
 - XXXV · 6 — [Choi Jong-In](PERSONNAGES/FICHES/P018.md) dirige la guilde des Chasseurs lors de cette expédition propre au RP.
 - XXXVI — « Je te laisse gérer ça ». Aucun résultat prédéterminé.
 - XXXVII — « je suis dans ma chambre assis sur la rambarde du balcon en train d'admirer le ciel en buvant un verre l'air pensif ». Illustration de préparation, sans démarrage de la narration.
+
+
+**XXXVIII · Balcon de Vesperis et traits des espèces** — Le joueur valide le panorama et étend la référence de Vlad à tous les vampires. Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine.
+
+Les loups-garous ont des canines beaucoup plus saillantes que celles des vampires. Leurs ongles sont encore plus pointus et forment de véritables griffes.

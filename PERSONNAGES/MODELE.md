@@ -22,3 +22,12 @@ Pouvoirs, restrictions, ressources, équipements, blessures, soins, localisation
 
 | Chapitre et source | Changement ou correction | Conséquences et suivi |
 |---|---|---|
+
+
+## Référence visuelle par espèce
+
+Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine.
+
+Les loups-garous ont des canines beaucoup plus saillantes que celles des vampires. Leurs ongles sont encore plus pointus et forment de véritables griffes.
+
+[Modèle validé pour les canines et les ongles de Vlad](IMAGES/Vlad-balcon-Vesperis-v2.png)

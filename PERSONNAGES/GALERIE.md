@@ -78,7 +78,7 @@ La tenue royale reste provisoire. Ignorer les iris rubis. Seule la coupe 3 fait 
 
 ## Enfants de Vlad · Direction visuelle
 
-Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées. Montrer clairement les deux canines et les griffes déployées dans les portraits en pied. Les essais aux griffes rétractées sont refusés.
+Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine. Dans la famille de Vlad, les crocs sont non rétractables, les oreilles légèrement pointues et les ongles peuvent se transformer en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées. Montrer clairement les deux canines et les griffes déployées dans les portraits en pied. Les essais aux griffes rétractées sont refusés.
 
 ### 🟡 Les Treize Premiers-nés · Proposition collective HRP
 
@@ -99,4 +99,17 @@ Griffes déployées, canines apparentes. Le cadrage par rangée ne constitue pas
 
 🔵 Illustration de la situation initiale, préparation XXXVII. Le crépuscule, la chemise ivoire et la couleur de la boisson sont des interprétations visuelles. Aucun chapitre joué.
 
-![Vlad pensif sur la rambarde du balcon de sa chambre](IMAGES/Vlad-balcon-Vesperis.png)
+![Vlad au balcon, référence des canines et des ongles](IMAGES/Vlad-balcon-Vesperis-v2.png)
+
+![Panorama d’Aureval depuis Vesperis](IMAGES/Vlad-panorama-Aureval.png)
+
+🔴 [Ancienne illustration remplacée](IMAGES/Vlad-balcon-Vesperis.png)
+
+
+## Référence visuelle par espèce
+
+Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine.
+
+Les loups-garous ont des canines beaucoup plus saillantes que celles des vampires. Leurs ongles sont encore plus pointus et forment de véritables griffes.
+
+[Modèle validé pour les canines et les ongles de Vlad](IMAGES/Vlad-balcon-Vesperis-v2.png)
