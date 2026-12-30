@@ -24,12 +24,12 @@ Vesperis est un château monumental doté de nombreuses tours, de fortifications
 
 Varden compte **12 000 000 d’habitants** dont 10 millions de vampires et 2 millions de membres des quatre peuples vassaux. [Population et armée](ROYAUME.md) — Sept corps validés, quatre unités proposées.
 
-Troisième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Prochain point — inclusion des contingents vassaux dans les 500 000 militaires ou ajout à cet effectif.
+Troisième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Armées autonomes spécialisées de 600 000 militaires au total. Prochain point — validation ou révision des quatre dirigeants de rang S supérieur après [comparaison visuelle](PERSONNAGES/IMAGES/Varden-Dirigeants-vassaux.png).
 
 Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la validation de la préparation et le signal explicite du joueur avant toute narration.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 0/5 | 5 réponses restantes |
+| Sauvegarde périodique | 3/5 | 2 réponses restantes |
 | Double contrôle indépendant | 0/10 | 10e scène |
 | Audit général | 0/50 | 50e scène |

@@ -88,3 +88,9 @@ Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et n
 - Rangée inférieure — Kaïren, Lyria, Nero, Elina, Noé et Lilith.
 
 Griffes déployées, canines apparentes. Le cadrage par rangée ne constitue pas une échelle de taille. Les robes longues masquent certaines chaussures. Les fiches individuelles priment pour les proportions, les tenues restant des propositions. Aucune scène jouée.
+
+## Dirigeants vassaux · P014 à P017
+
+🟡 Proposition en pied, version 2. Tailles approximatives sur l’image. Fenrik est sous forme humaine. Première version écartée pour les proportions.
+
+![Gorgath, Morgrath, Fenrik et Nyssara](IMAGES/Varden-Dirigeants-vassaux.png)

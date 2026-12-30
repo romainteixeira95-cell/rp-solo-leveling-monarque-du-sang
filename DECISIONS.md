@@ -97,3 +97,7 @@ Vlad ignorait l’opération au moment du scellement.
 - XXVII · 1-2-4-8- — Loups-garous, gargouilles, spectres et goules.
 - XXVIII · 1-2-8-9 — Ces quatre peuples sont sujets de Vlad, vassaux sous leurs propres dirigeants, intégrés à l’armée et à la société. Les quatre noms d’unités suggérés restent ouverts.
 - XXIX · 3 — 1 000 000 de loups-garous, 200 000 gargouilles, 300 000 spectres et 500 000 goules en plus des 10 000 000 de vampires, soit 12 000 000 d’habitants.
+
+- XXX · 2-5-6 — Mobilisation de 5 % par peuple, armées autonomes et légions spécialisées.
+- XXXI · 2 — Les quatre dirigeants sont de rang S supérieur.
+- XXXII · 2 — Comparaison en pied avec prénoms et tailles avant validation. Les quatre profils sont provisoires.

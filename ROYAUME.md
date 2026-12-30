@@ -22,7 +22,13 @@ Les quatre peuples vassaux reconnaissent la souveraineté de Vlad et conservent 
 
 ## Armée permanente
 
-Le joueur a fixé l’effectif à **500 000 militaires** quand seuls les vampires étaient recensés. Préciser si les contingents des quatre peuples vassaux sont compris dans cet effectif ou s’y ajoutent avant de répartir les troupes.
+Les cinq peuples mobilisent chacun 5 % de leur population, soit **600 000 militaires**. Leurs armées sont autonomes sous le commandement suprême de Vlad. Les quatre dirigeants vassaux ont une puissance de rang S supérieur. Les légions sont spécialisées.
+
+- Vampires — 500 000 militaires répartis entre les sept corps.
+- Loups-garous — 50 000 pour l’assaut, la traque et le combat rapproché.
+- Gargouilles — 10 000 pour la défense et le combat aérien.
+- Spectres — 15 000 pour la reconnaissance et l’infiltration.
+- Goules — 25 000 pour le combat de masse et la guerre d’usure.
 
 | Corps validé | Fonction |
 |---|---|
@@ -34,7 +40,7 @@ Le joueur a fixé l’effectif à **500 000 militaires** quand seuls les vampire
 | Guérisseurs écarlates | Soins et régénération |
 | Berserkers sanguinaires | Combat en frénésie contrôlée |
 
-**Propositions en attente** — Crocs lunaires (loups-garous), Sentinelles de pierre (gargouilles), Murmures du voile (spectres) et Dévoreurs (goules). Aucune affectation ni aucun effectif attribué à ces unités.
+**Propositions en attente** — Crocs lunaires (loups-garous), Sentinelles de pierre (gargouilles), Murmures du voile (spectres) et Dévoreurs (goules). Ces noms restent provisoires.
 
 Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 
