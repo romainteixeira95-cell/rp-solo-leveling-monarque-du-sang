@@ -122,3 +122,7 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - XL · 9 — Depuis la création de ses enfants, Vlad s’est progressivement désintéressé des guerres des autres Monarques.
 
 - XLI · 7 — Vlad n’a jamais essayé de briser le sceau. Il ignore s’il en est capable.
+
+- XLII · 9 — Indifférence de Vlad aux responsables du sceau et à leurs intentions.
+- XLIII · 1-3-4 — Assimilation permanente de l’Autorité des Dirigeants, de la manipulation spatiale et de la régénération divine.
+- XLIV — Planche comparative des huit formes demandée. Aucune sélection à ce stade.
