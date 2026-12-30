@@ -26,11 +26,11 @@ Vesperis est un château monumental doté de nombreuses tours, de fortifications
 
 Varden compte **12 000 000 d’habitants** dont 10 millions de vampires et 2 millions de membres des quatre peuples vassaux. [Population et armée](ROYAUME.md) — Sept corps validés, quatre unités proposées.
 
-Douzième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Armées autonomes spécialisées de 600 000 militaires au total. Les [quatre dirigeants de rang S supérieur](PERSONNAGES/IMAGES/Varden-Dirigeants-vassaux.png) sont validés. Fenrik mesure 2,12 m en humain et 2,50 m en loup-garou.
+Treizième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Armées autonomes spécialisées de 600 000 militaires au total. Les [quatre dirigeants de rang S supérieur](PERSONNAGES/IMAGES/Varden-Dirigeants-vassaux.png) sont validés. Fenrik mesure 2,12 m en humain et 2,50 m en loup-garou.
 
 Vlad a été créé en même temps que les autres Monarques. Depuis la création de ses enfants, il s’est progressivement détaché de leurs guerres. Il n’a jamais tenté de briser le sceau et ignore s’il en est capable. Les responsables du sceau et leurs motivations lui sont indifférents. Capacités assimilées validées dans la fiche de Vlad. Étapes 44 à 46 · Combinaison 1-2-7-6, bipède, 3 m, neuf capacités validées. Étape 47 · Vlad peut déployer ses six ailes seules en conservant son apparence humaine de 1,90 m. [Forme validée pour le moment](PERSONNAGES/IMAGES/Vlad-bestial.png).
 
-Étapes 48 à 51 · Dracul, immense faux forgée dans le sang de Vlad et liée à son âme. Six pouvoirs consignés dans sa fiche. Étapes 52 à 55 · [Modèle 1, Rubis](PERSONNAGES/IMAGES/Dracul-propositions.png), 2 m. Vlad comprend et parle toutes les langues. Alimentation déjà établie, sang de toute origine chaque semaine. Étapes 57 à 61 consignées. Étapes 62 à 66 · Forêt des Âmes perdues, [six espèces sauvages et leurs rangs](ROYAUME.md), aucun dragon ni griffon, aucun compagnon animal personnel pour Vlad. Varden est une civilisation médiévale fantastique. Étapes 67 à 70 · Communications, lois et gouvernement consignés dans la fiche du royaume. Étape 71 · [Choix du blason](PERSONNAGES/IMAGES/Varden-armoiries-propositions.png) en attente.
+Étapes 48 à 51 · Dracul, immense faux forgée dans le sang de Vlad et liée à son âme. Six pouvoirs consignés dans sa fiche. Étapes 52 à 55 · [Modèle 1, Rubis](PERSONNAGES/IMAGES/Dracul-propositions.png), 2 m. Vlad comprend et parle toutes les langues. Alimentation déjà établie, sang de toute origine chaque semaine. Étapes 57 à 61 consignées. Étapes 62 à 66 · Forêt des Âmes perdues, [six espèces sauvages et leurs rangs](ROYAUME.md), aucun dragon ni griffon, aucun compagnon animal personnel pour Vlad. Varden est une civilisation médiévale fantastique. Étapes 67 à 70 · Communications, lois et gouvernement consignés dans la fiche du royaume. Étape 71 · [Étreinte](PERSONNAGES/IMAGES/Varden-armoiries-propositions.png), modèle 4, devient le blason officiel de Varden. Étape 72 · Devise éventuelle du royaume.
 
 ## Ouverture prévue, encore à jouer
 
@@ -42,7 +42,7 @@ Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la v
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 4/5 | 1 réponse restante |
+| Sauvegarde périodique | 0/5 | 5 réponses restantes |
 | Double contrôle indépendant | 0/10 | 10e scène |
 | Audit général | 0/50 | 50e scène |
 

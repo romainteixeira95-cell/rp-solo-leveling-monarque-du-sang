@@ -129,6 +129,6 @@ Vlad détient l’autorité suprême. Ses treize enfants participent aux décisi
 
 ## Armoiries
 
-La chauve-souris aux ailes déployées et la goutte de sang cristallisée sont validées. Le modèle reste à choisir.
+Le blason officiel de Varden est **Étreinte**, modèle 4 en bas à droite de la planche. Les ailes noires déployées de la chauve-souris se recourbent autour d’une grande goutte de sang cristallisée, rouge rubis. Leurs pointes se rejoignent presque sous la goutte.
 
 ![Obsidienne, Vermeil, Argent et Étreinte](PERSONNAGES/IMAGES/Varden-armoiries-propositions.png)

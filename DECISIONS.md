@@ -167,3 +167,5 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - LXVIII · 1-2-5-7-8-9 — Six lois inscrites dans ROYAUME.md.
 - LXIX · 1-2-3-4-5-7 — Monarchie absolue, deux conseils, administration déléguée, droit d’audience et régence d’Alaric.
 - LXX · 1-3 — Chauve-souris aux ailes déployées et goutte de sang cristallisée. Quatre dessins proposés.
+
+- LXXI · 4 — Étreinte, blason officiel de Varden. Les ailes noires encadrent une goutte de sang cristallisée.
