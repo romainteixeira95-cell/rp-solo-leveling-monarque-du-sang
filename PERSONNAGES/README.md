@@ -32,5 +32,7 @@
 | P025 | [Second jeune vampire de la boutique](FICHES/P025.md) | Vampire | Inconnu | Chapitre 21 |
 | P026 | [Orven](FICHES/P026.md) | Maître forgeron vampire | Inconnu | Chapitre 22 |
 | P027 | [Agent de l’Association au périmètre](FICHES/P027.md) | Interlocuteur de Choi à Séoul | Inconnu | Chapitre 32 |
+| P028 | [Voix du central](FICHES/P028.md) | Association, liaison radio | Inconnu | Chapitre 34 |
+| P029 | [Go Gunhee](FICHES/P029.md) | Président de l’Association coréenne | Non précisé | Chapitre 35 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P028.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P030.
