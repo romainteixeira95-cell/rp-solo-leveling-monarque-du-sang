@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 43 · Le prix d’un voyage** · Trois ans avant le double donjon.
+**Chapitre 48 · Mon frère** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -44,3 +44,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [Chapitres 39 à 43](CHAPITRES/039-043.md)
+
+[Chapitres 44 à 48](CHAPITRES/044-048.md) · [Patrimoine privé](PATRIMOINE.md)

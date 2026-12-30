@@ -1,0 +1,12 @@
+# Patrimoine privé de Vlad
+
+[Évangéline](PERSONNAGES/FICHES/P007.md) présente le registre au [chapitre 45](CHAPITRES/044-048.md). Le trésor public est exclu.
+
+- Métaux en tonnes — or 12 480, argent 86 400, platine 2 750, orichalque 840, mithril 1 620, adamantine 380.
+- Pierres — 1 850 000 diamants, 3 420 000 rubis, 1 760 000 saphirs, 2 180 000 émeraudes, 8 650 000 autres. Total de 17 860 000.
+- Cristaux de mana — 24 500 000 ordinaires, 3 850 000 supérieurs, 425 000 de haute pureté, 12 800 exceptionnels.
+- 168 000 gemmes de sang et 3 450 noyaux de créatures ancestrales.
+- 18 750 armes, 6 420 armures, 9 850 artefacts, 42 600 œuvres d’art, 186 000 livres et manuscrits.
+- 37 résidences, 128 domaines, 46 mines, 83 vignobles, 214 ateliers et manufactures.
+
+Revenus, participations, vins et réserves complémentaires à évaluer. Au chapitre 46, Choi estime le gramme à 43 000 ₩, le kilo à 43 000 000 ₩, la tonne à 43 000 000 000 ₩ et l’or total à 536 640 000 000 000 ₩. Estimation narrative sans garantie de vente. Une tonne à préparer en mille lingots de 1 kg, aucun transfert.

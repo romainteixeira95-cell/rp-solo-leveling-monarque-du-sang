@@ -168,3 +168,7 @@ Autonomie d’environ un mois, jusqu’à deux mois avec du sang humain. Une cou
 ## Fortune de Vlad · Chapitre 43
 
 Vlad possède d’importantes réserves d’or. Evangeline connaît sa fortune personnelle et les ressources du royaume. Aucun total chiffré ni cours de change établi.
+
+## Chapitres 45 à 48
+
+[Patrimoine privé](PATRIMOINE.md) désormais chiffré en partie. [Sceau](CHAPITRES/044-048.md) intact, isolant, ancré, autoréparateur pour les dégâts mineurs. Le portail rouge suit une ouverture aménagée. Communication privée possible au sommet.

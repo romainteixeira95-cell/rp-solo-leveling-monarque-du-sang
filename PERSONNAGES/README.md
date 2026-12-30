@@ -34,5 +34,8 @@
 | P027 | [Agent de l’Association au périmètre](FICHES/P027.md) | Interlocuteur de Choi à Séoul | Inconnu | Chapitre 32 |
 | P028 | [Voix du central](FICHES/P028.md) | Association, liaison radio | Inconnu | Chapitre 34 |
 | P029 | [Go Gunhee](FICHES/P029.md) | Président de l’Association coréenne | Non précisé | Chapitre 35 |
+| P030 | [Spectre messager](FICHES/P030.md) | Messager d’Alaric | Inconnu | Chapitre 46 |
+| P031 | [Grand maître des forges royales](FICHES/P031.md) | Artisan royal | Inconnu | Chapitre 46 |
+| P032 | [Dirigeant au sommet](FICHES/P032.md) | Interlocuteur de Vlad | Inconnu | Chapitre 48 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P030.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P033.

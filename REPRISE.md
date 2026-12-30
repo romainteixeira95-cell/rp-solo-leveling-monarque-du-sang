@@ -1,6 +1,6 @@
-# Reprise active · Chapitre 43 · Le prix d’un voyage
+# Reprise active · Chapitre 48 · Mon frère
 
-30 décembre 2026 · Jour 1, quarante-trois scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
+30 décembre 2026 · Jour 1, quarante-huit scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -8,13 +8,13 @@ Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’é
 
 Lassé par des millénaires de guerre, Vlad a choisi la neutralité et retiré son peuple du conflit pour développer sa civilisation. La naissance de ses derniers enfants a renforcé sa volonté de privilégier leur sécurité et leur éducation.
 
-Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. L’ouverture volontaire du portail rouge par les Dirigeants fait partie de leur plan. Sur Terre, le portail apparaîtra au cœur de Séoul, en Corée du Sud. La date reste à définir. Aucun franchissement ni disparition définitive du sceau ne sont acquis.
+Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. L’ouverture volontaire du portail rouge par les Dirigeants fait partie de leur plan. Sur Terre, le portail est apparu au cœur de Séoul, en Corée du Sud. La date reste à définir. Aucun franchissement ni disparition définitive du sceau ne sont acquis.
 
 **Contexte HRP** — Durant la guerre originelle, Vlad a personnellement massacré une grande partie des forces des Dirigeants. Ces derniers voulaient venger leurs pertes. Ils craignaient aussi le potentiel de son assimilation sanguine, la propagation de la vampirisation et la croissance de la civilisation vampire. Ils ont profité du retrait volontaire de Vlad pour sceller la dimension par surprise, à son insu.
 
 Vlad ignorait l’opération au moment du scellement. Vlad a découvert le sceau par la suite. Cette découverte l’a laissé indifférent, car l’isolement convenait à la vie tranquille qu’il souhaitait mener avec ses enfants et son peuple. Il n’a jamais essayé de briser le sceau et ignore s’il en est capable. Les responsables et leurs motivations lui sont indifférents.
 
-Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliera la forêt des Âmes perdues, à plusieurs kilomètres d’Aureval, au cœur de Séoul.
+Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge relie la forêt des Âmes perdues, à plusieurs kilomètres d’Aureval, au cœur de Séoul.
 
 Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine. Dans la famille de Vlad, les crocs sont non rétractables, les oreilles légèrement pointues et les ongles peuvent se transformer en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 
@@ -34,23 +34,21 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 43 · État actuel
+## Chapitre 48 · Mon frère
 
-[Chapitres 39 à 43](CHAPITRES/039-043.md)
+[Chapitres 44 à 48](CHAPITRES/044-048.md)
 
-Jour 1, heure indéterminée. Dîner en cours dans la grande salle à manger de Vesperis. Lilith sur les genoux de Vlad. Les treize enfants et les chasseurs sont présents. Vlad maintient une fenêtre audiovisuelle d’environ deux mètres vers le périmètre de sécurité à Séoul. Le portail rouge reste bloqué. Aucun franchissement. Seul Vlad a reconnu la magie des Dirigeants dans la structure. Il ne leur a pas attribué l’ouverture devant les autres.
+Vlad au plus haut sommet enneigé de Varden, seul devant la projection du Dirigeant P032. Dernière question du Dirigeant — « Pourquoi m’appelles-tu aujourd’hui, Vlad ? » Aucun combat. Le sceau reste intact. Le château n’entend pas. Les treize enfants et les chasseurs sont au dîner, Lilith confiée à Isabella. Fenêtre audiovisuelle vers Séoul vue pour la dernière fois à table. L’agent P027 tient le téléphone sur haut-parleur du côté de Séoul. Go Gunhee intervient par la voix. Aucune pièce d’identité émise ni visite autorisée. Les treize enfants souhaitent venir. Aucun départ décidé. La régence en cas d’absence simultanée reste à régler. Go a entendu la menace conditionnelle de Vlad. Aucun acte hostile, ordre ou changement de loi. La question de la légitime défense des chasseurs reste ouverte.
 
-L’agent P027 tient le téléphone sur haut-parleur du côté de Séoul. Go Gunhee intervient par la voix. Aucune pièce d’identité émise ni visite autorisée. Les treize enfants souhaitent venir. Aucun départ décidé. La régence en cas d’absence simultanée reste à régler. Go a entendu la menace conditionnelle de Vlad. Aucun acte hostile, ordre ou changement de loi. La question de la légitime défense des chasseurs reste ouverte.
-
-Choi accepte l’invitation à voir le trésor privé après le repas. Evangeline connaît l’inventaire et les ressources de Varden. Montant, quantité d’or et valeur en wons non annoncés. Elle demande si elle peut montrer une gemme de sang à Choi, sans en avoir encore créé pour lui. Aucune vente, expertise ou traversée. Lucian attend toujours de présenter sa solution.
+Choi accepte l’invitation à voir le trésor privé après le repas. Evangeline connaît l’inventaire et les ressources de Varden. [Patrimoine](PATRIMOINE.md) annoncé. Préparation d’une tonne demandée. Forgeron attendu, équipements promis. Lucian a proposé une porte sélective encore théorique.
 
 Vlad porte encore chemise blanche entrouverte et pantalon noir, pieds nus. Choi a un verre de lunettes fissuré. La restriction du passage vers Séoul subsiste. Le retour des chasseurs, le projet du soleil miniature, la nuit avec Lilith, le projet des araignées et la visite conditionnelle avec Alaric restent ouverts.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
 | Sauvegarde périodique | 0/5 | 5 réponses restantes |
-| Double contrôle indépendant | 3/10 | 50e scène |
-| Audit général | 43/50 | 50e scène |
+| Double contrôle indépendant | 8/10 | 50e scène |
+| Audit général | 48/50 | 50e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 
