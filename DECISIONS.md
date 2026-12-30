@@ -13,7 +13,7 @@ Synthèse HRP. Les numéros renvoient à leur menu d’origine. Aucune scène jo
 | Pouvoirs | 1-2-3-4-5-6-8-9 | Huit pouvoirs retenus. Domaine écarlate écarté. |
 | Assimilation | 1 puis 9 | Permanente, sans limitation particulière. |
 | Particularités | 1-3-4-5-6-7--8-9 | Huit traits retenus. Crocs rétractables écartés. |
-| Alimentation | 3 puis 8 | Sang de toute origine chaque semaine. |
+| Alimentation | 3 puis 8 | Sang de toute origine, fréquence révisée au chapitre 42. |
 | Privation | 1-2-3-6 | Affaiblissement, régénération réduite, soif et risque de frénésie. |
 | Vampirisation | 9 puis 3 | Transmission secondaire selon un rituel commun. |
 | Société | 1-2-3-5-6-7-8-9 | [Organisation du royaume](ROYAUME.md). |
@@ -149,7 +149,7 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - LII · 1 — Rubis, sang cristallisé.
 - LIII · 1 — Dracul mesure 2 m.
 - LIV · 7 et LV · 8 — Compréhension et expression universelles.
-- LVI · Question redondante écartée. Choix antérieurs 3 puis 8 maintenus, sang de toute origine chaque semaine.
+- LVI · Question redondante écartée. Choix antérieurs 3 puis 8 maintenus, sang de toute origine, fréquence révisée au chapitre 42.
 
 - LVII · 1 — Chemise blanche entrouverte, pantalon noir et pieds nus.
 - LVIII · 7-8 — Routines individuelles des treize enfants déléguées au MJ.
@@ -182,3 +182,5 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - LXXX · 8 — Choix délégué au MJ. Tradition orale inégale parmi les cinq peuples, sans connaissance de la Terre moderne.
 
 - LXXXI · 9 — Préparation terminée à la demande du joueur. Aucun démarrage du RP sans son autorisation explicite. Aucune scène jouée.
+
+- Chapitre 42 · Correction explicite pour tous les vampires. Autonomie d’environ un mois, jusqu’à deux mois avec du sang humain. Une coupe suffit, sans boire à la source. Une morsure seule ne transforme pas un humain.

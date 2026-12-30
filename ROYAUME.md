@@ -159,3 +159,12 @@ Ces récits anciens ne renseignent personne sur la Terre moderne. Les goules pou
 ### Vesperis · Le château royal
 
 ![Grand pont et porte du palais](PERSONNAGES/IMAGES/Vesperis-chateau.png)
+
+
+## Alimentation vampirique · Chapitre 42
+
+Autonomie d’environ un mois, jusqu’à deux mois avec du sang humain. Une coupe suffit, sans boire à la source. Une morsure seule ne transforme pas un humain.
+
+## Fortune de Vlad · Chapitre 43
+
+Vlad possède d’importantes réserves d’or. Evangeline connaît sa fortune personnelle et les ressources du royaume. Aucun total chiffré ni cours de change établi.

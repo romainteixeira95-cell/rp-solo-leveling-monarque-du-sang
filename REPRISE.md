@@ -1,6 +1,6 @@
-# Reprise active · Chapitre 38 · La chaleur du soleil
+# Reprise active · Chapitre 43 · Le prix d’un voyage
 
-30 décembre 2026 · Jour 1, trente-huit scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
+30 décembre 2026 · Jour 1, quarante-trois scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -30,25 +30,27 @@ Quinzième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAG
 
 Vlad a été créé en même temps que les autres Monarques. Depuis la création de ses enfants, il s’est progressivement détaché de leurs guerres. Il n’a jamais tenté de briser le sceau et ignore s’il en est capable. Les responsables du sceau et leurs motivations lui sont indifférents. Capacités assimilées validées dans la fiche de Vlad. Étapes 44 à 46 · Combinaison 1-2-7-6, bipède, 3 m, neuf capacités validées. Étape 47 · Vlad peut déployer ses six ailes seules en conservant son apparence humaine de 1,90 m. [Forme validée pour le moment](PERSONNAGES/IMAGES/Vlad-bestial.png).
 
-Étapes 48 à 51 · Dracul, immense faux forgée dans le sang de Vlad et liée à son âme. Six pouvoirs consignés dans sa fiche. Étapes 52 à 55 · [Modèle 1, Rubis](PERSONNAGES/IMAGES/Dracul-propositions.png), 2 m. Vlad comprend et parle toutes les langues. Alimentation déjà établie, sang de toute origine chaque semaine. Étapes 57 à 61 consignées. Étapes 62 à 66 · Forêt des Âmes perdues, [six espèces sauvages et leurs rangs](ROYAUME.md), aucun dragon ni griffon, aucun compagnon animal personnel pour Vlad. Varden est une civilisation médiévale fantastique. Étapes 67 à 70 · Communications, lois et gouvernement consignés dans la fiche du royaume. Étape 71 · [Étreinte](PERSONNAGES/IMAGES/Varden-armoiries-propositions.png), modèle 4, devient le blason officiel de Varden. Devise « La nuit nous appartient. » Couleurs officielles — noir, rouge sang et argent.
+Étapes 48 à 51 · Dracul, immense faux forgée dans le sang de Vlad et liée à son âme. Six pouvoirs consignés dans sa fiche. Étapes 52 à 55 · [Modèle 1, Rubis](PERSONNAGES/IMAGES/Dracul-propositions.png), 2 m. Vlad comprend et parle toutes les langues. Alimentation déjà établie, sang de toute origine environ chaque mois, jusqu’à deux mois avec du sang humain (ch. 42). Étapes 57 à 61 consignées. Étapes 62 à 66 · Forêt des Âmes perdues, [six espèces sauvages et leurs rangs](ROYAUME.md), aucun dragon ni griffon, aucun compagnon animal personnel pour Vlad. Varden est une civilisation médiévale fantastique. Étapes 67 à 70 · Communications, lois et gouvernement consignés dans la fiche du royaume. Étape 71 · [Étreinte](PERSONNAGES/IMAGES/Varden-armoiries-propositions.png), modèle 4, devient le blason officiel de Varden. Devise « La nuit nous appartient. » Couleurs officielles — noir, rouge sang et argent.
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 38 · État actuel
+## Chapitre 43 · État actuel
 
-[Chapitres 34 à 38](CHAPITRES/034-038.md)
+[Chapitres 39 à 43](CHAPITRES/039-043.md)
 
 Jour 1, heure indéterminée. Dîner en cours dans la grande salle à manger de Vesperis. Lilith sur les genoux de Vlad. Les treize enfants et les chasseurs sont présents. Vlad maintient une fenêtre audiovisuelle d’environ deux mètres vers le périmètre de sécurité à Séoul. Le portail rouge reste bloqué. Aucun franchissement. Seul Vlad a reconnu la magie des Dirigeants dans la structure. Il ne leur a pas attribué l’ouverture devant les autres.
 
-L’agent P027 tient le téléphone en haut-parleur du côté de Séoul. Go Gunhee intervient uniquement par téléphone. Vlad envisage de tenter un passage réservé aux chasseurs et rappelle sa promesse de faire découvrir le soleil à Lilith. Elle veut en sentir la chaleur avec son père. Go propose d’organiser un lever de soleil en bord de mer si la visite devient possible. Il demande si Vlad et Lilith auraient un moyen de rentrer à Varden. Réponse en attente. Aucun essai physique, accord définitif de visite ou ordre donné. L’information des proches des chasseurs reste à confirmer.
+L’agent P027 tient le téléphone sur haut-parleur du côté de Séoul. Go Gunhee intervient par la voix. Aucune pièce d’identité émise ni visite autorisée. Les treize enfants souhaitent venir. Aucun départ décidé. La régence en cas d’absence simultanée reste à régler. Go a entendu la menace conditionnelle de Vlad. Aucun acte hostile, ordre ou changement de loi. La question de la légitime défense des chasseurs reste ouverte.
+
+Choi accepte l’invitation à voir le trésor privé après le repas. Evangeline connaît l’inventaire et les ressources de Varden. Montant, quantité d’or et valeur en wons non annoncés. Elle demande si elle peut montrer une gemme de sang à Choi, sans en avoir encore créé pour lui. Aucune vente, expertise ou traversée. Lucian attend toujours de présenter sa solution.
 
 Vlad porte encore chemise blanche entrouverte et pantalon noir, pieds nus. Choi a un verre de lunettes fissuré. La restriction du passage vers Séoul subsiste. Le retour des chasseurs, le projet du soleil miniature, la nuit avec Lilith, le projet des araignées et la visite conditionnelle avec Alaric restent ouverts.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
 | Sauvegarde périodique | 0/5 | 5 réponses restantes |
-| Double contrôle indépendant | 8/10 | 40e scène |
-| Audit général | 38/50 | 50e scène |
+| Double contrôle indépendant | 3/10 | 50e scène |
+| Audit général | 43/50 | 50e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 
