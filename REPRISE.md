@@ -1,6 +1,6 @@
-# Reprise active · Chapitre 63 · Le prix de la patience
+# Reprise active · Chapitre 66 · Au pied des gradins
 
-30 décembre 2026 · Jour 1, soixante-trois scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
+30 décembre 2026 · Jour 1, soixante-six scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -34,21 +34,19 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 63 · Le prix de la patience
+## Chapitre 66 · Au pied des gradins
 
-[Chapitres 59 à 63](CHAPITRES/059-063.md)
+[Chapitres 64 à 66](CHAPITRES/064-066.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md)
 
-**Pause HRP après le chapitre 63.** [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) en vigueur. Reprendre au dîner sans rejouer la scène. Heure locale indéterminée. Les numéros du menu déjà présenté restent valides jusqu’à la réponse du joueur. Ne pas réafficher le menu en HRP. Le dernier échange sur les règles ne sélectionne aucun choix. Les deux réponses de fond HRP après le chapitre 63 comptent uniquement pour la sauvegarde. Sauvegarde exceptionnelle de la directive sans remise à zéro.
-
-Jour 1 à Vesperis, dîner toujours en cours. Ciel rouge sang et deux lunes argentées. Vlad humain, pieds nus, chemise ouverte et pantalon noir, Lilith sur ses genoux. Les treize enfants et les chasseurs sont présents. Choi a toujours un verre fissuré. Balthazar attend le choix des équipements après ses estimations, Évangéline explique l’argent de poche. Aucun montant ni catégorie validé. Préparation de la [tonne d’or](PATRIMOINE.md) en cours. Réserve sur accord de Vlad. Trésor après le dîner, puis terrain pour essais et rencontre avec les quatre souverains convoqués.
+Jour 1, nuit, heure locale indéterminée. Terrain d’entraînement de Vesperis sous le ciel rouge sang, deux lunes argentées. Vlad humain, pieds nus, chemise ouverte et pantalon noir, porte Lilith. Les treize enfants et les chasseurs ont quitté le trésor avec lui. Les quatre souverains sont arrivés. Balthazar attend les essais de Choi. Équipement de commandant pour chacun, cinq à sept jours estimés après les essais. Aucun test effectué. Choi souhaite rassurer les proches. Lunettes fissurées. Évangéline doit préparer son projet et son budget. Ni financement ni argent de poche promis. [Mille lingots](PATRIMOINE.md) prêts, trésor refermé.
 
 Les sept projections ont disparu. Sceau levé et portail rouge fermé, aucune protection de remplacement. Seule la destination est repérée. Vlad ouvrira son passage après les préparatifs avec le forgeron et accompagnera les chasseurs avec ses enfants volontaires. Les treize ont confirmé leur participation. Les aînés se relaieront. Projet de maison en montagne avec quatorze chambres. Apprentissage des portails envisagé, sans transmission pour le moment. Alaric prépare une liste complète pour la régence. Quatre premières pistes, aucune nomination. Aucun départ ni document délivré. L’état actuel de la fenêtre audiovisuelle reste à vérifier. Aucun savoir du sommet transmis aux humains au-delà de la levée du sceau. Promesses maintenues envers Lilith et Alaric, soleil miniature, araignées et légitime défense à suivre.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 2/5 | 3 réponses de fond restantes |
-| Double contrôle indépendant | 3/10 | 70e scène |
-| Audit général | 13/50 | 100e scène |
+| Sauvegarde périodique | 0/5 | 5 réponses de fond restantes |
+| Double contrôle indépendant | 6/10 | 70e scène |
+| Audit général | 16/50 | 100e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 

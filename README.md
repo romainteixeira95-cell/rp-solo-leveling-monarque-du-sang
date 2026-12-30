@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 63 · Le prix de la patience** · Trois ans avant le double donjon.
+**Chapitre 66 · Au pied des gradins** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -52,3 +52,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 54 à 58](CHAPITRES/054-058.md)
 
 [Chapitres 59 à 63](CHAPITRES/059-063.md)
+
+[Chapitres 64 à 66](CHAPITRES/064-066.md)

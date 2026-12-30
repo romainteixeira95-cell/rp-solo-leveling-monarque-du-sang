@@ -40,3 +40,7 @@ En général quatre à six entrées. Aucun minimum à remplir. Dix au maximum ab
 Contrôle du texte disponible des chapitres 59 à 63. Les cinq menus contiennent chacun dix entrées, même pendant le dîner. Les cinq en-têtes omettent l’heure. Les propositions de contacter Go ou de gagner le trésor reviennent aux chapitres 60 à 63. Plusieurs réactions collectives et questions finales ralentissent le repas. Le tour de parole du 59 répondait à une demande explicite de confirmation individuelle.
 
 Corrections actives dès la reprise. Indiquer l’heure indéterminée, resserrer les menus selon les enjeux, préserver les réponses libres et les sujets en attente, varier les réactions, faire avancer la scène sans relance artificielle. Maintenir le choix des équipements et de l’argent de poche ouvert. Aucune scène supplémentaire jouée. Au contrôle du 70, réexaminer les scènes 61 à 70 et relever les éventuelles récidives.
+
+## Sauvegarde 66
+
+Deux réponses HRP puis trois scènes valides. Heure indéterminée indiquée, menus de 6, 7 et 5 possibilités avec action libre. Le 64 suit le menu révisé du 63. Au 66, respecter 1 puis 6 sans accord financier ni engagement militaire. Le retour des options financières au 65 reste sans effet. Réduire les interventions de groupe, garder la suite ouverte. Les chapitres 64 et 65 sont synthétisés, avec entrées et embranchements consignés. Maintenir le double contrôle au 70.
