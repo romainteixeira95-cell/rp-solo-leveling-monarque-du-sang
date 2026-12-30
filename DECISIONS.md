@@ -34,6 +34,6 @@ Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de nai
 
 **Taille de Vlad** — Choix 4, 1,90 m sous forme humaine.
 
-**Morphologie de Vlad** — Choix 5, physique de mannequin, proportions harmonieuses, élégance naturelle et musculature équilibrée.
+**Morphologie de Vlad** — Choix 8, physique surnaturel, symétrie presque parfaite, proportions idéalisées et beauté divine. Cette dernière réponse remplace le choix 5.
 
 [Reprise active](REPRISE.md)
