@@ -139,3 +139,9 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - XLVI · 1 à 9 — Les neuf capacités de la forme originelle sont validées dans la fiche de Vlad.
 
 - XLVII · 1 — Seule transformation partielle retenue, le déploiement des six ailes sous apparence humaine.
+
+- XLVIII · 2 — Immense faux.
+- XLIX · 2 puis 9 — Forgée dans le sang de Vlad et liée à son âme.
+- L · Choix délégué au MJ — Tranchage dimensionnel, Hémorragie éternelle, Absorption vitale, Destruction magique, Indestructibilité et Onde écarlate.
+- LI · Nom donné par le joueur — Dracul.
+- LII · Quatre apparences proposées, aucune sélection.

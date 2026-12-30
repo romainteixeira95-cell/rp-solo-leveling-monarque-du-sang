@@ -141,3 +141,10 @@ Vlad reste debout sur ses deux jambes. La tête et la fourrure reprennent la Cha
 Griffes recourbées, fourrure épaisse et crocs découverts. [Essai avant correction de la main](IMAGES/Vlad-bestial-essai.png).
 
 ![Vlad en pied](IMAGES/Vlad-bestial.png)
+
+
+## Dracul · Faux de Vlad
+
+Quatre propositions visuelles en attente de sélection. Les légendes désignent les motifs.
+
+![Rubis, Couronne, Noctule et Éclipse](IMAGES/Dracul-propositions.png)
