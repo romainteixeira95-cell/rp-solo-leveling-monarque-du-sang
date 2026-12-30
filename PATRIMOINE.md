@@ -10,3 +10,5 @@
 - 37 résidences, 128 domaines, 46 mines, 83 vignobles, 214 ateliers et manufactures.
 
 Revenus, participations, vins et réserves complémentaires à évaluer. Au chapitre 46, Choi estime le gramme à 43 000 ₩, le kilo à 43 000 000 ₩, la tonne à 43 000 000 000 ₩ et l’or total à 536 640 000 000 000 ₩. Estimation narrative sans garantie de vente. Une tonne à préparer en mille lingots de 1 kg, aucun transfert.
+
+[Chapitres 59 à 63](CHAPITRES/059-063.md) · Préparation des mille lingots engagée. Ouverture sur accord de Vlad. Balthazar est autorisé à employer les matériaux privés pour les chasseurs. Aucun budget personnel fixé.
