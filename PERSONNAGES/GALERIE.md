@@ -136,7 +136,7 @@ Vlad reste debout sur ses deux jambes. La tête et la fourrure reprennent la Cha
 ![Vlad en pied](IMAGES/Vlad-forme-1-2-7-6.png)
 
 
-### Vlad · Variante bestiale à valider
+### Vlad · Variante bestiale validée pour le moment
 
 Griffes recourbées, fourrure épaisse et crocs découverts. [Essai avant correction de la main](IMAGES/Vlad-bestial-essai.png).
 
