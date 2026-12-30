@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 23 · Le soleil dans la poche** · Trois ans avant le double donjon.
+**Chapitre 28 · Des nouvelles de l’autre côté** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -32,3 +32,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [Chapitres 19 à 23](CHAPITRES/019-023.md)
+
+
+[Chapitres 24 à 28](CHAPITRES/024-028.md)
