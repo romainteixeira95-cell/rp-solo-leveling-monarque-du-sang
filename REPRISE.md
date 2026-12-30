@@ -1,6 +1,6 @@
-# Reprise active · Chapitre 28 · Des nouvelles de l’autre côté
+# Reprise active · Chapitre 33 · Tous vivants
 
-30 décembre 2026 · Jour 1, vingt-huit scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
+30 décembre 2026 · Jour 1, trente-trois scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -34,21 +34,21 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 28 · État actuel
+## Chapitre 33 · État actuel
 
-[Chapitres 24 à 28](CHAPITRES/024-028.md)
+[Chapitres 29 à 33](CHAPITRES/029-033.md)
 
-Jour 1, heure indéterminée. Dîner en cours dans la grande salle à manger de Vesperis. Lilith sur les genoux de Vlad. Les treize enfants comprennent et parlent désormais toutes les langues de façon permanente. Ils ont entendu le récit de Vlad sur le portail et la rencontre en forêt. Choi et son équipe sont invités sous sa protection. Ils ont vu la transmission linguistique. Le téléphone a été rendu à Choi.
+Jour 1, heure indéterminée. Dîner en cours dans la grande salle à manger de Vesperis. Lilith sur les genoux de Vlad. Les treize enfants et les chasseurs sont présents. Vlad maintient une fenêtre audiovisuelle d’environ deux mètres vers le périmètre de sécurité à Séoul. Le portail rouge reste bloqué. Aucun franchissement. Seul Vlad a reconnu la magie des Dirigeants dans la structure. Il ne leur a pas attribué l’ouverture devant les autres.
 
-Les goules ont découvert les humains, pas le passage. Le sceau est intact, la sortie bloquée. L’identité de ceux qui ont ouvert le passage et la condition réelle de sortie restent inconnues des convives. Aucune surveillance ordonnée. Lilith demande si les proches des chasseurs savent qu’ils vont bien. Choi confirme que le contact est coupé et demande à Vlad si un message pourrait passer. Aucune tentative ni promesse.
+Choi, debout devant la fenêtre, a confirmé que toute son équipe est en vie, demandé de prévenir les proches et communiqué un premier rapport à l’agent P027. Les proches ne sont pas encore confirmés informés. Choi veut un contact avec le siège et déconseille toute intervention hostile. L’agent demande à Choi si le roi entend les échanges. Choi confirme, puis laisse la parole à Vlad. Aucune réponse jouée.
 
-Vlad porte encore chemise blanche entrouverte et pantalon noir, pieds nus. Choi a un verre de lunettes fissuré. La restriction du passage vers Séoul subsiste. Les responsables restent inconnus de Vlad. Le retour des chasseurs, le projet du soleil miniature, la nuit avec Lilith, le projet des araignées et la visite conditionnelle avec Alaric restent ouverts.
+Vlad porte encore chemise blanche entrouverte et pantalon noir, pieds nus. Choi a un verre de lunettes fissuré. La restriction du passage vers Séoul subsiste. Le retour des chasseurs, le projet du soleil miniature, la nuit avec Lilith, le projet des araignées et la visite conditionnelle avec Alaric restent ouverts.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
 | Sauvegarde périodique | 0/5 | 5 réponses restantes |
-| Double contrôle indépendant | 8/10 | 30e scène |
-| Audit général | 28/50 | 50e scène |
+| Double contrôle indépendant | 3/10 | 40e scène |
+| Audit général | 33/50 | 50e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 

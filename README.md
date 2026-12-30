@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 28 · Des nouvelles de l’autre côté** · Trois ans avant le double donjon.
+**Chapitre 33 · Tous vivants** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -35,3 +35,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [Chapitres 24 à 28](CHAPITRES/024-028.md)
+
+
+[Chapitres 29 à 33](CHAPITRES/029-033.md)
