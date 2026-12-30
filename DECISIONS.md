@@ -85,3 +85,7 @@ Vlad ignorait l’opération au moment du scellement.
 
 - XX · 1 — Palais sur un éperon rocheux relié aux tours par un grand pont.
 - XXI · 4 — Vesperis.
+
+- XXII · 1 — Les treize enfants habitent à Vesperis auprès de Vlad, chacun dans ses appartements.
+- XXIII · 2 — Château monumental, tours, fortifications, cours intérieures et quartiers militaires.
+- XXIV · 5 — Varden compte **10 000 000 de vampires**, toutes générations confondues, civils, nobles et militaires inclus.

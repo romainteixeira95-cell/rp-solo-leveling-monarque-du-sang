@@ -20,12 +20,16 @@ Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et n
 
 Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux captent les dernières lueurs du soir.
 
-Le premier lot de cinq réponses est sauvegardé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Prochain point — résidence des enfants de Vlad.
+Vesperis est un château monumental doté de nombreuses tours, de fortifications, de cours intérieures et de quartiers militaires. Vlad et ses treize enfants y résident habituellement. Chaque enfant dispose de ses propres appartements. La présence de chacun au début du récit reste à établir.
+
+Varden compte **10 000 000 de vampires**, toutes générations confondues, civils, nobles et militaires inclus.
+
+Deuxième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Prochain point — effectif de l’armée permanente de Varden.
 
 Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la validation de la préparation et le signal explicite du joueur avant toute narration.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 2/5 | 3 réponses restantes |
+| Sauvegarde périodique | 0/5 | 5 réponses restantes |
 | Double contrôle indépendant | 0/10 | 10e scène |
 | Audit général | 0/50 | 50e scène |

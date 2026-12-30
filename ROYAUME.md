@@ -4,6 +4,12 @@ Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe un
 
 Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux captent les dernières lueurs du soir.
 
+Vesperis est un château monumental doté de nombreuses tours, de fortifications, de cours intérieures et de quartiers militaires. Vlad et ses treize enfants y résident habituellement. Chaque enfant dispose de ses propres appartements. La présence de chacun au début du récit reste à établir.
+
+## Population
+
+Varden compte **10 000 000 de vampires**, toutes générations confondues, civils, nobles et militaires inclus. L’effectif de l’armée permanente reste à déterminer.
+
 Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 
 ## Lignée
