@@ -1,6 +1,6 @@
 # Galerie des personnages
 
-Coiffure n° 3 validée. Visage n° 1 validé, Le Séraphin. Rattacher chaque image à la fiche correspondante. Conserver les références remplacées avec leur statut.
+Coiffure n° 3 validée. Visage officiel de Vlad — [portrait pensif](IMAGES/Vlad-pensif.png), yeux bleu glacial. Rattacher chaque image à la fiche correspondante. Conserver les références remplacées avec leur statut.
 
 🟢 Modèle validé · 🔵 Scène · 🟡 Proposition · 🔴 Refus ou remplacement
 
@@ -9,16 +9,16 @@ Coiffure n° 3 validée. Visage n° 1 validé, Le Séraphin. Rattacher chaque im
 | P000 | [Planche 1 · HRP](IMAGES/Vlad-coiffures-1-3.png) | 🟢 Coupe 3 uniquement | Vlad, forme humaine, cheveux noir de jais | Mi-longs sauvages, portrait de droite. Coupes 1 et 2 écartées. |
 | P000 | [Planche 2 · HRP](IMAGES/Vlad-coiffures-4-6.png) | 🔴 Écartée | Vlad, forme humaine, cheveux noir de jais | Coupe 3 retenue |
 | P000 | [Planche 3 · HRP](IMAGES/Vlad-coiffures-7-9.png) | 🔴 Écartée | Vlad, forme humaine, cheveux noir de jais | Coupe 3 retenue |
-| P000 | [Visages 1 à 3](IMAGES/Vlad-visages-1-3.png) | 🟢 Visage 1 uniquement | Vlad, coupe 3 | Le Séraphin, portrait de gauche. Visages 2 et 3 écartés. |
+| P000 | [Visages 1 à 3](IMAGES/Vlad-visages-1-3.png) | 🔴 Remplacé | Vlad, coupe 3 | Le portrait pensif remplace le Séraphin initial. |
 | P000 | [Visages 4 à 6](IMAGES/Vlad-visages-4-6.png) | 🔴 Écartée | Vlad, coupe 3 | Visage 1 retenu |
 | P000 | [Iris 1 à 3](IMAGES/Vlad-iris-1-3.png) | 🔴 Écartée | Vlad, Le Séraphin, coupe 3 | Iris 5 retenu |
 | P000 | [Iris 4 à 6](IMAGES/Vlad-iris-4-6.png) | 🟢 Iris 5 | Forme humaine | Bleu glacial, portrait central. 4 et 6 écartés. |
 | P000 | [Iris 7 à 9](IMAGES/Vlad-iris-7-9.png) | 🔴 Écartée | Vlad, Le Séraphin, coupe 3 | Iris 5 retenu |
-| P000 | [Mannequin 1 à 3](IMAGES/Vlad-mannequin-1-3.png) | 🟡 Proposition | Coupe 3, yeux bleu glacial | HRP, choix en attente |
-| P000 | [Mannequin 4 à 6](IMAGES/Vlad-mannequin-4-6.png) | 🟡 Proposition | Coupe 3, yeux bleu glacial | HRP, choix en attente |
-| P000 | [Portrait pensif](IMAGES/Vlad-pensif.png) | 🟡 Proposition | Le Séraphin, yeux bleu glacial | HRP, expression à valider |
+| P000 | [Mannequin 1 à 3](IMAGES/Vlad-mannequin-1-3.png) | 🔴 Écartée | Coupe 3, yeux bleu glacial | Portrait pensif retenu |
+| P000 | [Mannequin 4 à 6](IMAGES/Vlad-mannequin-4-6.png) | 🔴 Écartée | Coupe 3, yeux bleu glacial | Portrait pensif retenu |
+| P000 | [Portrait pensif](IMAGES/Vlad-pensif.png) | 🟢 Visage officiel | Vlad, yeux bleu glacial | Traits validés, expression variable |
 
-## Vlad · Étude d’expression
+## Vlad · Visage officiel
 
 ![Vlad, pensif et sûr de lui](IMAGES/Vlad-pensif.png)
 
@@ -26,7 +26,7 @@ La pose, la tenue et la chevalière restent des propositions.
 
 ## Vlad · Nouveaux visages de mannequin
 
-Le Séraphin reste la référence active. Les noms désignent des variantes. Les marques, bijoux et vêtements sont facultatifs.
+Ces essais sont archivés. Les noms désignent des variantes. Les marques, bijoux et vêtements sont facultatifs.
 
 ![1. Apollon · 2. Velours · 3. Fauve](IMAGES/Vlad-mannequin-1-3.png)
 
@@ -48,9 +48,9 @@ Variante 9, œil droit de Vlad rubis, œil gauche doré. Seule la variante 5, bl
 
 ![7. Noir abyssal · 8. Rouge cerclé d’or · 9. Hétérochromie rubis et or](IMAGES/Vlad-iris-7-9.png)
 
-## Vlad · Visage officiel et variantes archivées
+## Vlad · Premiers essais archivés
 
-Seul le portrait de gauche de la première planche des visages fait référence pour les traits. Ignorer la couleur rubis de ces anciens essais. La tenue reste provisoire. Les noms des variantes ne définissent ni la personnalité ni les titres de Vlad.
+Le portrait pensif remplace cette première référence. Ignorer la couleur rubis de ces anciens essais. La tenue reste provisoire. Les noms des variantes ne définissent ni la personnalité ni les titres de Vlad.
 
 ### 1. Le Séraphin · 2. Le Conquérant · 3. Le Renard
 

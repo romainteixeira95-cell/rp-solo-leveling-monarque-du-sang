@@ -47,3 +47,5 @@ Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de nai
 **Modèle du visage de Vlad** — Choix 1, Le Séraphin. La validation porte sur les traits du visage. La couleur des iris et la tenue restent ouvertes.
 
 **Iris de Vlad** — Choix 5, bleu glacial aux deux yeux. Les six propositions de mannequin ne remplacent pas encore Le Séraphin.
+
+**Visage définitif de Vlad** — « Parfait ce sera son visage ». Le [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png) devient la référence des traits du visage à la place du Séraphin initial. La coiffure et les iris restent inchangés.
