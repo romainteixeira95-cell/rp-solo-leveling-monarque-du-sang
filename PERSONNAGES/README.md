@@ -4,7 +4,7 @@
 
 | Identifiant | Personnage | Lien | Âge réel / apparent en années | Statut |
 |---|---|---|---|---|
-| P000 | [Vlad, Monarque du Sang](FICHES/P000.md) | Protagoniste | À définir | Partiellement défini |
+| P000 | [Vlad, Monarque du Sang](FICHES/P000.md) | Protagoniste | À définir / 23 (forme humaine) | Partiellement défini |
 | P001 | [Alaric](FICHES/P001.md) | Fils | 18 500 / 32 | Validé |
 | P002 | [Seraphina](FICHES/P002.md) | Fille | 17 200 / 30 | Validé |
 | P003 | [Valéria](FICHES/P003.md) | Fille | 15 800 / 28 | Validé |

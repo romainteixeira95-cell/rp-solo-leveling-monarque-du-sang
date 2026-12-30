@@ -30,4 +30,6 @@ Choix 1 du joueur — « 1 je valide les 13 enfants on passe à la création de 
 
 Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de naissance, leurs âges, apparences, personnalités, pouvoirs, activités et relations. Les illustrations restent à créer sur demande. Le joueur a ensuite choisi librement « vlad » comme nom originel du Monarque, transcrit Vlad.
 
+**Âge apparent de Vlad** — Choix 3, 23 ans sous forme humaine. Son âge réel reste à définir.
+
 [Reprise active](REPRISE.md)
