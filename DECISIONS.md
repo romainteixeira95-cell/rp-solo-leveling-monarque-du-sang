@@ -69,3 +69,14 @@ Vlad ignorait l’opération au moment du scellement.
 **Origine du portail rouge** — Précision libre du joueur « ils non seulement ouvert le portail ce n’était pas un accident cela faisait partie du plan des dirigeants rien de plus ». Aucun accident ni cause supplémentaire. Aucun objectif particulier de prise de contact établi.
 
 **Lieu d’apparition sur Terre** — Choix 1, au cœur de Séoul, en Corée du Sud.
+
+## Varden et suivi de la préparation
+
+- XVI · 5 — Forêt à plusieurs kilomètres de la capitale.
+- Règle HRP — Sauvegarde toutes les cinq réponses du MJ, préparation incluse. Les contrôles restent liés aux scènes jouées.
+- Famille — Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
+- XVII · Réponse libre — Varden.
+- XVIII · 3 — Aureval, capitale dans la vallée.
+- XIX · 1 — Architecture gothique, flèches sombres, vitraux rubis et ponts suspendus.
+
+**Correction visuelle du premier lot** — Les premiers essais sont écartés. Le joueur demande que les canines et les griffes déployées soient bien visibles sur les treize portraits en pied nommés. Cela ne rend pas les griffes permanentes.

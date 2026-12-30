@@ -75,3 +75,7 @@ La tenue royale reste provisoire. Ignorer les iris rubis. Seule la coupe 3 fait 
 ### 7. Longs et lisses · 8. Queue haute · 9. Rejetés en arrière
 
 ![7. Longs et lisses · 8. Queue haute · 9. Rejetés en arrière](IMAGES/Vlad-coiffures-7-9.png)
+
+## Enfants de Vlad · Direction visuelle
+
+Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées. Montrer clairement les deux canines et les griffes déployées dans les portraits en pied. Les essais aux griffes rétractées sont refusés.

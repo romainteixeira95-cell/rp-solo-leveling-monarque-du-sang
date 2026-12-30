@@ -14,12 +14,16 @@ Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. 
 
 Vlad ignorait l’opération au moment du scellement. Vlad a découvert le sceau par la suite. Cette découverte l’a laissé indifférent, car l’isolement convenait à la vie tranquille qu’il souhaitait mener avec ses enfants et son peuple. Sa capacité à rompre le sceau et ses connaissances sur les responsables et leurs motivations restent à établir.
 
-Prochain point de préparation — emplacement du portail dans le royaume de Vlad.
+Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliera une forêt à plusieurs kilomètres d’Aureval au cœur de Séoul.
+
+Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
+
+Premier lot de cinq réponses de fond atteint avec la correction des portraits. Question XX ouverte — emplacement du palais de Vlad. Les premiers essais visuels sont écartés. Refaire les portraits avec canines et griffes déployées nettement visibles.
 
 Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la validation de la préparation et le signal explicite du joueur avant toute narration.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 0/5 | 5e scène |
+| Sauvegarde périodique | 0/5 | 5 réponses après la première sauvegarde |
 | Double contrôle indépendant | 0/10 | 10e scène |
 | Audit général | 0/50 | 50e scène |
