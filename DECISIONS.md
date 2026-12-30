@@ -41,3 +41,5 @@ Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de nai
 **Couleur des cheveux de Vlad** — Choix 1, noir de jais.
 
 [Reprise active](REPRISE.md)
+
+**Coiffure de Vlad** — Choix 3, mi-longs sauvages. Les six visages sont proposés séparément.
