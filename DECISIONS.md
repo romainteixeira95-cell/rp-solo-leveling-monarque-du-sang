@@ -24,8 +24,10 @@ Synthèse HRP. Les numéros renvoient à leur menu d’origine. Aucune scène jo
 | Création des enfants | 3 | Propositions autonomes du MJ, soumises à validation. |
 | Suivi | Libre | Une fiche par personnage créé ou rencontré, tenue à jour tout au long du RP. |
 
-## Validation en attente
+## Validation intégrale des treize enfants · 30 décembre 2026
 
-Les treize profils proposés restent révisables, y compris les âges, les prénoms, les pouvoirs, les activités, la fratrie et les portraits. Aucun épisode de leur vie n’a été joué. La publication ne change pas leur statut.
+Choix 1 du joueur — « 1 je valide les 13 enfants on passe à la création de mon personnage »
+
+Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de naissance, leurs âges, apparences, personnalités, pouvoirs, activités et relations. Les illustrations restent à créer sur demande. La préparation se poursuit avec le nom du Monarque.
 
 [Reprise active](REPRISE.md)

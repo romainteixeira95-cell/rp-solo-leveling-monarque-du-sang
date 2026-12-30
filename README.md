@@ -12,4 +12,4 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 - [Royaume, famille et lignées](ROYAUME.md)
 - [Modèle des futures fiches](PERSONNAGES/MODELE.md)
 
-Le registre comprend le protagoniste et les treize enfants proposés. Les fiches sont numérotées pour que leur historique reste identifiable en cas de changement de nom.
+Le registre comprend le protagoniste et les treize enfants validés. Les fiches sont numérotées pour que leur historique reste identifiable en cas de changement de nom.

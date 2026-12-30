@@ -17,4 +17,4 @@ La Cour royale écarlate rassemble gouvernement, noblesse, armée et société c
 
 ## Famille
 
-Les [treize enfants](PERSONNAGES/README.md) reconnaissent le roi comme leur père. Il leur témoigne ouvertement son affection. Leur appartenance à la famille royale ne leur attribue automatiquement ni province, ni légion, ni siège au conseil. Les responsabilités individuelles et la loyauté absolue ne sont pas validées.
+Les [treize enfants](PERSONNAGES/README.md) reconnaissent le roi comme leur père. Il leur témoigne ouvertement son affection. Leur appartenance à la famille royale ne leur attribue automatiquement ni province, ni légion, ni siège au conseil. Les responsabilités individuelles sont celles des fiches validées. La loyauté absolue collective reste non établie.
