@@ -169,3 +169,8 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - LXX · 1-3 — Chauve-souris aux ailes déployées et goutte de sang cristallisée. Quatre dessins proposés.
 
 - LXXI · 4 — Étreinte, blason officiel de Varden. Les ailes noires encadrent une goutte de sang cristallisée.
+
+- LXXII · 4 — « La nuit nous appartient. »
+- LXXIII · Choix délégué — noir, rouge sang et argent.
+- LXXIV · 1-2-4-9 — Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées.
+- LXXV · 1-2-5-7 — Fascination pour la créativité et l’adaptation humaines, goût des fêtes et du sang humain, amusement devant leur imprévisibilité.
