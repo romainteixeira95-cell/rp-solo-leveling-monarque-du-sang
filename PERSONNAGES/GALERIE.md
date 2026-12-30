@@ -155,3 +155,5 @@ Modèle 1, Rubis, validé. Dracul mesure 2 m. Les légendes désignent les motif
 🟡 Portrait de famille hors récit, proposé entre les chapitres 2 et 3. Les fiches priment pour les tailles, les iris, les canines et les ongles courts pointus. Les tenues de cérémonie ne remplacent pas les tenues en cours.
 
 ![Vlad et ses treize enfants](IMAGES/Vlad-et-les-treize.png)
+
+🔵 [Conseil au sommet · 52](IMAGES/Varden-conseil-052.png) · P000 et projections P032 à P038, huit fauteuils. [Scène](../CHAPITRES/049-053.md)

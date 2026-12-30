@@ -172,3 +172,7 @@ Vlad possède d’importantes réserves d’or. Evangeline connaît sa fortune p
 ## Chapitres 45 à 48
 
 [Patrimoine privé](PATRIMOINE.md) désormais chiffré en partie. [Sceau](CHAPITRES/044-048.md) intact, isolant, ancré, autoréparateur pour les dégâts mineurs. Le portail rouge suit une ouverture aménagée. Communication privée possible au sommet.
+
+## [Audience du sommet](CHAPITRES/049-053.md)
+
+Vampirisation sans consentement interdite. Asile envisageable pour un Monarque respectant les lois et les prescriptions de Vlad. Aucune ouverture des frontières décidée.

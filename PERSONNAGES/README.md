@@ -37,5 +37,11 @@
 | P030 | [Spectre messager](FICHES/P030.md) | Messager d’Alaric | Inconnu | Chapitre 46 |
 | P031 | [Grand maître des forges royales](FICHES/P031.md) | Artisan royal | Inconnu | Chapitre 46 |
 | P032 | [Dirigeant au sommet](FICHES/P032.md) | Interlocuteur de Vlad | Inconnu | Chapitre 48 |
+| P033 | [Deuxième Dirigeant](FICHES/P033.md) | Étoile brillante | Inconnu | Chapitre 51 |
+| P034 | [Troisième Dirigeant](FICHES/P034.md) | Étoile brillante | Inconnu | Chapitre 52 |
+| P035 | [Quatrième Dirigeant](FICHES/P035.md) | Étoile brillante | Inconnu | Chapitre 52 |
+| P036 | [Cinquième Dirigeant](FICHES/P036.md) | Étoile brillante | Inconnu | Chapitre 52 |
+| P037 | [Sixième Dirigeant](FICHES/P037.md) | Étoile brillante | Inconnu | Chapitre 52 |
+| P038 | [Septième Dirigeant](FICHES/P038.md) | Étoile brillante | Inconnu | Chapitre 52 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P033.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P039.

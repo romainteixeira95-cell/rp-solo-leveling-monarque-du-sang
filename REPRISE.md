@@ -1,6 +1,6 @@
-# Reprise active · Chapitre 48 · Mon frère
+# Reprise active · Chapitre 53 · Sous mon toit
 
-30 décembre 2026 · Jour 1, quarante-huit scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
+30 décembre 2026 · Jour 1, cinquante-trois scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -34,11 +34,11 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 48 · Mon frère
+## Chapitre 53 · Sous mon toit
 
-[Chapitres 44 à 48](CHAPITRES/044-048.md)
+[Chapitres 49 à 53](CHAPITRES/049-053.md)
 
-Vlad au plus haut sommet enneigé de Varden, seul devant la projection du Dirigeant P032. Dernière question du Dirigeant — « Pourquoi m’appelles-tu aujourd’hui, Vlad ? » Aucun combat. Le sceau reste intact. Le château n’entend pas. Les treize enfants et les chasseurs sont au dîner, Lilith confiée à Isabella. Fenêtre audiovisuelle vers Séoul vue pour la dernière fois à table. L’agent P027 tient le téléphone sur haut-parleur du côté de Séoul. Go Gunhee intervient par la voix. Aucune pièce d’identité émise ni visite autorisée. Les treize enfants souhaitent venir. Aucun départ décidé. La régence en cas d’absence simultanée reste à régler. Go a entendu la menace conditionnelle de Vlad. Aucun acte hostile, ordre ou changement de loi. La question de la légitime défense des chasseurs reste ouverte.
+Vlad au sommet avec les sept projections P032–038 assises dans huit fauteuils de sang avec lui. Les questions du deuxième sur la liaison permanente, les déplacements des sujets et la puissance de Vlad restent ouvertes. Vlad a garanti la discrétion sur les portails. Défense possible des humains, asile sous conditions, aucune alliance. Aucun combat. Le sceau reste intact. Le château n’entend pas. Les treize enfants et les chasseurs sont au dîner, Lilith confiée à Isabella. Fenêtre audiovisuelle vers Séoul vue pour la dernière fois à table. L’agent P027 tient le téléphone sur haut-parleur du côté de Séoul. Go Gunhee intervient par la voix. Aucune pièce d’identité émise ni visite autorisée. Les treize enfants souhaitent venir. Aucun départ décidé. La régence en cas d’absence simultanée reste à régler. Go a entendu la menace conditionnelle de Vlad. Aucun acte hostile, ordre ou changement de loi. La question de la légitime défense des chasseurs reste ouverte.
 
 Choi accepte l’invitation à voir le trésor privé après le repas. Evangeline connaît l’inventaire et les ressources de Varden. [Patrimoine](PATRIMOINE.md) annoncé. Préparation d’une tonne demandée. Forgeron attendu, équipements promis. Lucian a proposé une porte sélective encore théorique.
 
@@ -47,8 +47,8 @@ Vlad porte encore chemise blanche entrouverte et pantalon noir, pieds nus. Choi 
 | Suivi | Progression | Première échéance |
 |---|---|---|
 | Sauvegarde périodique | 0/5 | 5 réponses restantes |
-| Double contrôle indépendant | 8/10 | 50e scène |
-| Audit général | 48/50 | 50e scène |
+| Double contrôle indépendant | 3/10 | 60e scène |
+| Audit général | 3/50 | 100e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 
