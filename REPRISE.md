@@ -1,6 +1,6 @@
 # Reprise active · Chapitre 3 · Trois petits coups
 
-30 décembre 2026 · Jour 1, treize scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
+30 décembre 2026 · Jour 1, dix-huit scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -34,11 +34,11 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 13 · État actuel
+## Chapitre 18 · État actuel
 
-[Chapitres 9 à 13](CHAPITRES/009-013.md)
+[Chapitres 14 à 18](CHAPITRES/014-018.md)
 
-Jour 1, heure indéterminée, trois ans avant le double donjon. Dans la forêt des Âmes perdues, Vlad, pieds nus, chemise blanche entrouverte et pantalon noir, accompagne Choi et son équipe en direction du portail, encore hors de vue. Les trois goules sont reparties. Aucun combat. Le franchissement reste incertain. Choi demande combien d’enfants Vlad souhaite emmener. Aucune réponse jouée.
+Jour 1, heure indéterminée, trois ans avant le double donjon. Dans la clairière de la forêt des Âmes perdues, Vlad, pieds nus, chemise blanche entrouverte et pantalon noir, fait face à Choi et son équipe devant le portail rouge. Les trois goules sont reparties. L’aura de Vlad est de nouveau contenue. Les chasseurs reprennent leurs moyens. Un verre des lunettes de Choi est fissuré. Pas de combat ni de blessure grave confirmée. Choi accepte l’invitation à dîner pour son groupe et demande si Vlad peut examiner le passage sans risquer de le refermer. Ni examen ni franchissement effectués. Aucune ouverture vers Vesperis à ce stade. Le palais ignore encore la présence des invités.
 
 Au palais, Alaric doit réunir les quatorze pour dîner. Vlad n’a informé personne du portail. Retour attendu, gâteaux et nuit avec Lilith prévus. La journée en Transylvanie avec Alaric dépend de la possibilité du voyage. Le verre reste sur le balcon.
 
@@ -47,8 +47,8 @@ Vlad vient de découvrir la célébrité de Dracula. Le rôle des Dirigeants dan
 | Suivi | Progression | Première échéance |
 |---|---|---|
 | Sauvegarde périodique | 0/5 | 5 réponses restantes |
-| Double contrôle indépendant | 3/10 | 20e scène |
-| Audit général | 13/50 | 50e scène |
+| Double contrôle indépendant | 8/10 | 20e scène |
+| Audit général | 18/50 | 50e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 
