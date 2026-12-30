@@ -117,13 +117,20 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 
 ## Vlad · Huit propositions de forme originelle
 
-Étape 44 · Combinaison 1-2-7 choisie. Les figures sont cadrées séparément, sans échelle commune.
+Étape 44 · Combinaison 1-2-7 complétée par la forme 6. Les figures sont cadrées séparément, sans échelle commune.
 
 ![Huit propositions en pied avec légendes](IMAGES/Vlad-huit-formes.png)
 
 
 ### Vlad · Proposition hybride 1-2-7
 
-Deux ailes membraneuses et quatre ailes à plumes, couronne écarlate et habit brodé. Rendu à valider.
+Deux ailes membraneuses et quatre ailes à plumes, couronne écarlate et habit brodé. Première variante archivée.
 
 ![Vlad en pied](IMAGES/Vlad-forme-1-2-7.png)
+
+
+### Vlad · Proposition hybride 1-2-7-6
+
+Vlad reste debout sur ses deux jambes. La tête et la fourrure reprennent la Chauve-souris ancestrale. Rendu à valider.
+
+![Vlad en pied](IMAGES/Vlad-forme-1-2-7-6.png)
