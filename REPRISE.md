@@ -26,7 +26,7 @@ Varden compte **12 000 000 d’habitants** dont 10 millions de vampires et 2 mil
 
 Septième lot de cinq réponses terminé. [Portrait collectif](PERSONNAGES/IMAGES/Varden-Treize-Premiers-nes.png) en attente de validation. Armées autonomes spécialisées de 600 000 militaires au total. Les [quatre dirigeants de rang S supérieur](PERSONNAGES/IMAGES/Varden-Dirigeants-vassaux.png) sont validés. Fenrik mesure 2,12 m en humain et 2,50 m en loup-garou.
 
-Vlad a été créé en même temps que les autres Monarques. Depuis la création de ses enfants, il s’est progressivement détaché de leurs guerres. Il n’a jamais tenté de briser le sceau et ignore s’il en est capable. Les responsables du sceau et leurs motivations lui sont indifférents. Capacités assimilées validées dans la fiche de Vlad. Étape 44 · Combinaison 1-2-7-6, bipède. [Rendu à valider](PERSONNAGES/IMAGES/Vlad-forme-1-2-7-6.png).
+Vlad a été créé en même temps que les autres Monarques. Depuis la création de ses enfants, il s’est progressivement détaché de leurs guerres. Il n’a jamais tenté de briser le sceau et ignore s’il en est capable. Les responsables du sceau et leurs motivations lui sont indifférents. Capacités assimilées validées dans la fiche de Vlad. Étape 44 · Combinaison 1-2-7-6, bipède. [Rendu à valider](PERSONNAGES/IMAGES/Vlad-bestial.png).
 
 ## Ouverture prévue, encore à jouer
 
@@ -38,7 +38,7 @@ Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la v
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 0/5 | 5 réponses restantes |
+| Sauvegarde périodique | 1/5 | 4 réponses restantes |
 | Double contrôle indépendant | 0/10 | 10e scène |
 | Audit général | 0/50 | 50e scène |
 

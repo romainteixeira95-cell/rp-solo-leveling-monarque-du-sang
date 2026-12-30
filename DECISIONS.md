@@ -130,3 +130,5 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - XLIV · 1-2-7 — Vampire primordial, Archange déchu et Vampire aristocratique. Rendu à valider.
 
 - XLIV · Ajout de la Chauve-souris ancestrale (6) à la combinaison 1-2-7. Posture bipède imposée par le joueur. Rendu à valider.
+
+- XLIV · Griffes plus imposantes et aspect plus bestial pour la forme originelle. Rendu corrigé à valider.

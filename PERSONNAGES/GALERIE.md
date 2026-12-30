@@ -131,6 +131,13 @@ Deux ailes membraneuses et quatre ailes à plumes, couronne écarlate et habit b
 
 ### Vlad · Proposition hybride 1-2-7-6
 
-Vlad reste debout sur ses deux jambes. La tête et la fourrure reprennent la Chauve-souris ancestrale. Rendu à valider.
+Vlad reste debout sur ses deux jambes. La tête et la fourrure reprennent la Chauve-souris ancestrale. Variante archivée.
 
 ![Vlad en pied](IMAGES/Vlad-forme-1-2-7-6.png)
+
+
+### Vlad · Variante bestiale à valider
+
+Griffes recourbées, fourrure épaisse et crocs découverts. [Essai avant correction de la main](IMAGES/Vlad-bestial-essai.png).
+
+![Vlad en pied](IMAGES/Vlad-bestial.png)
