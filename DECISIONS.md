@@ -9,7 +9,7 @@ Synthèse HRP. Les numéros renvoient à leur menu d’origine. Aucune scène jo
 | Interface | Libre | Propositions directement dans le chat, sans réponses cliquables. |
 | Départ | Libre | Trois ans avant le double donjon. |
 | Nature et origine | 4 puis 2 | Monarque originel supplémentaire créé par l’Être Absolu. |
-| Autorité et puissance | 2 puis 3 | [Monarque du Sang](PERSONNAGES/FICHES/P000.md), Roi des Vampires, Monarque supérieur. |
+| Autorité et puissance | 2 puis 3 | [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md), Roi des Vampires, Monarque supérieur. |
 | Pouvoirs | 1-2-3-4-5-6-8-9 | Huit pouvoirs retenus. Domaine écarlate écarté. |
 | Assimilation | 1 puis 9 | Permanente, sans limitation particulière. |
 | Particularités | 1-3-4-5-6-7--8-9 | Huit traits retenus. Crocs rétractables écartés. |
@@ -28,6 +28,6 @@ Synthèse HRP. Les numéros renvoient à leur menu d’origine. Aucune scène jo
 
 Choix 1 du joueur — « 1 je valide les 13 enfants on passe à la création de mon personnage »
 
-Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de naissance, leurs âges, apparences, personnalités, pouvoirs, activités et relations. Les illustrations restent à créer sur demande. La préparation se poursuit avec le nom du Monarque.
+Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de naissance, leurs âges, apparences, personnalités, pouvoirs, activités et relations. Les illustrations restent à créer sur demande. Le joueur a ensuite choisi librement « vlad » comme nom originel du Monarque, transcrit Vlad.
 
 [Reprise active](REPRISE.md)

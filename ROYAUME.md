@@ -2,7 +2,7 @@
 
 ## Lignée
 
-Le [progéniteur](PERSONNAGES/FICHES/P000.md) règne sur les vampires. Les Treize Premiers-nés sont ses enfants et les plus anciennes de ses créations vampiriques. Les vampires qu’il crée directement sont des Sangs purs. La création originelle de ses enfants et la transformation par rituel sont deux mécanismes distincts.
+[Vlad, le progéniteur](PERSONNAGES/FICHES/P000.md) règne sur les vampires. Les Treize Premiers-nés sont ses enfants et les plus anciennes de ses créations vampiriques. Les vampires qu’il crée directement sont des Sangs purs. La création originelle de ses enfants et la transformation par rituel sont deux mécanismes distincts.
 
 Chaque génération a un potentiel naturel inférieur à la précédente. L’ancienneté accroît la puissance. Le potentiel seul ne suffit donc pas à établir l’issue d’un affrontement.
 

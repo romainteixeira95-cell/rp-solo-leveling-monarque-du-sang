@@ -2,7 +2,7 @@
 
 30 décembre 2026 · Aucune scène jouée. Aucun lieu initial ou horaire fixé. Le départ est prévu trois ans avant le double donjon.
 
-Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Prochaine décision du joueur — nom personnel du Monarque du Sang.
+Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Prochaine décision du joueur — âge apparent de Vlad sous forme humaine.
 
 Le [protagoniste](PERSONNAGES/FICHES/P000.md) reste à compléter. Attendre la validation de la préparation et le signal explicite du joueur avant toute narration.
 
