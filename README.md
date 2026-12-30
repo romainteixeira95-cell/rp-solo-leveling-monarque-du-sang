@@ -1,12 +1,12 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Préparation terminée · RP en pause** · Trois ans avant le double donjon.
+**Chapitre 1 · Sous les deux lunes** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
 Les fiches distinguent les décisions du joueur des propositions de création. Le registre est tenu selon les [consignes de campagne](AGENTS.md). Les documents initiaux sont des synthèses HRP.
 
-Aucune scène jouée. Attendre l’autorisation explicite du joueur avant de lancer le RP.
+[Galerie des lieux du chapitre 1](ROYAUME.md#galerie-des-lieux--chapitre-1)
 
 ## Préparation
 

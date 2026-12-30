@@ -142,3 +142,20 @@ Le blason officiel de Varden est **Étreinte**, modèle 4 en bas à droite de la
 Les treize enfants connaissent quelques aventures racontées par Vlad. Des versions de ces histoires circulent oralement dans les cinq peuples. Certains habitants les prennent pour des contes, d’autres croient à l’existence des humains. Ceux qui n’en ont jamais entendu parler peuvent ignorer jusqu’à leur nom.
 
 Ces récits anciens ne renseignent personne sur la Terre moderne. Les goules pourront observer les intrus, leur équipement et leurs actes. Elles ne sauront pas d’emblée les identifier comme chasseurs, déterminer leur rang ou connaître leur provenance.
+
+
+## Galerie des lieux · Chapitre 1
+
+🔵 Illustrations du royaume sous les deux lunes. Les petits motifs des bannières sont illustratifs. Le blason de référence demeure Étreinte.
+
+### Varden · Panorama du royaume
+
+![Vallée, lac et montagnes](PERSONNAGES/IMAGES/Varden-panorama.png)
+
+### Aureval · La capitale
+
+![Quais et ponts suspendus](PERSONNAGES/IMAGES/Aureval-capitale.png)
+
+### Vesperis · Le château royal
+
+![Grand pont et porte du palais](PERSONNAGES/IMAGES/Vesperis-chateau.png)

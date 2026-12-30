@@ -1,6 +1,6 @@
-# Reprise active · Préparation terminée, RP en pause
+# Reprise active · Chapitre 1 · Sous les deux lunes
 
-30 décembre 2026 · Aucune scène jouée. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
+30 décembre 2026 · Jour 1, première scène jouée. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -32,21 +32,23 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Étapes 48 à 51 · Dracul, immense faux forgée dans le sang de Vlad et liée à son âme. Six pouvoirs consignés dans sa fiche. Étapes 52 à 55 · [Modèle 1, Rubis](PERSONNAGES/IMAGES/Dracul-propositions.png), 2 m. Vlad comprend et parle toutes les langues. Alimentation déjà établie, sang de toute origine chaque semaine. Étapes 57 à 61 consignées. Étapes 62 à 66 · Forêt des Âmes perdues, [six espèces sauvages et leurs rangs](ROYAUME.md), aucun dragon ni griffon, aucun compagnon animal personnel pour Vlad. Varden est une civilisation médiévale fantastique. Étapes 67 à 70 · Communications, lois et gouvernement consignés dans la fiche du royaume. Étape 71 · [Étreinte](PERSONNAGES/IMAGES/Varden-armoiries-propositions.png), modèle 4, devient le blason officiel de Varden. Devise « La nuit nous appartient. » Couleurs officielles — noir, rouge sang et argent.
 
-Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Attendre l’autorisation explicite du joueur avant toute scène.
+Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Ouverture prévue, encore à jouer
+## Chapitre 1 · État actuel
 
 À Vesperis, Vlad est assis sur la rambarde du balcon de sa chambre. Il admire le ciel, pensif, en buvant un verre. Pieds nus, il porte une chemise blanche entrouverte et un pantalon noir. La boisson et l’heure restent libres.
 
-Personne à Varden ne remarque l’ouverture du portail. Des goules seront les premières à découvrir les chasseurs de la guilde des Chasseurs menés par Choi Jong-In dans la forêt. Les réactions et l’issue de la rencontre sont laissées au MJ. Vlad ignore leur présence au départ.
+Lilith, en chemise de nuit blanche avec son coussin, demande une histoire sur le soleil et tend les bras. Sa dernière réplique est « Papa ? Tu m’écoutes ? ». Vlad n’a pas encore répondu. Aucun choix joué. Menu proposé dans l’ordre — la prendre sur ses genoux, la taquiner sur cette histoire, décrire un lever de soleil, lui demander si elle aimerait le voir, proposer de dormir avec lui, action libre.
 
-Étape 81 · La préparation de [Vlad](PERSONNAGES/FICHES/P000.md) et du royaume est terminée. Aucun chapitre commencé. Attendre le signal explicite du joueur avant toute narration. Les propositions non retenues restent hors du récit. Ne pas relancer le questionnaire de création sans demande.
+Hors de la connaissance de Vlad et de Lilith, le portail a été ouvert sans être repéré à Varden. Choi Jong-In et son groupe sont entrés dans la forêt des Âmes perdues. Choi a ordonné de rester groupés et remarqué les deux lunes. Les goules ne les ont pas encore découverts. Aucun contact.
+
+[Illustrations des trois lieux](ROYAUME.md#galerie-des-lieux--chapitre-1) demandées hors narration. Aucune avance du temps.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 1/5 | 4 réponses restantes |
-| Double contrôle indépendant | 0/10 | 10e scène |
-| Audit général | 0/50 | 50e scène |
+| Sauvegarde périodique | 3/5 | 2 réponses restantes |
+| Double contrôle indépendant | 1/10 | 10e scène |
+| Audit général | 1/50 | 50e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 
