@@ -22,7 +22,7 @@ Coiffure n° 3 validée. Visage officiel de Vlad — [portrait pensif](IMAGES/Vl
 
 ![Vlad, pensif et sûr de lui](IMAGES/Vlad-pensif.png)
 
-La pose, la tenue et la chevalière restent des propositions.
+Le portrait reste la référence du visage. Pour les illustrations suivantes, appliquer les précisions validées après ce portrait. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. La chevalière n’a pas été retenue.
 
 ## Vlad · Nouveaux visages de mannequin
 
