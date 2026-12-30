@@ -145,6 +145,6 @@ Griffes recourbées, fourrure épaisse et crocs découverts. [Essai avant correc
 
 ## Dracul · Faux de Vlad
 
-Quatre propositions visuelles en attente de sélection. Les légendes désignent les motifs.
+Modèle 1, Rubis, validé. Dracul mesure 2 m. Les légendes désignent les motifs.
 
 ![Rubis, Couronne, Noctule et Éclipse](IMAGES/Dracul-propositions.png)

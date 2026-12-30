@@ -145,3 +145,8 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - L · Choix délégué au MJ — Tranchage dimensionnel, Hémorragie éternelle, Absorption vitale, Destruction magique, Indestructibilité et Onde écarlate.
 - LI · Nom donné par le joueur — Dracul.
 - LII · Quatre apparences proposées, aucune sélection.
+
+- LII · 1 — Rubis, sang cristallisé.
+- LIII · 1 — Dracul mesure 2 m.
+- LIV · 7 et LV · 8 — Compréhension et expression universelles.
+- LVI · Question redondante écartée. Choix antérieurs 3 puis 8 maintenus, sang de toute origine chaque semaine.
