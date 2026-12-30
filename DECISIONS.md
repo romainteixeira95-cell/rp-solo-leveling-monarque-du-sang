@@ -62,4 +62,6 @@ Les Dirigeants ont scellé la dimension où vivent Vlad et les autres vampires. 
 
 **Scellement de la dimension** — Choix 1-4-5-7. Durant la guerre originelle, Vlad a personnellement massacré une grande partie des forces des Dirigeants. Ces derniers voulaient venger leurs pertes. Ils craignaient aussi le potentiel de son assimilation sanguine, la propagation de la vampirisation et la croissance de la civilisation vampire. Ils ont profité du retrait volontaire de Vlad pour sceller la dimension par surprise, à son insu.
 
-Vlad ignorait l’opération au moment du scellement. Ce qu’il a découvert depuis sur le sceau, ses auteurs et leurs motifs reste à établir.
+Vlad ignorait l’opération au moment du scellement.
+
+**Réaction au scellement** — Choix 1, indifférence totale. Vlad a découvert le sceau par la suite. Cette découverte l’a laissé indifférent, car l’isolement convenait à la vie tranquille qu’il souhaitait mener avec ses enfants et son peuple. Sa capacité à rompre le sceau et ses connaissances sur les responsables et leurs motivations restent à établir.
