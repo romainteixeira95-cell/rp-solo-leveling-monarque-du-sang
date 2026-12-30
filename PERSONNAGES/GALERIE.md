@@ -11,13 +11,23 @@ Coiffure n° 3 validée. Visage n° 1 validé, Le Séraphin. Rattacher chaque im
 | P000 | [Planche 3 · HRP](IMAGES/Vlad-coiffures-7-9.png) | 🔴 Écartée | Vlad, forme humaine, cheveux noir de jais | Coupe 3 retenue |
 | P000 | [Visages 1 à 3](IMAGES/Vlad-visages-1-3.png) | 🟢 Visage 1 uniquement | Vlad, coupe 3 | Le Séraphin, portrait de gauche. Visages 2 et 3 écartés. |
 | P000 | [Visages 4 à 6](IMAGES/Vlad-visages-4-6.png) | 🔴 Écartée | Vlad, coupe 3 | Visage 1 retenu |
-| P000 | [Iris 1 à 3](IMAGES/Vlad-iris-1-3.png) | 🟡 Proposition | Vlad, Le Séraphin, coupe 3 | HRP, choix en attente |
-| P000 | [Iris 4 à 6](IMAGES/Vlad-iris-4-6.png) | 🟡 Proposition | Vlad, Le Séraphin, coupe 3 | HRP, choix en attente |
-| P000 | [Iris 7 à 9](IMAGES/Vlad-iris-7-9.png) | 🟡 Proposition | Vlad, Le Séraphin, coupe 3 | HRP, choix en attente |
+| P000 | [Iris 1 à 3](IMAGES/Vlad-iris-1-3.png) | 🔴 Écartée | Vlad, Le Séraphin, coupe 3 | Iris 5 retenu |
+| P000 | [Iris 4 à 6](IMAGES/Vlad-iris-4-6.png) | 🟢 Iris 5 | Forme humaine | Bleu glacial, portrait central. 4 et 6 écartés. |
+| P000 | [Iris 7 à 9](IMAGES/Vlad-iris-7-9.png) | 🔴 Écartée | Vlad, Le Séraphin, coupe 3 | Iris 5 retenu |
+| P000 | [Mannequin 1 à 3](IMAGES/Vlad-mannequin-1-3.png) | 🟡 Proposition | Coupe 3, yeux bleu glacial | HRP, choix en attente |
+| P000 | [Mannequin 4 à 6](IMAGES/Vlad-mannequin-4-6.png) | 🟡 Proposition | Coupe 3, yeux bleu glacial | HRP, choix en attente |
+
+## Vlad · Nouveaux visages de mannequin
+
+Le Séraphin reste la référence active. Les noms désignent des variantes. Les marques, bijoux et vêtements sont facultatifs.
+
+![1. Apollon · 2. Velours · 3. Fauve](IMAGES/Vlad-mannequin-1-3.png)
+
+![4. Marbre · 5. Solstice · 6. Éclipse](IMAGES/Vlad-mannequin-4-6.png)
 
 ## Vlad · Essais de couleur des yeux
 
-Variante 9, œil droit de Vlad rubis, œil gauche doré. Aucune couleur validée.
+Variante 9, œil droit de Vlad rubis, œil gauche doré. Seule la variante 5, bleu glacial pour les deux yeux, est validée.
 
 ### 1. Rouge sang · 2. Rouge rubis · 3. Rouge bordeaux
 
@@ -33,7 +43,7 @@ Variante 9, œil droit de Vlad rubis, œil gauche doré. Aucune couleur validée
 
 ## Vlad · Visage officiel et variantes archivées
 
-Seul le portrait de gauche de la première planche des visages fait référence pour les traits. Les yeux rubis et la tenue restent provisoires. Les noms des variantes ne définissent ni la personnalité ni les titres de Vlad.
+Seul le portrait de gauche de la première planche des visages fait référence pour les traits. Ignorer la couleur rubis de ces anciens essais. La tenue reste provisoire. Les noms des variantes ne définissent ni la personnalité ni les titres de Vlad.
 
 ### 1. Le Séraphin · 2. Le Conquérant · 3. Le Renard
 
@@ -45,7 +55,7 @@ Seul le portrait de gauche de la première planche des visages fait référence 
 
 ## Vlad · Essais de coiffure
 
-Les yeux rubis et la tenue royale brodée sont des propositions visuelles. Seule la coupe 3 fait référence.
+La tenue royale reste provisoire. Ignorer les iris rubis. Seule la coupe 3 fait référence.
 
 ### 1. Courts décoiffés · 2. Raie centrale · 3. Mi-longs sauvages
 
