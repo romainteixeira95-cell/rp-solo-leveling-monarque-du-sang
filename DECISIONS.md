@@ -38,4 +38,6 @@ Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de nai
 
 **Visage de Vlad** — Choix 8, beauté divine, harmonie faciale exceptionnelle, symétrie parfaite et charisme surnaturel.
 
+**Couleur des cheveux de Vlad** — Choix 1, noir de jais.
+
 [Reprise active](REPRISE.md)
