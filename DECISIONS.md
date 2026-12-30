@@ -51,3 +51,5 @@ Les [treize fiches](PERSONNAGES/README.md) sont validées avec leur ordre de nai
 **Visage définitif de Vlad** — « Parfait ce sera son visage ». Le [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png) devient la référence des traits du visage à la place du Séraphin initial. La coiffure et les iris restent inchangés.
 
 **Particularités physiques de Vlad** — Choix 1-2-5-7. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. La chevalière du portrait n’a pas été sélectionnée.
+
+**Personnalité hors du cercle familial** — Choix 1-2-3-5-6-8. Charismatique, arrogant, calme et réfléchi, séducteur, cruel et impitoyable quand sa colère est provoquée, hédoniste. Père aimant et démonstratif auprès de ses treize enfants.
