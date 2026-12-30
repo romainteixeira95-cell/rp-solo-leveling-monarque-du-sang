@@ -116,3 +116,9 @@ Vlad ignorait l’opération au moment du scellement.
 **XXXVIII · Balcon de Vesperis et traits des espèces** — Le joueur valide le panorama et étend la référence de Vlad à tous les vampires. Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine.
 
 Les loups-garous ont des canines beaucoup plus saillantes que celles des vampires. Leurs ongles sont encore plus pointus et forment de véritables griffes.
+
+- XXXIX · 7 — Vlad existe depuis la création des Monarques, créés ensemble par l’Être Absolu. Aucun âge chiffré.
+
+- XL · 9 — Depuis la création de ses enfants, Vlad s’est progressivement désintéressé des guerres des autres Monarques.
+
+- XLI · 7 — Vlad n’a jamais essayé de briser le sceau. Il ignore s’il en est capable.
