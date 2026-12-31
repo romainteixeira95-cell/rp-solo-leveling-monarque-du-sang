@@ -1,6 +1,6 @@
 # Varden · Royaume des vampires
 
-Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliera la forêt des Âmes perdues, à plusieurs kilomètres d’Aureval, au cœur de Séoul.
+Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliait la forêt des Âmes perdues, à plusieurs kilomètres d’Aureval, au cœur de Séoul.
 
 Le temps s’écoule au même rythme que sur Terre. La nuit est permanente sous deux lunes, une blanche et une écarlate. Varden abrite des forêts ancestrales aux arbres gigantesques, des lacs et des rivières aux eaux cristallines ainsi que des montagnes enneigées.
 
@@ -188,3 +188,7 @@ Au départ de la famille, Fenrik dirigera l’armée et la sécurité intérieur
 ## [Chapitres 72 à 76](CHAPITRES/072-076.md)
 
 Fête de la Liberté annuelle en mémoire de la levée du sceau. Première célébration au soir du jour 2. Vlad parlera du grand balcon avec ses treize enfants et les quatre souverains. Projections prévues dans les villes et villages sous la coordination de Nyssara. Invitation acceptée par Choi. Festivités financées par Vlad. Monument autorisé, propositions à venir. Commerce terrestre officiel encore ouvert.
+
+## [Chapitres 87 à 91](CHAPITRES/087-091.md)
+
+Quartier des Tisserands. Le pont des Charretiers dessert les deux rives. Une passerelle mène à l’étage des entrepôts. Clara rapporte un détour pour les piétons. Aucune mesure décidée.

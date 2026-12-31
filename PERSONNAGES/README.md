@@ -51,5 +51,8 @@
 | P044 | [Gareth Voss](FICHES/P044.md) | Fantassin vétéran | Inconnu | Chapitre 84 |
 | P045 | [Adélia Rosenthal](FICHES/P045.md) | Archère vétérane | Inconnu | Chapitre 84 |
 | P046 | [Officier à la lame](FICHES/P046.md) | Officier des Dirigeants selon Adélia | Inconnu | Chapitre 85 |
+| P047 | [Théodore Falken](FICHES/P047.md) | Maître sculpteur | Inconnu | Chapitre 89 |
+| P048 | [Clara Weiss](FICHES/P048.md) | Couturière | Inconnu | Chapitre 89 |
+| P049 | [Mina](FICHES/P049.md) | Fille de Clara | 6 ans | Chapitre 89 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P047.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P050.

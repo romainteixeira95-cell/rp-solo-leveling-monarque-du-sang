@@ -163,3 +163,5 @@ Au [chapitre 56](../CHAPITRES/054-058.md) le ciel redevient rouge sang avec deux
 🔵 [Vlad, Lilith endormie et Alaric](IMAGES/Vesperis-075.png) · [Chapitre 75](../CHAPITRES/072-076.md), aile des invités. Illustration de scène avec le portrait de Vlad en référence, après la levée du sceau.
 
 🔵 [Terrasse Valcourt](IMAGES/Aureval-Valcourt-084.png) · [Chapitre 84](../CHAPITRES/082-086.md), jour 2. P000, P004, P006, P013, P040 restauré, P044 et P045 à genoux avant de se relever.
+
+🔵 [Gareth et Adélia rétablis](IMAGES/Aureval-veterans-088.png) · [Chapitre 88](../CHAPITRES/087-091.md). Le texte du 89 précise les traits vampiriques peu visibles sur ce portrait.

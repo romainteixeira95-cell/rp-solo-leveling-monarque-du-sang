@@ -64,3 +64,7 @@ Menus de 6, 6, 6, 6 et 5 propositions. Chapitres 82 à 85 synthétisés, choix e
 ## Correction documentaire au contrôle 90
 
 Le chapitre 84 confie l’appui aux examens aux quatre régents. Suppression de la mention parasite dans P044, P045 et P046 uniquement. Le contrôle a vérifié P039 à P043. Aucune scène supplémentaire ni modification du cycle de sauvegarde.
+
+## Sauvegarde 91
+
+Menus 5, 5, 6, 5 et 5. Récit intégral du 91, synthèses 87–90. Image 88 et correction visuelle 89 séparées. Contrôle 90 confronté, correction des destinataires validée. Ordre 2, 3 puis 4 sans commande de sculpture. Prochain double contrôle et audit général au 100.
