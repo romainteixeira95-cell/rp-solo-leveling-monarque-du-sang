@@ -52,3 +52,7 @@ Double contrôle du 70 confronté avec les échanges du chat. Heure inconnue ind
 ## Sauvegarde 76
 
 72–75 synthèses, menus et interventions. Respect de la restriction sur les vêtements au 75. Image liée sans ajouter une scène. Au 76 ordre 1, 4, 5 sans choix 2 ou 3. Ellipse demandée au matin, sans heure inventée. Double contrôle au 80.
+
+## Sauvegarde 81
+
+77 à 80 synthèses, réponses et menus, 81 récit complet. Menus 5, 6, 6, 4 et 5. Contrôle au 80 confronté. Au 79 la vie d’Edmund recoupait une suggestion non retenue, surveiller les recoupements dans les relances. Vieillissement traité comme anormal. Au 81 seul examen puis question, sans soin automatique, témoins limités et origine de la dégradation incertaine. Prochain double contrôle au 90.

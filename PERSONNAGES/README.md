@@ -43,5 +43,10 @@
 | P036 | [Cinquième Dirigeant](FICHES/P036.md) | Étoile brillante | Inconnu | Chapitre 52 |
 | P037 | [Sixième Dirigeant](FICHES/P037.md) | Étoile brillante | Inconnu | Chapitre 52 |
 | P038 | [Septième Dirigeant](FICHES/P038.md) | Étoile brillante | Inconnu | Chapitre 52 |
+| P039 | [Marianne Valcourt](FICHES/P039.md) | Pâtissière vampire | Près de 800 ans | Chapitre 78 |
+| P040 | [Edmund Valcourt](FICHES/P040.md) | Ancien soldat vampire | Inconnu | Chapitre 78 |
+| P041 | [Époux de Marianne](FICHES/P041.md) | Copropriétaire de la pâtisserie | Inconnu | Chapitre 78 |
+| P042 | [Épouse d’Edmund](FICHES/P042.md) | Mère de Marianne | Inconnu | Chapitre 79 |
+| P043 | [Lancier à une aile](FICHES/P043.md) | Soldat des Dirigeants selon Edmund | Inconnu | Chapitre 81 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P039.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P044.
