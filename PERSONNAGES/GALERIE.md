@@ -186,3 +186,9 @@ Au [chapitre 56](../CHAPITRES/054-058.md) le ciel redevient rouge sang avec deux
 
 
 [La rencontre de Nhalaris](IMAGES/Nhalaris-128.png) · [Chapitre 128](../CHAPITRES/126-130.md). L’œil de Néréthys dépasse la taille de Vlad, longueur totale non mesurée.
+
+## Les Roses de Varden · HRP 143
+
+[Katerina](FICHES/P095.md) · [Morgana](FICHES/P096.md) · [Freyja](FICHES/P097.md) · [Astrid](FICHES/P098.md) · [Sigrid](FICHES/P099.md) · de gauche à droite.
+
+![Portrait validé](IMAGES/Roses-de-Varden.png)

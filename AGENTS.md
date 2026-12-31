@@ -4,7 +4,7 @@ Campagne indépendante. Ne rien importer des autres RP et ne pas modifier le ré
 
 ## Décisions locales
 
-Français, deuxième personne. Une question à la fois en préparation. Choix uniquement en texte numéroté dans le chat, cumulables dans l’ordre indiqué, réponse libre comprise, dix maximum. Aucun bouton. Ne jamais jouer les options écartées. Répliques ordinaires déléguées, décisions importantes et mort définitive du protagoniste réservées au joueur.
+Français, deuxième personne. Une question à la fois en préparation. Choix uniquement en texte numéroté dans le chat, cumulables dans l’ordre indiqué, réponse libre toujours possible. Aucun bouton. Ne jamais jouer les options écartées. Répliques ordinaires déléguées, décisions importantes et mort définitive du protagoniste réservées au joueur.
 
 Le manhwa original prime sur les compléments du roman, de l’anime et de Ragnarok. Suivre la chronologie canonique, y compris hors champ. Seules les divergences validées et les effets des interventions du joueur modifient cette trajectoire.
 
@@ -35,3 +35,6 @@ Avant toute scène ou illustration, consulter les peuples et le bestiaire de ROY
 ## Directive HRP du chapitre 112 corrigée avant le 113 · prioritaire pour Varden
 
 Dès le 112, appliquer toutes les règles de génération à chaque scène et à chaque proposition avant envoi. Toutes les cinq scènes, le MJ recharge et réapplique les règles au récit et aux menus du lot. Toutes les dix scènes, le double contrôle indépendant reste obligatoire avec confrontation des rapports, correction et vérification. Dernier double contrôle au 110, relecture au 115, relecture et double contrôle au 120. Suivre la grille complète de [contrôle](CONTROLES/SCENES_ET_CHOIX.md). Conserver le reste des directives, y compris la sauvegarde synchronisée toutes les cinq scènes et l’audit avec contrôle du rapport toutes les cinquante scènes.
+
+
+À partir du chapitre 145, menu court de trois propositions au maximum par défaut, cumulables, uniquement dans le chat. Réponse libre toujours possible sans ligne supplémentaire. Aucune suggestion dans la zone de saisie, aucun bouton.

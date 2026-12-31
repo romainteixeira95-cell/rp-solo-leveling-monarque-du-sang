@@ -99,5 +99,11 @@
 | P092 | [Raie à l’aile gauche entaillée](FICHES/P092.md) | Grande raie du Nord | Inconnu | Chapitre 130 |
 | P093 | [Garde à gauche](FICHES/P093.md) | Garde | Inconnu | Chapitre 140 |
 | P094 | [Garde à droite](FICHES/P094.md) | Garde | Inconnu | Chapitre 140 |
+| P095 | [Katerina](FICHES/P095.md) | Vampire de sang pur | Inconnu / 28 | HRP 143 |
+| P096 | [Morgana](FICHES/P096.md) | Vampire de sang pur | Inconnu / 25 | HRP 143 |
+| P097 | [Freyja](FICHES/P097.md) | Louve-garou | Inconnu / 29 | HRP 143 |
+| P098 | [Astrid](FICHES/P098.md) | Louve-garou | Inconnu / 26 | HRP 143 |
+| P099 | [Sigrid](FICHES/P099.md) | Louve-garou | Inconnu / 27 | HRP 143 |
+| P100 | [Jeune gargouille des jardins](FICHES/P100.md) | Gargouille | Inconnu | Chapitre 144 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P095.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P101.
