@@ -107,5 +107,8 @@
 | P100 | [Jeune gargouille des jardins](FICHES/P100.md) | Gargouille | Inconnu | Chapitre 144 |
 | P101 | [Première couturière de la galerie](FICHES/P101.md) | Vampire | Inconnu | Chapitre 151 |
 | P102 | [Seconde couturière de la galerie](FICHES/P102.md) | Vampire | Inconnu | Chapitre 151 |
+| P103 | [Première domestique de la galerie](FICHES/P103.md) | Vampire | Inconnu | Chapitre 176 |
+| P104 | [Seconde domestique de la galerie](FICHES/P104.md) | Vampire | Inconnu | Chapitre 176 |
+| P105 | [Serviteur à la coupe](FICHES/P105.md) | Service du balcon | Inconnu | Chapitre 179 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P103.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P106.
