@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 81 · La pointe de la lance** · Trois ans avant le double donjon.
+**Chapitre 86 · Le geste de l’archère** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -60,3 +60,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 72 à 76](CHAPITRES/072-076.md)
 
 [Chapitres 77 à 81](CHAPITRES/077-081.md)
+
+[Chapitres 82 à 86](CHAPITRES/082-086.md)

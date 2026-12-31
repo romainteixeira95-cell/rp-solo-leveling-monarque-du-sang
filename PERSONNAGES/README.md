@@ -48,5 +48,8 @@
 | P041 | [Époux de Marianne](FICHES/P041.md) | Copropriétaire de la pâtisserie | Inconnu | Chapitre 78 |
 | P042 | [Épouse d’Edmund](FICHES/P042.md) | Mère de Marianne | Inconnu | Chapitre 79 |
 | P043 | [Lancier à une aile](FICHES/P043.md) | Soldat des Dirigeants selon Edmund | Inconnu | Chapitre 81 |
+| P044 | [Gareth Voss](FICHES/P044.md) | Fantassin vétéran | Inconnu | Chapitre 84 |
+| P045 | [Adélia Rosenthal](FICHES/P045.md) | Archère vétérane | Inconnu | Chapitre 84 |
+| P046 | [Officier à la lame](FICHES/P046.md) | Officier des Dirigeants selon Adélia | Inconnu | Chapitre 85 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P044.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P047.

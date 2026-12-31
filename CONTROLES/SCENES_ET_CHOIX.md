@@ -56,3 +56,7 @@ Double contrôle du 70 confronté avec les échanges du chat. Heure inconnue ind
 ## Sauvegarde 81
 
 77 à 80 synthèses, réponses et menus, 81 récit complet. Menus 5, 6, 6, 4 et 5. Contrôle au 80 confronté. Au 79 la vie d’Edmund recoupait une suggestion non retenue, surveiller les recoupements dans les relances. Vieillissement traité comme anormal. Au 81 seul examen puis question, sans soin automatique, témoins limités et origine de la dégradation incertaine. Prochain double contrôle au 90.
+
+## Sauvegarde 86
+
+Menus de 6, 6, 6, 6 et 5 propositions. Chapitres 82 à 85 synthétisés, choix et paroles consignés, 86 intégral. Image 84 hors compteur. Priorité à Adélia sans examiner Gareth ni mobiliser de pouvoirs supplémentaires. Aucune cause commune confirmée. Prochain double contrôle au 90.
