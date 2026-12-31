@@ -28,3 +28,5 @@ Revenus, participations, vins et réserves complémentaires à évaluer. Au chap
 [Chapitres 176 à 180](CHAPITRES/176-180.md) · Cinq coffrets apportés chez Sköll et Hati. Équipements de commandant remis au J8. Aucun transfert ni conversion des lingots confirmé.
 
 [Chapitres 181 à 185](CHAPITRES/181-185.md) · Deux lingots de 1 kg dans le coffret détenu par Vlad à Séoul. 998 lingots du lot restent à Vesperis. Aucune conversion, dépense ou délégation financière complète. Budget et argent de poche à fixer.
+
+[Chapitres 186 à 190](CHAPITRES/186-190.md) · Au 186, Évangéline prend en charge le coffret à Séoul. Au 190, les deux lingots sont déjà compris dans le total initial. Le classement du registre compare uniquement les quantités par famille. Prélèvements de forge à rapprocher du dernier inventaire. Trois cristaux ordinaires comparés chez Vlad, sans sortie de stock. Aucun prix confirmé.

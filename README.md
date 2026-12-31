@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 185 · La ville au-delà des murs** · Trois ans avant le double donjon.
+**Chapitre 190 · Ce que vaut l’ordinaire** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -106,3 +106,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 176 à 180](CHAPITRES/176-180.md)
 
 [Chapitres 181 à 185](CHAPITRES/181-185.md)
+
+[Chapitres 186 à 190](CHAPITRES/186-190.md)

@@ -238,3 +238,8 @@ Les deux avis concordent. Jour 8 retenu par le MJ, six jours calendaires après 
 ## Réapplication au 185 · [181–185](../CHAPITRES/181-185.md)
 
 181, 1-3 puis libre et 5. 182–183 libres. 184 refus de la protection, rappel aux Roses puis 4-5. 185 message privé aux quatre puis 1-2-3. La consigne libre élargit l’échange à tous les régents. Les formalités demeurent en attente. Identification des treize dans l’ordre et de Neven. Soleil promis découvert, passage fermé, aucun test du lien des Roses déduit de celui des régents. Les propositions de barrière 184 sont écartées. 2 + 998 lingots, aucune conversion. Cinq propositions maximum et libre, aucun saut hors de la cour. Chapitres 181–184 condensés. Double contrôle et sauvegarde 190, audit 200.
+
+
+## Relecture au 190 et confrontation 181–190
+
+181–185 · 1-3, paroles puis 5, deux libres, refus explicite de la barrière puis 4-5, message aux quatre et 1-2-3. Premier passage fermé. Deux lingots à Séoul. 186–190 · 1-3-4-5, trois libres puis 1-2-4. Coffret confié à Évangéline dès le 186. Discrétion et 19 chambres. Aucun statut délivré, achat ni expertise d’or. Classement par famille et inventaire antérieur, écart de forge inconnu. Recalcul de 9 210 000 pierres détaillées et 8 650 000 autres. L’avis indépendant concorde. Précisions ajoutées pour l’heure, le détenteur du coffret et le souvenir de Choi au 65. Trois échantillons terrestres en visite, le petit cristal bleu comparé à trois ordinaires locaux, aucun de ces derniers confié. Nouveau portail ouvert. Menu 190 de cinq pistes et libre. Synthèses 181–184 et 186–189, limites de contrôle littéral. Aucune nouvelle illustration. Contrôle distant assuré par le MJ. Prochaines bornes 195 et 200.
