@@ -180,3 +180,6 @@ Au [chapitre 56](../CHAPITRES/054-058.md) le ciel redevient rouge sang avec deux
 ## Pou­ponnière et cavernes
 
 [Vue large 113](IMAGES/Nerissa-113.png) · [Panorama corrigé 115](IMAGES/Vespera-115.png) · Proportions indicatives. La première version avec disque solaire est écartée. [Scènes](../CHAPITRES/113-115.md).
+
+
+[Le déjeuner avec Bjorndal](IMAGES/Bjorndal-124.png) · [Chapitre 124](../CHAPITRES/121-125.md). Vue élargie, tailles illustratives. Retenir les deux lunes argentées et le récit pour les dimensions.

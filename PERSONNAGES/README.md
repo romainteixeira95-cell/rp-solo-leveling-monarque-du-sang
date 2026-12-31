@@ -92,5 +92,6 @@
 | P085 | [Jeune serpent aux yeux dorés](FICHES/P085.md) | Serpent titanesque | Inconnu | Chapitre 119 |
 | P086 | [Serpent de l’îlot](FICHES/P086.md) | Serpent titanesque | Inconnu | Chapitre 119 |
 | P087 | [Néréthys](FICHES/P087.md) | Serpent titanesque ancestral | Inconnu | Chapitre 118 |
+| P088 | [Gardienne de la petite de Vespera](FICHES/P088.md) | Chauve-souris adulte | Inconnu | Chapitre 122 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P088.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P089.

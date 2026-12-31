@@ -220,3 +220,6 @@ Dans la forêt, un oiseau imite des sons et découvre des larves en faisant fuir
 
 
 [Chapitres 116 à 120](CHAPITRES/116-120.md) · Vespera accepte de conseiller les études souterraines. Trois sites potentiels, aucun choix. Les galeries de sa montagne desservent un lac où Néréthys a pondu et le versant occidental fréquenté par Bjorndal. Ces deux individus restent à rencontrer.
+
+
+[Chapitres 121 à 125](CHAPITRES/121-125.md) · Vallée enneigée du Colosse noir, rivière, sources chaudes. Nouveaux habitats signalés de l’autre côté du col par Bjorndal, à vérifier. Il aidera à examiner les risques liés aux vapeurs et les ressources des sites de la réserve. Il reste à prévenir Gorgath. Cinq rencontres sur six.
