@@ -4,20 +4,20 @@
 
 | Identifiant | Personnage | Lien | Âge réel / apparent en années | Statut |
 |---|---|---|---|---|
-| P000 | [Vlad, Monarque du Sang](FICHES/P000.md) | Protagoniste | Depuis la création des Monarques / 23 (forme humaine) | Prêt pour le RP |
-| P001 | [Alaric](FICHES/P001.md) | Fils | 18 500 / 32 | Validé |
-| P002 | [Seraphina](FICHES/P002.md) | Fille | 17 200 / 30 | Validé |
-| P003 | [Valéria](FICHES/P003.md) | Fille | 15 800 / 28 | Validé |
-| P004 | [Lucian](FICHES/P004.md) | Fils | 13 600 / 26 | Validé |
-| P005 | [Darius](FICHES/P005.md) | Fils | 11 300 / 24 | Validé |
-| P006 | [Isabella](FICHES/P006.md) | Fille | 8 700 / 22 | Validé |
-| P007 | [Evangeline](FICHES/P007.md) | Fille | 5 400 / 20 | Validé |
-| P008 | [Kaïren](FICHES/P008.md) | Fils | 17 / 17 | Validé |
-| P009 | [Lyria](FICHES/P009.md) | Fille | 16 / 16 | Validé |
-| P010 | [Nero](FICHES/P010.md) | Fils | 14 / 14 | Validé |
-| P011 | [Elina](FICHES/P011.md) | Fille | 10 / 10 | Validé |
-| P012 | [Noé](FICHES/P012.md) | Fils | 7 / 7 | Validé |
-| P013 | [Lilith](FICHES/P013.md) | Fille | 4 / 4 | Validé |
+| P000 | [Vladimir Țepeș (Vlad), Monarque du Sang](FICHES/P000.md) | Protagoniste | Depuis la création des Monarques / 23 (forme humaine) | Prêt pour le RP |
+| P001 | [Alaric Țepeș](FICHES/P001.md) | Fils | 18 500 / 32 | Validé |
+| P002 | [Seraphina Țepeș](FICHES/P002.md) | Fille | 17 200 / 30 | Validé |
+| P003 | [Valéria Țepeș](FICHES/P003.md) | Fille | 15 800 / 28 | Validé |
+| P004 | [Lucian Țepeș](FICHES/P004.md) | Fils | 13 600 / 26 | Validé |
+| P005 | [Darius Țepeș](FICHES/P005.md) | Fils | 11 300 / 24 | Validé |
+| P006 | [Isabella Țepeș](FICHES/P006.md) | Fille | 8 700 / 22 | Validé |
+| P007 | [Evangeline Țepeș](FICHES/P007.md) | Fille | 5 400 / 20 | Validé |
+| P008 | [Kaïren Țepeș](FICHES/P008.md) | Fils | 17 / 17 | Validé |
+| P009 | [Lyria Țepeș](FICHES/P009.md) | Fille | 16 / 16 | Validé |
+| P010 | [Nero Țepeș](FICHES/P010.md) | Fils | 14 / 14 | Validé |
+| P011 | [Elina Țepeș](FICHES/P011.md) | Fille | 10 / 10 | Validé |
+| P012 | [Noé Țepeș](FICHES/P012.md) | Fils | 7 / 7 | Validé |
+| P013 | [Lilith Țepeș](FICHES/P013.md) | Fille | 4 / 4 | Validé |
 | P014 | [Fenrik](FICHES/P014.md) | Roi des Loups-garous | 4 800 / à établir | Validé |
 | P015 | [Gorgath](FICHES/P015.md) | Seigneur des Gargouilles | 9 200 / à établir | Validé |
 | P016 | [Nyssara](FICHES/P016.md) | Reine des Spectres | 7 600 / à établir | Validé |
