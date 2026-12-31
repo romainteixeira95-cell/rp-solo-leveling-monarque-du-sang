@@ -161,7 +161,7 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - LXIII · Six espèces sauvages retenues, dragons et griffons exclus.
 - LXIV · 7 — Répartition des rangs déléguée au MJ, consignée dans [la fiche du royaume](ROYAUME.md).
 - LXV · 9 — Aucun compagnon animal personnel pour Vlad.
-- LXVI · 1 — Civilisation médiévale fantastique, épées, armures, chevaux et artisanat traditionnel.
+- LXVI · 1 — Civilisation médiévale gothique, épées, armures, cerfs spectraux et artisanat traditionnel (transport rectifié au chapitre 92).
 
 - LXVII · 2-4 — Chauves-souris et spectres messagers.
 - LXVIII · 1-2-5-7-8-9 — Six lois inscrites dans ROYAUME.md.
@@ -184,3 +184,7 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 - LXXXI · 9 — Préparation terminée à la demande du joueur. Aucun démarrage du RP sans son autorisation explicite. Aucune scène jouée.
 
 - Chapitre 42 · Correction explicite pour tous les vampires. Autonomie d’environ un mois, jusqu’à deux mois avec du sang humain. Une coupe suffit, sans boire à la source. Une morsure seule ne transforme pas un humain.
+
+## Correction HRP · chapitre 92
+
+Les habitants des cinq peuples sont généralement plus forts que les humains ordinaires. Un charretier vampire dégage seul une roue coincée. Les chevaux sont absents de Varden. Les cerfs spectraux assurent la traction et servent de montures. Appliquer rétroactivement aux récits et aux futures illustrations. [Les deux rives](CHAPITRES/092.md).

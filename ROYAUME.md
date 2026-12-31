@@ -10,11 +10,13 @@ Vesperis est un château monumental doté de nombreuses tours, de fortifications
 
 ## Vie quotidienne
 
-Varden est une civilisation médiévale fantastique. Les habitants utilisent des épées et des armures, se déplacent à cheval et pratiquent un artisanat traditionnel.
+Varden est une civilisation médiévale gothique. Les habitants utilisent des épées et des armures et pratiquent un artisanat traditionnel. Les cerfs spectraux servent de montures et tirent les charrettes. Aucun cheval ne vit dans cette dimension.
+
+Les cinq peuples ont des aptitudes surnaturelles. En général, leur force dépasse celle d’un humain ordinaire. Adapter chaque situation aux facultés, à l’âge et à l’état de chacun. Au pont des Charretiers, le charretier vampire peut soulever sa charrette sans effort. C’est la largeur du passage qui gêne le croisement des attelages et des piétons.
 
 ## Faune sauvage
 
-Aucun dragon ni griffon à Varden. Les spécimens ancestraux sont particulièrement rares. Les rangs sont des repères pour le MJ.
+Aucun cheval, dragon ni griffon à Varden. Les spécimens ancestraux sont particulièrement rares. Les rangs sont des repères pour le MJ.
 
 | Espèce | Habitat principal | Rang ordinaire | Rang ancestral |
 |---|---|---|---|

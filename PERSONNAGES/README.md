@@ -54,5 +54,7 @@
 | P047 | [Théodore Falken](FICHES/P047.md) | Maître sculpteur | Inconnu | Chapitre 89 |
 | P048 | [Clara Weiss](FICHES/P048.md) | Couturière | Inconnu | Chapitre 89 |
 | P049 | [Mina](FICHES/P049.md) | Fille de Clara | 6 ans | Chapitre 89 |
+| P050 | [Charretier du pont](FICHES/P050.md) | Charretier vampire | Inconnu | Chapitre 92 |
+| P051 | [Renardeau du marché](FICHES/P051.md) | Animal du marché | Inconnu | Chapitre 92 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P050.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P052.

@@ -68,3 +68,7 @@ Le chapitre 84 confie l’appui aux examens aux quatre régents. Suppression de 
 ## Sauvegarde 91
 
 Menus 5, 5, 6, 5 et 5. Récit intégral du 91, synthèses 87–90. Image 88 et correction visuelle 89 séparées. Contrôle 90 confronté, correction des destinataires validée. Ordre 2, 3 puis 4 sans commande de sculpture. Prochain double contrôle et audit général au 100.
+
+## Correction HRP après le 92
+
+Avant publication, vérifier les obstacles contre la force et les facultés de chaque espèce, les attelages contre le bestiaire et les termes contre le cadre médiéval gothique. Les deux consignes initiales de transport ont été rectifiées. Croisement étroit et aide de Vlad préservés, démonstration de force supprimée. Sauvegarde exceptionnelle sans scène ajoutée. Menu du 92 maintenu.

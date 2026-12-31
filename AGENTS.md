@@ -21,3 +21,7 @@ Dans une même scène, intégrer les choix multiples dans leur ordre au fil d’
 ## Directive HRP en vigueur depuis la pause du chapitre 63
 
 [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) obligatoire dès la reprise, avant publication, à chaque sauvegarde et au double contrôle des dizaines. Relire et réappliquer les règles au texte et au menu réels. Corriger les écarts avant diffusion. Conserver les décisions du joueur. Appliquer ce complément aux contrôles existants sans les remplacer. Conserver une trace des écarts et corrections à chaque sauvegarde. Aucun menu en HRP. Les consignes locales de choix en texte simple et de sauvegarde par réponses de fond priment sur les réglages généraux.
+
+## Cohérence de Varden · correction HRP au chapitre 92
+
+Avant toute scène ou illustration, consulter les peuples et le bestiaire de ROYAUME.md. Respecter l’architecture, les métiers et le vocabulaire médiévaux gothiques. Les habitants disposent en général d’une force supérieure à celle des humains ordinaires et des facultés de leur espèce. Laisser les habitants résoudre les difficultés à leur portée. Vérifier la vraisemblance d’un obstacle avant de proposer l’intervention de Vlad. À Varden, aucun cheval. Utiliser les cerfs spectraux pour les attelages et les montures. Cette correction concerne la dimension de Varden.

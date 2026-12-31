@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 91 · Le raccourci de Mina** · Trois ans avant le double donjon.
+**Chapitre 92 · Les deux rives** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -64,3 +64,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 82 à 86](CHAPITRES/082-086.md)
 
 [Chapitres 87 à 91](CHAPITRES/087-091.md)
+
+[Chapitre 92 · Les deux rives, version corrigée](CHAPITRES/092.md)
