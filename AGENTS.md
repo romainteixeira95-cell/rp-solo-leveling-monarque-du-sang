@@ -25,3 +25,8 @@ Dans une même scène, intégrer les choix multiples dans leur ordre au fil d’
 ## Cohérence de Varden · correction HRP au chapitre 92
 
 Avant toute scène ou illustration, consulter les peuples et le bestiaire de ROYAUME.md. Respecter l’architecture, les métiers et le vocabulaire médiévaux gothiques. Les habitants disposent en général d’une force supérieure à celle des humains ordinaires et des facultés de leur espèce. Laisser les habitants résoudre les difficultés à leur portée. Vérifier la vraisemblance d’un obstacle avant de proposer l’intervention de Vlad. À Varden, aucun cheval. Utiliser les cerfs spectraux pour les attelages et les montures. Cette correction concerne la dimension de Varden.
+
+
+## Contrôle de chaque audit général à partir du chapitre 100
+
+À chaque multiple de 50, après rédaction de l’audit, vérifier le rapport lui-même face aux sources initiales et aux éventuels contre-exemples. Recalculer les chiffres, vérifier la couverture des cinq lots, dates, identités, choix et conséquences. Distinguer erreurs d’archive, faits établis et affirmations invérifiables. Corriger les pièces touchées, relire et consigner le résultat dans CONTROLES/SCENES_ET_CHOIX.md. Rendre au joueur un bilan explicite avec preuves, écarts, corrections et limites. Intégrer ce contrôle au cycle de 50, sans nouvelle scène ni nouvelle délégation. Ne clôturer l’audit qu’après ce contrôle.

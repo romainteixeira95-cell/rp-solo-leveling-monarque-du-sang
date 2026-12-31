@@ -44,12 +44,15 @@ Les sept projections ont disparu. Sceau levé et portail rouge fermé, aucune pr
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
-| Sauvegarde périodique | 0/5 | 5 réponses de fond restantes |
+| Sauvegarde périodique | 1/5 | 4 réponses de fond restantes |
 | Double contrôle indépendant | 0/10 | 110e scène |
-| Audit général | 0/50 | 150e scène |
+| Audit général et contrôle du rapport | 0/50 | 150e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 
 Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine.
 
 Les loups-garous ont des canines beaucoup plus saillantes que celles des vampires. Leurs ongles sont encore plus pointus et forment de véritables griffes.
+
+
+HRP après le 100 · Contrôle du rapport effectué et correction de P062. Un échange de fond HRP compté, aucune scène ajoutée. [Bilan](CONTROLES/SCENES_ET_CHOIX.md).

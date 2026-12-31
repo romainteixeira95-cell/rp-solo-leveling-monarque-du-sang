@@ -66,7 +66,7 @@
 | P059 | [Ours de l’enclos enchanté](FICHES/P059.md) | Ours démoniaque | Inconnu | Chapitre 94 |
 | P060 | [Chauve-souris ivoire](FICHES/P060.md) | Chauve-souris géante | Inconnu | Chapitre 95 |
 | P061 | [Tisseuse aux pattes cuivrées](FICHES/P061.md) | Araignée géante | Inconnu | Chapitre 95 |
-| P062 | [Jeune serpent de la citerne](FICHES/P062.md) | Serpent titanesque | 8 mois | Chapitre 95 |
+| P062 | [Jeune serpent de la citerne](FICHES/P062.md) | Serpent titanesque | Inconnu | Chapitre 95 |
 | P063 | [Loup ancestral du ruisseau](FICHES/P063.md) | Loup sanguinaire ancestral | Inconnu | Chapitre 97 |
 | P064 | [Oiseau au bec translucide](FICHES/P064.md) | Espèce inconnue | Inconnu | Chapitre 100 |
 | P065 | [Colonie de la rive argentée](FICHES/P065.md) | Espèce inconnue | Inconnu | Chapitre 100 |
