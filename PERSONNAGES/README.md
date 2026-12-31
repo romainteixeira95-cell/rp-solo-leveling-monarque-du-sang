@@ -86,7 +86,7 @@
 | P079 | [Écureuil de la passerelle](FICHES/P079.md) | Écureuil argenté à deux queues | Inconnu | Chapitre 112 |
 | P080 | [Nerissa](FICHES/P080.md) | Araignée géante argentée | Inconnu | Chapitre 113 |
 | P081 | [Petite araignée de la pouponnière](FICHES/P081.md) | Araignée blanche | Inconnu | Chapitre 113 |
-| P082 | [Sœur aînée de Nerissa](FICHES/P082.md) | Araignée | Inconnu | Chapitre 114 |
+| P082 | [Sœur de Nerissa (rang à vérifier)](FICHES/P082.md) | Araignée | Inconnu | Chapitre 114 |
 | P083 | [Vespera](FICHES/P083.md) | Chauve-souris géante ancestrale | Inconnu | Chapitre 114 |
 | P084 | [Fille cadette de Vespera](FICHES/P084.md) | Chauve-souris | Inconnu | Chapitre 117 |
 | P085 | [Jeune serpent aux yeux dorés](FICHES/P085.md) | Serpent titanesque | Inconnu | Chapitre 119 |
