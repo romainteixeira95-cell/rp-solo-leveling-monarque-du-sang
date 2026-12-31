@@ -97,5 +97,7 @@
 | P090 | [Serpent argenté](FICHES/P090.md) | Serpent de Nhalaris | Inconnu | Chapitre 129 |
 | P091 | [Serpent pourpre](FICHES/P091.md) | Serpent de Nhalaris | Inconnu | Chapitre 129 |
 | P092 | [Raie à l’aile gauche entaillée](FICHES/P092.md) | Grande raie du Nord | Inconnu | Chapitre 130 |
+| P093 | [Garde à gauche](FICHES/P093.md) | Garde | Inconnu | Chapitre 140 |
+| P094 | [Garde à droite](FICHES/P094.md) | Garde | Inconnu | Chapitre 140 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P093.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P095.

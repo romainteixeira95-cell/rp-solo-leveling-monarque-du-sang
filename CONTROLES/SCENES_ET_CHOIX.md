@@ -160,3 +160,8 @@ Rapports confrontés. Les 800 km² sont établis dans ROYAUME au lot 96–100. A
 ## Sauvegarde 135
 
 Relecture 131–135. 1 et paroles, 4 et paroles, 1 et paroles, 1-2-3-4 puis explication, intervention libre au 135. Menus 6, 6, 6, 6, 4 avec libre. Retour avant la fête accompli et nouvelle autorisation pour le château jusqu’après la fête. Vespera puis Fenrik partis. Les deux parents autorisent séparément la découverte de la Terre. Le lien offert est limité à Sköll, Hati et Neven. Pas de départ ou de pouvoir déclenché par anticipation. Le menu laisse l’activation et l’essai au joueur. Les petits P069 à P071 reçoivent le langage, sans attribuer arbitrairement leurs répliques. Chapitres 131 à 134 en synthèse. Double contrôle au 140.
+
+
+## Bilan 140
+
+Contrôle MJ 131–140 et relecture 136–140. Ordres 131–135 respectés, vol retour, départ de Vespera, Lilith évoquée, réserve, château, langage des petits, départ de Fenrik et projet terrestre. Accord des parents distinct de la création du lien. Correction du 135 documentée après confrontation avec le contrôle indépendant. 136–140, 1 et texte libre, 1-2 et marche, réassurance puis 2-3-4, 1-2-3-4, 1-2-3-5. Menus 5, 6, 6, 6, 4. Liaison familiale distincte des trois canaux personnels. Pas de portail utilisé, de contact anticipé avec Lilith, de question sur les autres blessés ou de nomination militaire. Huit coffrets et goûter payés, aucune distribution. Retour de la ville selon Alaric, discours et retour de Neven à suivre. Repère du 135 corrigé selon 120–121, proposition 1 précisée à voix haute, 2 compatible avec le portage. Deux avis confrontés et menu relu. Images précédentes inchangées. Archives intermédiaires condensées. Prochaine sauvegarde et relecture 145, échéance commune et audit au 150.

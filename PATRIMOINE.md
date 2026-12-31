@@ -19,3 +19,6 @@ Revenus, participations, vins et réserves complémentaires à évaluer. Au chap
 
 
 [Chapitres 96 à 100](CHAPITRES/096-100.md) · Trois renardeaux et fournitures achetés, montant non établi ici. Construction et entretien de la réserve approuvés sur les fonds personnels de Vlad. Aucun débit chiffré déduit ni lingot attribué sans justificatif.
+
+
+[Chapitres 136 à 140](CHAPITRES/136-140.md) · Goûter et huit coffrets Valcourt payés, montant inconnu. Trois renardeaux, trois autres louveteaux et leurs deux parents. Ne pas recompter la commande du matin. Distribution en attente.
