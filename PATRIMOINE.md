@@ -32,3 +32,13 @@ Revenus, participations, vins et réserves complémentaires à évaluer. Au chap
 [Chapitres 186 à 190](CHAPITRES/186-190.md) · Au 186, Évangéline prend en charge le coffret à Séoul. Au 190, les deux lingots sont déjà compris dans le total initial. Le classement du registre compare uniquement les quantités par famille. Prélèvements de forge à rapprocher du dernier inventaire. Trois cristaux ordinaires comparés chez Vlad, sans sortie de stock. Aucun prix confirmé.
 
 [Chapitres 191 à 195](CHAPITRES/191-195.md) · Le 192 annule la dotation globale de 1 % du 191. Seuls 3 800 kg d’adamantine (adamantite dans la demande), 128 cristaux exceptionnels et 3 000 diamants sont à réserver en supplément des 2 kg d’or déjà à Séoul. Reliquats théoriques après retrait sur les stocks de référence, 376,2 tonnes, 12 672 et 1 847 000 respectivement. Aucune sortie, expertise ou vente de ces ressources à cette date. Bracelet de stabilisation toujours en vitrine.
+
+[Chapitres 196–200](CHAPITRES/196-200.md) · Échantillons emportés au 196, remis au 197 à Choi pour expertise, départ au 198. Imputés une fois sur la sélection. Aucun transfert du reste établi.
+
+| Ressource | Sélection | Chez Choi | Encore à conditionner | Estimation du délai |
+|---|---:|---:|---:|---|
+| Adamantine (kg) | 3 800 | 1 | 3 799 | 48 à 72 h |
+| Cristaux exceptionnels | 128 | 2 | 126 | 24 à 48 h |
+| Diamants | 3 000 | 5 | 2 995 | 24 h |
+
+Aucune vente, aucun montant alloué. Hébergement temporaire accepté, aucune acquisition. Or inchangé. Propriété définitive de 19 chambres à chercher.

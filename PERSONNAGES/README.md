@@ -110,5 +110,6 @@
 | P103 | [Première domestique de la galerie](FICHES/P103.md) | Vampire | Inconnu | Chapitre 176 |
 | P104 | [Seconde domestique de la galerie](FICHES/P104.md) | Vampire | Inconnu | Chapitre 176 |
 | P105 | [Serviteur à la coupe](FICHES/P105.md) | Service du balcon | Inconnu | Chapitre 179 |
+| P106 | [Assistant de Go Gunhee](FICHES/P106.md) | Association | Inconnu | Chapitre 197 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P106.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P107.

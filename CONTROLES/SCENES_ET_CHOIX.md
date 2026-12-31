@@ -247,3 +247,60 @@ Les deux avis concordent. Jour 8 retenu par le MJ, six jours calendaires après 
 ## Réapplication au 195 · [191–195](../CHAPITRES/191-195.md)
 
 Libre, libre, 1, libre, libre puis 5. Dotation annulée puis remplacée sans double retrait. Passage d’Évangéline pris en compte. Bracelet non offert, secret non révélé, rajeunissement physique seulement. Le 195 distingue le coût en énergie de l’aide familiale. Don volontaire envisagé après retour, sans prélèvement joué. L’origine du sang n’était pas imposée par le joueur, Go se propose. Cinq propositions et libre séparée. Synthèses 191–194. Au 200, sauvegarde, réapplication, double contrôle, audit et contrôle du rapport.
+
+
+## Contrôle MJ 191–200
+
+191–195 · La sélection du 192 remplace celle du 191. Examen accepté, soins au 194, cinq ans physiques retrouvés. P029 ne connaît ni le diagnostic secret de Vlad ni les conséquences à long terme. 195 libre et 5, aucun don consommé.
+196–200 · 1-2-3-4-5, 1 avec parole puis 2-3, 3 seul, 1-2 avec parole puis 3-4, libre. La question sur les voyages posée dans le véhicule trouve sa réponse au 199. Pas de prix ni appel aux Roses. Don, or et budget restent ouverts. La remise d’échantillons du 197 suit le prélèvement du 196 et précède le départ séparé de Choi. Lilith connaissait la piscine au 187. Réaction corrigée au 197. Aucune maîtrise de la nage déduite. Le récit de Go reste celui d’un lecteur, même si Dracula est inspiré de Vlad. Le joueur décide des légendes exactes. Pas de personnage réel rencontré dans le livre. Cinq propositions distinctes et libre au 200.
+
+Confrontation · Accord sur la continuité. Alaric retrouve 🔷 et le vouvoiement du 180, son tutoiement au 196 reste une variation dans le dialogue d’origine. Position de Lilith précisée, recherche de 19 chambres sans garantie, heure laissée ouverte, démonstration éventuelle discrète et comte distingué de Vlad. Le soutien immobilier ne vaut pas acquisition. Relecture après ajustements.
+
+### Avis indépendant avant ajustements
+
+# Contrôle indépendant 191–200
+
+Lecture des trois pièces locales du lot. Les textes 195 et 200 sont intégraux. Les huit autres sont des synthèses. Les dix menus ont cinq options. La ligne libre est explicite aux 195 et 200 et attestée pour 191–194. Sa présence aux 196–199 reste invérifiable dans ces extraits, comme les voix et la présentation exactes des résumés.
+
+| Chapitre | Décision et contre-épreuve |
+|---|---|
+| 191 | Libre. Quote-part de 1 % sur registre, sans sortie du trésor. Apaisement ressenti sans remise du bracelet. |
+| 192 | Libre. Annulation de cette quote-part. Limite de 3,8 tonnes d’adamantine, 128 cristaux exceptionnels et 3 000 diamants. Aucune compatibilité universelle démontrée. |
+| 193 | 1. Examen accepté. Vlad seul reconnaît la signature des Dirigeants, identité précise et cause non établies. |
+| 194 | Libre. Cœur soigné, rajeunissement physique de cinq ans. Essai limité sans douleur, aucune garantie de pleine puissance. |
+| 195 | Libre et 5. Don de sang proposé et accepté pour plus tard, aide à l’intégration demandée. Aucun prélèvement ni reconstitution des réserves de Vlad acquis. |
+| 196 | 1–5. Éducation après adaptation, aînés consultés. La demande à Choi précède matériellement la sortie, comme le précise le choix 5. Retour de tous à Séoul et portail fermé. Ni inscription ni cape déjà remise. |
+| 197 | 1, parole libre, 2 et 3. Magasins après visite, estimations, échantillons confiés pour expertise. Aucun budget adopté. Lilith connaît la piscine, sa maîtrise de la nage reste inconnue. |
+| 198 | 3 seul. Visite immédiate après environ trente minutes de trajet. Choi part avec les pièces. Pas de conversion d’or, d’infirmerie ni d’allocation individuelle arrêtée. |
+| 199 | 1, 2, souhait concernant les Roses, 3 avec grand lit, puis 4. Résidence temporaire acceptée, coucher de soleil promis, chambres et voyages évoqués. Pas de prix négocié, aucune arrivée des Roses. |
+| 200 | Libre. Ordre souriant aux deux aînés avant la demande adressée à Go. La légende est le référent cohérent. Go entame le récit et rend la parole au joueur. Aucun aveu, départ en chambre ou contact avec les Roses imposé. |
+
+## Effets et corrections
+
+Les trois prélèvements représentent 1 kg, deux cristaux et cinq diamants. Sur la dotation révisée, 3 799 kg, 126 cristaux et 2 995 diamants restent hors expertise si prélevés sur cette enveloppe. Pas de transfert du solde ni de vente. Ne pas recompter la dotation annulée ou les deux lingots. Le passage du matin au début d’après-midi est plausible. L’engagement à l’infirmerie, le sang, les boutiques et le coucher de soleil restent à suivre.
+
+Le candidat 200 préserve l’incertitude de Go. Les cinq pistes concernent le reflet, le sang, le crucifix, la brume et la suite du récit. Réponse libre séparée. Ne pas transformer le récit de Go en biographie établie. La dernière question peut désigner « le comte ». Veiller à la discrétion pour une éventuelle démonstration visible depuis les propriétés voisines.
+
+Reprendre le symbole 🔷 et le vouvoiement habituel d’Alaric envers Vlad. Situer le départ de Lilith des bras de Vlad vers la piscine avant son rire. Ni le bruit d’eau ni la joie de Lilith ne démontrent qu’elle sait nager. Go propose d’aider à chercher dix-neuf chambres, sans garantie. La résidence actuelle en a seize. Préciser « Heure indéterminée » dans l’en-tête.
+
+Avis favorable sur la décision du 200 avec ces ajustements. Contrôle limité aux pièces locales, sans validation de la sauvegarde, des illustrations ou du rapport général.
+
+
+## Audit général 200 · [Dernière archive](../CHAPITRES/196-200.md)
+
+- 1–50 · Varden, famille, premier contact et accueil des chasseurs. Campagne indépendante trois ans avant le double donjon. Les pouvoirs de Vlad ne sont pas automatiquement ceux de ses enfants.
+- 51–100 · Levée du sceau et retour du ciel rouge, discrétion du sommet, souveraineté maintenue. Guérison des vétérans. Le passage par portail rouge n’est pas le portail personnel ultérieur.
+- 101–150 · Rencontres ancestrales, langage et liens consentis, accord des parents de Neven. Dossier du serpent, mues, réserve et visites encore à suivre. Ne pas déplacer les renardeaux du château sans scène.
+- 151–160 · Confidentialité de Katerina, une gorgée, pas de reconstitution intégrale annoncée, bouton et robe suivis.
+- 161–170 · Départ provisoire, projet des cinq Roses après installation. Liaison privée révocable. Pas de mariage.
+- 171–180 · Atelier, fête, balcon et promesses publiques. Passage J2 à J8. Les quatre régents administrent, Vlad reste souverain.
+- 181–190 · Pas de barrière, nouvelles aux régents, portail fermé après traversée. Treize enfants et Neven à Séoul. Anonymat demandé, or sous responsabilité d’Évangéline. Nouvelle ouverture pour la visite du trésor.
+- 191–200 · Voir confrontation. Aucune mort nouvelle documentée dans ces cinq lots. Pas de changement imposé à la guerre ni de retour au combat déduit pour Go. Discrétion sur la nature des soins. Engagements actifs en reprise, notamment le coucher du soleil du J8.
+
+Écarts documentés, minimums. Menus décentrés au moins aux 152, 153, 172, 173 avant la nouvelle consigne du 177. Deux options proches au 156. Interventions HRP au 177 (variété, expressions, surnoms) et au 197 (oubli de la piscine). Aucune nouvelle exécution certaine de choix exclu ni reconfirmation inutile identifiée sur les cinq lots dans les pièces examinées. Quatre décisions laissées au joueur contrôlées directement au 198, budget, mannequinat, or et sang. La vérification des résumés ne vaut pas contrôle mot à mot. Ajustements préalables au 200 consignés ci-dessus. En contrôle de registre, assistant individualisé par son envoi au 197 ajouté en P106, sans lui attribuer une identité connue.
+
+## Vérification de l’audit 200
+
+Base 647a8634f3d8c22a665a57778c7cf0f822f0619b. Comparaison titres et plages, 43 archives dont 092 autonome, 200 numéros uniques ordonnés. 107 fiches P000–P106 dont l’entrée collective antérieure. 13 PNG de chapitres accessibles avec signature, pas de nouvelle comparaison visuelle exhaustive. Balcon v2, portrait corrigé des Roses et portrait validé de Vlad prioritaires. Pas d’image au dernier lot. Révision du repère de la piscine après retour au 187 et à P013. Les anciens registres condensés et leurs limites demeurent historiques.
+
+Essais de continuité du module 23. Connaissance au 187 contre oubli au 197, correction HRP conservée et vérifiée au 200. État de la tâche, visite proposée au 195 puis réalisée au 198 et acceptée au 199, inactive au 200. Stock, 3 799 + 1, 126 + 2, 2 995 + 5, sans addition du 1 %. Illustration écartée, lien du balcon vers v2. Secret de P029, perception de Vlad non attribuée à Go. Promesse encore ouverte, le don n’est pas un paiement déjà reçu. Les tests ne certifient pas les scènes non transcrites. Prochaines bornes 205, 210, 250.
