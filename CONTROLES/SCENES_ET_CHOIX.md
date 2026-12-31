@@ -308,3 +308,41 @@ Essais de continuité du module 23. Connaissance au 187 contre oubli au 197, cor
 ## Réapplication au 205 · [201–205](../CHAPITRES/201-205.md)
 
 Trois interventions libres, 1-3-4 puis texte libre. Les chapitres 201–204 sont condensés. J8 début d’après-midi, même terrasse. Évangéline arrive au 201, Valéria et Lucian au 204, retour d’Alaric non montré. La célébrité connue depuis Choi est distincte des détails du roman. Au 202, Go a montré spontanément le portrait, piste voisine d’un choix non sélectionné au 201. Pas d’envoi, pas d’autorisation de Vlad. L’identité de Vlad III déjà dans P000 est révélée à Go, sans nouvelle identité distincte. Nom précisé au 203, choix familial 204, pas de documents, dates ou film confirmé. Le 205 conserve les deux récits militaires distincts et le départ volontaire. Pas de limitation supposée ni de fausse mort organisée. Les interprétations de Valéria et Lucian restent des hypothèses. Coupe encore à confirmer. Cinq propositions en texte puis libre. Pas de nouvelle illustration. Double contrôle au 210 et audit au 250.
+
+
+## Contrôle MJ · 201–210
+
+201–205 · Trois réponses libres, 1-3-4 puis texte libre. Les récits de Go n’établissent ni limites biologiques ni faiblesse. Caricature montrée spontanément par Go au 202, recoupement avec l’option 4 non retenue au 201. Pas d’envoi. Les noms choisis ne sont pas des papiers. Le coucher du soleil et le film restent à venir.
+206–210 · Cinq interventions libres. Coupe attestée sans explication du non-vol. Ambassadeurs, contexte de soumission et jugement réservé de Go. Responsabilité diplomatique proposée sans délégation. Première visite en Corée, repas de tout type possible sans suppression du besoin en sang. Les retours de Seraphina, Lilith, Neven puis Alaric suivent la piscine. Aucun achat, réservation, transfert de fonds ou don joué. Aucune autre personne présente par déduction. Famille solidaire, aveu du père sur les bêtises sans lui attribuer l’omniscience. Ne pas inventer les détails du lit ni sa localisation actuelle. Au 210, Alaric propose un échange, cinq suites et libre. Pas de nouveau portrait, de transformation, de blessure ou de rencontre exigeant une fiche. Les ambassadeurs ne sont qu’évoqués collectivement dans un récit passé. Synthèses 201–204 et 206–209, deux chapitres complets.
+
+# Contrôle indépendant 201–210
+
+Sources locales 201-205.md, 206-209.md et 210.md. Les deux scènes finales de chaque lot de cinq sont intégrales. Les autres sont condensées. Les interventions originales des 206–209 manquent. Impossible de certifier la fidélité mot à mot de ces scènes et la présence de la réponse libre dans leurs menus abrégés. Chaque menu présente cinq options. La réponse libre est indiquée pour 201–205 et séparée au 210.
+
+## Décisions et contre-épreuves
+
+| Scène | Résultat |
+|---|---|
+| 201 | Libre. Honte face à la caricature. Go a constaté l’exposition au soleil, pas les autres faiblesses supposées. |
+| 202 | Libre. Plaisanterie et appréciation du nom Dracula. Go montre l’image sans diffusion. Ni faiblesse révélée ni patronyme arrêté. |
+| 203 | Libre. Vladimir Țepeș et demande de portraits. Go interroge Vlad avant de tenir le rapprochement historique pour acquis. |
+| 204 | 1, 3 et 4. Identité confirmée dans la fiction, nom familial noté, souhait de film. Ni documents, dates officielles, disponibilité du film ou projection déjà acquise. |
+| 205 | Libre. Deux batailles distinguées, vitesse et non duplication, règne choisi puis retour familial. Go et les trois enfants entendent ces propos. La coupe reste une question. |
+| 206 | La coupe laissée par inadvertance n’atteste ni explication du non-vol, ni enchantement, ni fabrication par Balthazar. |
+| 207 | Ordre reconnu et contexte donné par Vlad. Go maintient son désaccord. Demande de Seraphina distincte d’une nomination. |
+| 208 | Omissions d’Évangéline, maisons de couture non détaillées. Découverte culinaire envisagée sans réservation. Lilith et Neven reviennent mouillés, sans preuve de maîtrise de la nage. |
+| 209 | Vlad se dit au courant de toutes les bêtises. Cela n’établit aucun pouvoir d’omniscience. Neven interrompu, Alaric installé, Go consulte les coordonnées. |
+| 210 | Libre. Aucune exception pour Alaric, allusion au lit, attente anxieuse, alibis et plaisir de voir la solidarité des enfants. La cause du problème et la méthode de découverte restent ouvertes. |
+
+## Candidat 210
+
+Jour 8, même terrasse, début d’après-midi. Alaric, Seraphina, Valéria, Lucian, Évangéline, Lilith, Neven et Go sont situés dans les scènes précédentes. Lilith reste sur les genoux de Vlad. L’âge d’Évangéline est cohérent. Aucun savoir privé indu de Go, aucun appel effectué, aucun film lancé. Maintenir les récits du passé comme témoignages internes au RP.
+
+Les cinq choix offrent un accord, une réserve sur la méthode, une marque de fierté, la reprise de la parole de Neven ou un report au repas sous condition d’accueil. Fusionner seulement les intentions compatibles. Menu textuel avec libre à part. Pour le 4, une question sur le récit interrompu de Neven évite de supposer son alibi achevé.
+
+Avis favorable avec corrections de forme. Conserver 🐾 pour Neven et le vouvoiement d’Évangéline envers son père comme au 205. Compléter l’heure indéterminée. Aucune vérification distante, visuelle ou de publication.
+
+
+### Confrontation et relecture au 210
+
+Accord sur l’état de la famille et les décisions. Repère 🐾 rétabli pour Neven après variation récente, vouvoiement d’Évangéline envers son père, heure indéterminée ajoutée, quatrième choix reformulé sans présumer la préparation d’un alibi. Le mystère du lit et les conditions du déjeuner restent ouverts. Le MJ vérifie la mise en ligne séparément. Prochaines échéances aux 215, 220 et 250.
