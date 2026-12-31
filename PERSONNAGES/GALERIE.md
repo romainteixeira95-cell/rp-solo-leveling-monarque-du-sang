@@ -159,3 +159,5 @@ Modèle 1, Rubis, validé. Dracul mesure 2 m. Les légendes désignent les motif
 🔵 [Conseil au sommet · 52](IMAGES/Varden-conseil-052.png) · P000 et projections P032 à P038, huit fauteuils. [Scène](../CHAPITRES/049-053.md)
 
 Au [chapitre 56](../CHAPITRES/054-058.md) le ciel redevient rouge sang avec deux lunes argentées. Les vues antérieures, y compris le conseil du 52, restent historiques.
+
+🔵 [Vlad, Lilith endormie et Alaric](IMAGES/Vesperis-075.png) · [Chapitre 75](../CHAPITRES/072-076.md), aile des invités. Illustration de scène avec le portrait de Vlad en référence, après la levée du sceau.

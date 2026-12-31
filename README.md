@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 71 · La main gauche** · Trois ans avant le double donjon.
+**Chapitre 76 · Les deux lunes de Lilith** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -56,3 +56,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 64 à 66](CHAPITRES/064-066.md)
 
 [Chapitres 67 à 71](CHAPITRES/067-071.md)
+
+[Chapitres 72 à 76](CHAPITRES/072-076.md)

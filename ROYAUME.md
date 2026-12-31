@@ -184,3 +184,7 @@ Sceau levé et portail rouge fermé au 56. Ciel originel rouge sang, deux lunes 
 ## [Chapitres 67 à 71](CHAPITRES/067-071.md)
 
 Au départ de la famille, Fenrik dirigera l’armée et la sécurité intérieure, Gorgath la défense territoriale et les infrastructures, Nyssara les renseignements, communications et audiences, Morgrath les affaires civiles, politiques et économiques. Vlad arbitre et revient pour chaque audience demandée. Tous les habitants gardent ce droit. Alaric doit diffuser la proclamation. Liaison mentale privée active pour Vlad, ses treize enfants et les quatre régents, messages volontaires uniquement. Protection dimensionnelle future distincte de la barrière sportive du 70.
+
+## [Chapitres 72 à 76](CHAPITRES/072-076.md)
+
+Fête de la Liberté annuelle en mémoire de la levée du sceau. Première célébration au soir du jour 2. Vlad parlera du grand balcon avec ses treize enfants et les quatre souverains. Projections prévues dans les villes et villages sous la coordination de Nyssara. Invitation acceptée par Choi. Festivités financées par Vlad. Monument autorisé, propositions à venir. Commerce terrestre officiel encore ouvert.

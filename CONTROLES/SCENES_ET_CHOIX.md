@@ -48,3 +48,7 @@ Deux réponses HRP puis trois scènes valides. Heure indéterminée indiquée, m
 ## Sauvegarde 71
 
 Double contrôle du 70 confronté avec les échanges du chat. Heure inconnue indiquée, menus de 6, 6, 6, 4 et 5 choix. Le 71 respecte l’ordre observation puis consultation. Pas de suspension ni de validation automatique des équipements. Distinction entre dôme et protection dimensionnelle maintenue. Les chapitres 67 à 70 sont résumés avec décisions et menus, le récit du 71 est conservé. Prochain double contrôle au 80.
+
+## Sauvegarde 76
+
+72–75 synthèses, menus et interventions. Respect de la restriction sur les vêtements au 75. Image liée sans ajouter une scène. Au 76 ordre 1, 4, 5 sans choix 2 ou 3. Ellipse demandée au matin, sans heure inventée. Double contrôle au 80.
