@@ -45,7 +45,8 @@ Les sept projections ont disparu. Sceau levé et portail rouge fermé, aucune pr
 | Suivi | Progression | Première échéance |
 |---|---|---|
 | Sauvegarde périodique | 0/5 | 5 réponses de fond restantes |
-| Double contrôle indépendant | 2/5 | 115e scène |
+| Réapplication des règles par le MJ | 2/5 | 115e scène |
+| Double contrôle indépendant | 2/10 | 120e scène |
 | Audit général et contrôle du rapport | 12/50 | 150e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
@@ -58,4 +59,4 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 HRP après le 100 · Contrôle du rapport effectué et correction de P062. Un échange de fond HRP compté, aucune scène ajoutée. [Bilan](CONTROLES/SCENES_ET_CHOIX.md).
 
 
-Directive du 112. Vérification du récit et de chaque proposition avant envoi. Double contrôle complet toutes les cinq scènes dès le lot 111–115. Voir AGENTS et la grille. Les compteurs de sauvegarde et de contrôle sont distincts.
+Directive du 112. Vérification du récit et de chaque proposition avant envoi. Précision HRP avant le 113. Réapplication complète des règles de génération et de choix par le MJ toutes les cinq scènes. Double contrôle indépendant maintenu toutes les dix scènes. Voir AGENTS et la grille. Les compteurs de sauvegarde et de contrôle sont distincts.
