@@ -72,3 +72,7 @@ Menus 5, 5, 6, 5 et 5. Récit intégral du 91, synthèses 87–90. Image 88 et c
 ## Correction HRP après le 92
 
 Avant publication, vérifier les obstacles contre la force et les facultés de chaque espèce, les attelages contre le bestiaire et les termes contre le cadre médiéval gothique. Les deux consignes initiales de transport ont été rectifiées. Croisement étroit et aide de Vlad préservés, démonstration de force supprimée. Sauvegarde exceptionnelle sans scène ajoutée. Menu du 92 maintenu.
+
+## Sauvegarde 95
+
+Chapitre 92 déjà sauvegardé et corrigé. Menus 93 à 95 de 6, 5 et 5 possibilités. Ordre 2-3-4-1 puis textes libres. Les enfants restent avec Darius, aucun achat, aucune expertise magique automatique. Le serpent est de l’espèce prévue, ascendance et rang non confirmés. Synthèses 93 et 94, texte 95. Échéance commune au chapitre 100 pour le double contrôle et l’audit.

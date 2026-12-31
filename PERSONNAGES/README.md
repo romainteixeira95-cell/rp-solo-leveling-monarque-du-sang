@@ -56,5 +56,16 @@
 | P049 | [Mina](FICHES/P049.md) | Fille de Clara | 6 ans | Chapitre 89 |
 | P050 | [Charretier du pont](FICHES/P050.md) | Charretier vampire | Inconnu | Chapitre 92 |
 | P051 | [Renardeau du marché](FICHES/P051.md) | Animal du marché | Inconnu | Chapitre 92 |
+| P052 | [Elias Thorn](FICHES/P052.md) | Éleveur vampire | Inconnu | Chapitre 93 |
+| P053 | [Renarde du marché](FICHES/P053.md) | Renarde du Crépuscule | Inconnu | Chapitre 92 |
+| P054 | [Renardeau femelle au ruban](FICHES/P054.md) | Renard du Crépuscule | 4 mois | Chapitre 93 |
+| P055 | [Renardeau femelle assoupie](FICHES/P055.md) | Renard du Crépuscule | 4 mois | Chapitre 93 |
+| P056 | [Grand cerf blanc](FICHES/P056.md) | Cerf spectral | Inconnu | Chapitre 94 |
+| P057 | [Mâle dominant de la meute](FICHES/P057.md) | Loup sanguinaire | Inconnu | Chapitre 94 |
+| P058 | [Chauve-souris de la halle](FICHES/P058.md) | Chauve-souris géante | Inconnu | Chapitre 94 |
+| P059 | [Ours de l’enclos enchanté](FICHES/P059.md) | Ours démoniaque | Inconnu | Chapitre 94 |
+| P060 | [Chauve-souris ivoire](FICHES/P060.md) | Chauve-souris géante | Inconnu | Chapitre 95 |
+| P061 | [Tisseuse aux pattes cuivrées](FICHES/P061.md) | Araignée géante | Inconnu | Chapitre 95 |
+| P062 | [Jeune serpent de la citerne](FICHES/P062.md) | Serpent titanesque | Inconnu | Chapitre 95 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P052.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P063.

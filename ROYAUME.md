@@ -194,3 +194,7 @@ Fête de la Liberté annuelle en mémoire de la levée du sceau. Première cél�
 ## [Chapitres 87 à 91](CHAPITRES/087-091.md)
 
 Quartier des Tisserands. Le pont des Charretiers dessert les deux rives. Une passerelle mène à l’étage des entrepôts. Clara rapporte un détour pour les piétons. Aucune mesure décidée.
+
+## [Chapitres 93 à 95](CHAPITRES/093-095.md)
+
+Passerelle publique commandée à Gorgath, étude des accès en cours. Les cerfs spectraux sont des montures et des bêtes de trait. Le renard du Crépuscule vit dans les sous-bois du nord. Elias annonce 45 à 55 cm au garrot, 1,30 m avec la queue, 180 à 250 ans et un rang E à D adulte. Brume momentanée, perception du mana et discrétion. Régime de viande, petites proies et fruits nocturnes. Compagnie et espace nécessaires. Le rang A du mâle loup au 94 est exceptionnel au regard des repères ordinaires C à B, sans preuve de lignée ancestrale.

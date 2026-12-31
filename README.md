@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 92 · Les deux rives** · Trois ans avant le double donjon.
+**Chapitre 95 · Le pensionnaire de la citerne** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -66,3 +66,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 87 à 91](CHAPITRES/087-091.md)
 
 [Chapitre 92 · Les deux rives, version corrigée](CHAPITRES/092.md)
+
+[Chapitres 93 à 95](CHAPITRES/093-095.md)
