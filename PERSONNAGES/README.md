@@ -111,5 +111,6 @@
 | P104 | [Seconde domestique de la galerie](FICHES/P104.md) | Vampire | Inconnu | Chapitre 176 |
 | P105 | [Serviteur à la coupe](FICHES/P105.md) | Service du balcon | Inconnu | Chapitre 179 |
 | P106 | [Assistant de Go Gunhee](FICHES/P106.md) | Association | Inconnu | Chapitre 197 |
+| P107 | [Kang Min-seok](FICHES/P107.md) | Expert en métaux précieux | Inconnu / environ 55 ans | Chapitre 214 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P107.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P108.

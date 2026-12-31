@@ -42,3 +42,5 @@ Revenus, participations, vins et réserves complémentaires à évaluer. Au chap
 | Diamants | 3 000 | 5 | 2 995 | 24 h |
 
 Aucune vente, aucun montant alloué. Hébergement temporaire accepté, aucune acquisition. Or inchangé. Propriété définitive de 19 chambres à chercher.
+
+[Chapitres 211–215](CHAPITRES/211-215.md) · Deux lingots familiaux de 1 kg intacts, pureté estimée à 99,99 %. Valeur estimée 86 000 000 ₩ au repère narratif du 46. Offre fictive de Kang pour aujourd’hui 42 000 000 ₩ par pièce, 84 000 000 ₩ au total. Écart de 2 millions compris dans l’offre, aucune nouvelle retenue annoncée. Refonte envisagée après achat. Pas de vente, de virement, de refonte, d’avance ni de photos. Aucun prix alternatif établi. Les 14 millions de vêtements ne constituent qu’une estimation.
