@@ -223,3 +223,6 @@ Dans la forêt, un oiseau imite des sons et découvre des larves en faisant fuir
 
 
 [Chapitres 121 à 125](CHAPITRES/121-125.md) · Vallée enneigée du Colosse noir, rivière, sources chaudes. Nouveaux habitats signalés de l’autre côté du col par Bjorndal, à vérifier. Il aidera à examiner les risques liés aux vapeurs et les ressources des sites de la réserve. Il reste à prévenir Gorgath. Cinq rencontres sur six.
+
+
+[Chapitres 126 à 130](CHAPITRES/126-130.md) · Frosthal, communauté de vampires et loups-garous selon Fenrik. Nhalaris, grand lac oriental. Six espèces ancestrales recensées rencontrées. Les raies du Nord sont une piste à vérifier. Néréthys accepte le conseil sur les lacs et prévoit de coordonner ses observations avec Vespera.

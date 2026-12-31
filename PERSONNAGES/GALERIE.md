@@ -183,3 +183,6 @@ Au [chapitre 56](../CHAPITRES/054-058.md) le ciel redevient rouge sang avec deux
 
 
 [Le déjeuner avec Bjorndal](IMAGES/Bjorndal-124.png) · [Chapitre 124](../CHAPITRES/121-125.md). Vue élargie, tailles illustratives. Retenir les deux lunes argentées et le récit pour les dimensions.
+
+
+[La rencontre de Nhalaris](IMAGES/Nhalaris-128.png) · [Chapitre 128](../CHAPITRES/126-130.md). L’œil de Néréthys dépasse la taille de Vlad, longueur totale non mesurée.

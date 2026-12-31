@@ -93,5 +93,9 @@
 | P086 | [Serpent de l’îlot](FICHES/P086.md) | Serpent titanesque | Inconnu | Chapitre 119 |
 | P087 | [Néréthys](FICHES/P087.md) | Serpent titanesque ancestral | Inconnu | Chapitre 118 |
 | P088 | [Gardienne de la petite de Vespera](FICHES/P088.md) | Chauve-souris adulte | Inconnu | Chapitre 122 |
+| P089 | [Serpent émeraude de Nhalaris](FICHES/P089.md) | Serpent titanesque | Inconnu | Chapitre 127 |
+| P090 | [Serpent argenté](FICHES/P090.md) | Serpent de Nhalaris | Inconnu | Chapitre 129 |
+| P091 | [Serpent pourpre](FICHES/P091.md) | Serpent de Nhalaris | Inconnu | Chapitre 129 |
+| P092 | [Raie à l’aile gauche entaillée](FICHES/P092.md) | Grande raie du Nord | Inconnu | Chapitre 130 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P089.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P093.
