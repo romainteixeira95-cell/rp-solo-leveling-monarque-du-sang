@@ -60,3 +60,7 @@ Double contrôle du 70 confronté avec les échanges du chat. Heure inconnue ind
 ## Sauvegarde 86
 
 Menus de 6, 6, 6, 6 et 5 propositions. Chapitres 82 à 85 synthétisés, choix et paroles consignés, 86 intégral. Image 84 hors compteur. Priorité à Adélia sans examiner Gareth ni mobiliser de pouvoirs supplémentaires. Aucune cause commune confirmée. Prochain double contrôle au 90.
+
+## Correction documentaire au contrôle 90
+
+Le chapitre 84 confie l’appui aux examens aux quatre régents. Suppression de la mention parasite dans P044, P045 et P046 uniquement. Le contrôle a vérifié P039 à P043. Aucune scène supplémentaire ni modification du cycle de sauvegarde.
