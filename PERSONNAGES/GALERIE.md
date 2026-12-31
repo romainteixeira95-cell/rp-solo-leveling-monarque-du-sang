@@ -192,3 +192,10 @@ Au [chapitre 56](../CHAPITRES/054-058.md) le ciel redevient rouge sang avec deux
 [Katerina](FICHES/P095.md) · [Morgana](FICHES/P096.md) · [Freyja](FICHES/P097.md) · [Astrid](FICHES/P098.md) · [Sigrid](FICHES/P099.md) · de gauche à droite.
 
 ![Portrait validé](IMAGES/Roses-de-Varden.png)
+
+
+## Fin de l’essayage · Chapitres 173–174
+
+![Vlad et Katerina](IMAGES/Vlad-Katerina-173.png)
+
+Illustration de scène, la tenue du soir de Katerina reste sous le velours. Les portraits validés restent les références physiques.
