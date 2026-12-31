@@ -199,3 +199,10 @@ Au [chapitre 56](../CHAPITRES/054-058.md) le ciel redevient rouge sang avec deux
 ![Vlad et Katerina](IMAGES/Vlad-Katerina-173.png)
 
 Illustration de scène, la tenue du soir de Katerina reste sous le velours. Les portraits validés restent les références physiques.
+
+
+## Chapitre 177 · Fête de la Liberté
+
+![Arrivée sur le grand balcon de Vesperis](IMAGES/Vesperis-balcon-177.png)
+
+Vue panoramique avant le discours. Les treize enfants sont présents dans le récit, sans être tous reconnaissables sur cette illustration.
