@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 160 · La mesure suivante** · Trois ans avant le double donjon.
+**Chapitre 165 · Le cœur sur la main** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -96,3 +96,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 151 à 155](CHAPITRES/151-155.md)
 
 [Chapitres 156 à 160](CHAPITRES/156-160.md)
+
+[Chapitres 161 à 165](CHAPITRES/161-165.md)
