@@ -1,6 +1,6 @@
-# Reprise active · Chapitre 108 · Une place pour les oiseaux
+# Reprise active · Chapitre 112 · À hauteur de branche
 
-31 décembre 2026 · Jour 2, cent huit scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
+31 décembre 2026 · Jour 2, cent douze scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -18,7 +18,7 @@ Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe un
 
 Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visibles dès que les lèvres s’entrouvrent, et les mêmes ongles courts à la pointe fine. Dans la famille de Vlad, les crocs sont non rétractables, les oreilles légèrement pointues et les ongles peuvent se transformer en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 
-Le temps s’écoule au même rythme que sur Terre. La nuit est permanente sous deux lunes, une blanche et une écarlate. Varden abrite des forêts ancestrales aux arbres gigantesques, des lacs et des rivières aux eaux cristallines ainsi que des montagnes enneigées.
+Le temps s’écoule au même rythme que sur Terre. La nuit est permanente. Avant la levée du sceau, une lune blanche et une écarlate. Depuis la correction du chapitre 56, deux lunes argentées sous un ciel rouge sang. Varden abrite des forêts ancestrales aux arbres gigantesques, des lacs et des rivières aux eaux cristallines ainsi que des montagnes enneigées.
 
 Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux reflètent la lumière des deux lunes.
 
@@ -34,19 +34,19 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 108 · Une place pour les oiseaux
+## Chapitre 112 · À hauteur de branche
 
-[Chapitres 105 à 108](CHAPITRES/105-108.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md)
+[Chapitres 109 à 112](CHAPITRES/109-112.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md)
 
-Jour 2, fin de matinée, heure indéterminée. Vallée des cerfs spectraux, derrière la cascade. Vlad en chemise noire, pantalon ajusté et bottes, Fenrik humain. Eldarion propose à Vlad une promenade jusqu’à la crête. Neven sur sa patte. Aucune montée décidée. Voir menu 108. Deux rencontres ancestrales sur six, Sköll et Eldarion. Eldarion accepte de conseiller Elias et souhaite une visite des lieux avant les travaux. Elias et Gorgath restent à prévenir. Darius a averti Alaric et les renardeaux sont au château. Alaric proposera la visite aux invités et transmettra les pensées de Vlad à Lilith. Vlad rentrera pour le discours. Réserve approuvée sur fonds personnels, travaux et recrutements à suivre. Elias directeur, Noé peut apprendre auprès de lui. Gorgath a reçu l’ordre de construire une passerelle publique et d’examiner les accès de la capitale. Rapport attendu. Lilith porte une robe bordeaux, ruban, bottines et sac chauve-souris. Mina a reçu le second coffret. Trois vétérans restaurés. Lucian garde les quatre fragments. Isabella organise les examens avec les quatre futurs régents. Nuit ensemble tenue. Deux lunes, ciel rouge sang, pas de soleil terrestre. Ce soir premier discours de la fête de la Liberté au grand balcon royal avec les treize et les quatre souverains, chasseurs invités. Tenues sobres des humains confiées à Évangéline. Go informé, fenêtre refermée, accord individuel des chasseurs à vérifier. Essais principaux finis, mesures complémentaires terminées, essayages envisagés dans trois jours à compter du soir du jour 1. Équipements de commandant sous cinq à sept jours estimés. Évangéline doit préparer son projet et son budget. Ni financement ni argent de poche promis. [Mille lingots](PATRIMOINE.md) prêts, trésor refermé.
+Jour 2, fin de matinée, heure indéterminée. Territoire d’Arachna, au ravin de la pouponnière. Vlad en chemise noire, pantalon ajusté et bottes, sur Eldarion, Neven dans les bras conformément à la condition d’Hati. Fenrik humain présent. Arachna a reçu le langage, connaît le titre de Vlad et accepte de conseiller Elias. Elle montre une carte tissée, fil cuivré jusqu’au quartier d’Elias. Sens à découvrir, menu 112. Gorgath informé pour Eldarion, doit contacter Elias. Il ignore encore la participation d’Arachna. Retour de Neven à assurer. Trois des six rencontres effectuées. Darius a averti Alaric et les renardeaux sont au château. Alaric proposera la visite aux invités et transmettra les pensées de Vlad à Lilith. Vlad rentrera pour le discours. Réserve approuvée sur fonds personnels, travaux et recrutements à suivre. Elias directeur, Noé peut apprendre auprès de lui. Gorgath a reçu l’ordre de construire une passerelle publique et d’examiner les accès de la capitale. Rapport attendu. Lilith porte une robe bordeaux, ruban, bottines et sac chauve-souris. Mina a reçu le second coffret. Trois vétérans restaurés. Lucian garde les quatre fragments. Isabella organise les examens avec les quatre futurs régents. Nuit ensemble tenue. Deux lunes, ciel rouge sang, pas de soleil terrestre. Ce soir premier discours de la fête de la Liberté au grand balcon royal avec les treize et les quatre souverains, chasseurs invités. Tenues sobres des humains confiées à Évangéline. Go informé, fenêtre refermée, accord individuel des chasseurs à vérifier. Essais principaux finis, mesures complémentaires terminées, essayages envisagés dans trois jours à compter du soir du jour 1. Équipements de commandant sous cinq à sept jours estimés. Évangéline doit préparer son projet et son budget. Ni financement ni argent de poche promis. [Mille lingots](PATRIMOINE.md) prêts, trésor refermé.
 
 Les sept projections ont disparu. Sceau levé et portail rouge fermé, aucune protection de remplacement. Seule la destination est repérée. Vlad ouvrira son passage après les préparatifs avec le forgeron et accompagnera les chasseurs avec ses enfants volontaires. Les treize ont confirmé leur participation. Les aînés se relaieront. Projet de maison en montagne avec quatorze chambres. Apprentissage des portails envisagé, sans transmission pour le moment. Régence collégiale validée pour le départ, arbitrage de Vlad. Annonce confiée à Alaric. Liaison privée entre 18 personnes active. Protection de Varden à créer avant départ. Aucun départ ni document délivré. La communication avec Séoul a été refermée au 75. Aucun savoir du sommet transmis aux humains au-delà de la levée du sceau. Promesses maintenues envers Lilith et Alaric, soleil miniature, araignées et légitime défense à suivre.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
 | Sauvegarde périodique | 0/5 | 5 réponses de fond restantes |
-| Double contrôle indépendant | 8/10 | 110e scène |
-| Audit général et contrôle du rapport | 8/50 | 150e scène |
+| Double contrôle indépendant | 2/5 | 115e scène |
+| Audit général et contrôle du rapport | 12/50 | 150e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 
@@ -56,3 +56,6 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 
 
 HRP après le 100 · Contrôle du rapport effectué et correction de P062. Un échange de fond HRP compté, aucune scène ajoutée. [Bilan](CONTROLES/SCENES_ET_CHOIX.md).
+
+
+Directive du 112. Vérification du récit et de chaque proposition avant envoi. Double contrôle complet toutes les cinq scènes dès le lot 111–115. Voir AGENTS et la grille. Les compteurs de sauvegarde et de contrôle sont distincts.

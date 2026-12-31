@@ -81,5 +81,8 @@
 | P074 | [Mère argentée à deux queues](FICHES/P074.md) | Espèce inconnue | Inconnu | Chapitre 107 |
 | P075 | [Premier faon auprès de Neven](FICHES/P075.md) | Cerf spectral | Inconnu | Chapitre 107 |
 | P076 | [Second faon auprès de Neven](FICHES/P076.md) | Cerf spectral | Inconnu | Chapitre 107 |
+| P077 | [Arachna](FICHES/P077.md) | Araignée géante ancestrale | Inconnu | Chapitre 109 |
+| P078 | [Jeune araignée au présent de soie](FICHES/P078.md) | Araignée blanche | Inconnu | Chapitre 111 |
+| P079 | [Écureuil de la passerelle](FICHES/P079.md) | Écureuil argenté à deux queues | Inconnu | Chapitre 112 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P077.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P080.

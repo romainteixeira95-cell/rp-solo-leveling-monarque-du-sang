@@ -2,7 +2,7 @@
 
 Le royaume des vampires se nomme **Varden**. Sa capitale, **Aureval**, occupe une vallée. Des ponts suspendus relient ses tours gothiques aux flèches de pierre sombre et aux vitraux rubis. Le portail rouge reliait la forêt des Âmes perdues, à plusieurs kilomètres d’Aureval, au cœur de Séoul.
 
-Le temps s’écoule au même rythme que sur Terre. La nuit est permanente sous deux lunes, une blanche et une écarlate. Varden abrite des forêts ancestrales aux arbres gigantesques, des lacs et des rivières aux eaux cristallines ainsi que des montagnes enneigées.
+Le temps s’écoule au même rythme que sur Terre. La nuit est permanente. Avant la levée du sceau, une lune blanche et une écarlate. Depuis la correction du chapitre 56, deux lunes argentées sous un ciel rouge sang. Varden abrite des forêts ancestrales aux arbres gigantesques, des lacs et des rivières aux eaux cristallines ainsi que des montagnes enneigées.
 
 Le palais de Vlad, **Vesperis**, domine la vallée depuis un éperon rocheux. Un grand pont le relie aux tours d’Aureval. Ses vitraux reflètent la lumière des deux lunes.
 
@@ -211,3 +211,6 @@ Dans la forêt, un oiseau imite des sons et découvre des larves en faisant fuir
 
 
 [Chapitres 105 à 108](CHAPITRES/105-108.md) · Vallée derrière la cascade, seconde rencontre ancestrale avec Eldarion. Passage saisonnier entre lac et rivière pour les alevins. Eldarion accepte de conseiller Elias. Pas de site choisi, visite préalable souhaitée. Aucune introduction d’espèce étrangère envisagée actuellement.
+
+
+[Chapitres 109 à 112](CHAPITRES/109-112.md) · Arachna, troisième rencontre ancestrale, reçoit le langage et accepte de conseiller Elias avec Eldarion. Elle demande les plans et une nuit d’observation sans perturbation. Gorgath doit encore en être informé. Sur la carte de soie un fil cuivré rejoint le quartier du marché. Sa signification reste ouverte.

@@ -170,3 +170,8 @@ Au [chapitre 56](../CHAPITRES/054-058.md) le ciel redevient rouge sang avec deux
 ## Les jardins d’Eldarion · Chapitre 107
 
 [Vue élargie](IMAGES/Eldarion-107.png) · Illustration de scène, proportions indicatives. La première vue coupait les bois. [Chapitres 105 à 108](../CHAPITRES/105-108.md)
+
+
+## Rencontre avec Arachna · Chapitre 111
+
+[Vue panoramique](IMAGES/Arachna-111.png) · Illustration de scène. Proportions d’Eldarion approximatives, conserver les six mètres au garrot. [Chapitre 111](../CHAPITRES/109-112.md). Au 107, la lune rouge de l’image est écartée pour les futures illustrations. Deux lunes argentées après la levée du sceau.

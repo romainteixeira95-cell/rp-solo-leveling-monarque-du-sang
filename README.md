@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 108 · Une place pour les oiseaux** · Trois ans avant le double donjon.
+**Chapitre 112 · À hauteur de branche** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -74,3 +74,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 101 à 104](CHAPITRES/101-104.md)
 
 [Chapitres 105 à 108](CHAPITRES/105-108.md)
+
+[Chapitres 109 à 112](CHAPITRES/109-112.md)
