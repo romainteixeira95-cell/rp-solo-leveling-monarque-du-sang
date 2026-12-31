@@ -346,3 +346,9 @@ Avis favorable avec corrections de forme. Conserver 🐾 pour Neven et le vouvoi
 ### Confrontation et relecture au 210
 
 Accord sur l’état de la famille et les décisions. Repère 🐾 rétabli pour Neven après variation récente, vouvoiement d’Évangéline envers son père, heure indéterminée ajoutée, quatrième choix reformulé sans présumer la préparation d’un alibi. Le mystère du lit et les conditions du déjeuner restent ouverts. Le MJ vérifie la mise en ligne séparément. Prochaines échéances aux 215, 220 et 250.
+
+## Correction HRP après le 214 · Hors compteur
+
+Le lot narratif 211–215 reste à sauvegarder au 215. Au 186, Évangéline montre les deux lingots et Go propose une expertise. Au 197 les montants vestimentaires ne sont que des estimations. Les débats sur les dépenses d’Évangéline ont déjà servi plusieurs fois. Au 213 la réservation pour quinze et Neven est confirmée. Au 214 le choix 1 autorise l’expertise. Retirer la parenthèse carte bancaire et plafonds, ne pas refaire le débat sur le budget. Les comptes étaient une option non sélectionnée au 64, ne pas présenter une première explication comme historiquement certaine. La mention du déjeuner au 186 ne précise pas les mets. Conserver la déclaration du joueur au 208 sur la cuisine coréenne. Ne plus rejouer la découverte des plats avant le repas.
+
+Point de reprise du chat · Pavillon privé, famille, Neven et Go sur place. Kang Min-seok a été appelé et a posé sa question sur les justificatifs. Expert informé de deux lingots de 1 kg, pas des secrets de Varden. Ne pas répéter la question. Aucune avance acceptée, aucune analyse destructive autorisée, aucun résultat ni vente. À intégrer à la sauvegarde du 215 avec la fiche de Kang. Compteurs du 214 inchangés.

@@ -48,3 +48,5 @@ Correction HRP du chapitre 177 · Vlad ne donne jamais de surnoms de couple à s
 
 
 Correction HRP 197 · Avant chaque scène et chaque menu, vérifier les connaissances, expériences et souhaits de chaque intervenant. Ne pas réintroduire une notion déjà connue comme une découverte. Distinguer savoir ce qu’est une piscine (Lilith, 187) et savoir nager (non établi). Corrections et rappels des choix hors compteur.
+
+Correction HRP 214 · Avant chaque scène et ses cinq propositions, comparer les sujets aux échanges déjà joués, y compris les chapitres du chat entre deux sauvegardes. Distinguer une option non retenue, une information acquise, une décision prise, une action en attente et son résultat. Ne pas répéter une exposition, une plaisanterie ou une question sous d’autres mots. Lorsqu’un sujet revient, passer à sa conséquence ou à un élément nouveau. Vérifier ce que chaque interlocuteur sait personnellement. Si les archives sont condensées, éviter de présumer une première découverte.
