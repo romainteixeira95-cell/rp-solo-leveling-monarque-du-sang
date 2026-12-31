@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 130 · Les voix du fond** · Trois ans avant le double donjon.
+**Chapitre 135 · De l’autre côté du soleil** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -84,3 +84,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 121 à 125](CHAPITRES/121-125.md)
 
 [Chapitres 126 à 130](CHAPITRES/126-130.md)
+
+[Chapitres 131 à 135](CHAPITRES/131-135.md)

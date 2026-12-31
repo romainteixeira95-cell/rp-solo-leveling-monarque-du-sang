@@ -226,3 +226,6 @@ Dans la forêt, un oiseau imite des sons et découvre des larves en faisant fuir
 
 
 [Chapitres 126 à 130](CHAPITRES/126-130.md) · Frosthal, communauté de vampires et loups-garous selon Fenrik. Nhalaris, grand lac oriental. Six espèces ancestrales recensées rencontrées. Les raies du Nord sont une piste à vérifier. Néréthys accepte le conseil sur les lacs et prévoit de coordonner ses observations avec Vespera.
+
+
+[Chapitres 131 à 135](CHAPITRES/131-135.md) · Sköll et Hati acceptent de conseiller la réserve. Pistes, tanières et accueil éventuel de louveteaux orphelins. Rencontre proposée avec Elias après sélection des vingt volontaires. Le lien envisagé entre les parents et Neven est distinct du réseau de régence.
