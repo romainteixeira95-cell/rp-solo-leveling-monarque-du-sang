@@ -170,3 +170,27 @@ Contrôle MJ 131–140 et relecture 136–140. Ordres 131–135 respectés, vol 
 ## Chapitres 141 à 145 · Réapplication au 145
 
 Choix et conséquences dans les [chapitres](../CHAPITRES/141-145.md). 141 et 142 repris du contexte condensé, contrôle littéral impossible. 143 texte libre, réserve et souvenirs déjà narrés sans sélection explicite distincte. Ne pas en déduire une promesse de sortie. 144 respect de 1-2-3 et question libre. Menus 143 et 144 trop longs (8 et 9 lignes), correction au 145 avec deux pistes et une réponse libre dans le chat, saisie vide. 145 taquinerie, accord conditionnel, soirées privées, Luna puis Ruby, une seule scène. Aucune option 6 à 8 jouée. Aucun déplacement hors des jardins ni avance du jour. Trois parts distribuées sur huit, aucun nouveau paiement. Roses créées en HRP, hors scène, référence corrigée seule retenue. Gargouille rapportée par les enfants. Prochain contrôle commun et audit au 150.
+
+
+## Chapitre 150 · Relecture et confrontation 141–150
+
+141–145 · Voir bilan 145. 141 et 142 condensés. Au 143, la prise de contact préalable était demandée, mais la réserve et le partage télépathique ont été ajoutés sans choix explicite. Aucun nouvel engagement déduit. 144 et 145 respectent respectivement les trois et cinq choix et les questions. Le menu corrigé du 145, où 1 signifie que Vlad a été créé adulte, est désormais archivé après la première version.
+
+146–150 · Choix 1, libre, libre, 3, 1. Le silence du créateur ne prouve aucune intention. Le doute de Vlad est conservé. Alaric avait environ 1 300 ans à la naissance de Seraphina, pas l’apparence d’un enfant. La jalousie est rapportée par Vlad, aucun souvenir transmis. Noé avait environ trois ans à la naissance de Lilith. Darius a bien vécu plus de onze millénaires. Aucun projet de quatorzième enfant décidé. Les cinq menus présentent chacun cinq pistes puis la réponse libre. Au 149, la cinquième piste élargissait excessivement la question. Au 150, seul le désir de tenir un nouveau-né est retenu.
+
+Deux lectures confrontées. Le contrôleur a reçu les résumés 141–149 et la scène 150, le MJ a aussi relu les dialogues disponibles. Avant publication, clarification de la position de Neven et remplacement de la transmission imprécise du choix 5 par des paroles concrètes. Les cinq réponses portent sur les premiers mots de Vlad à Lilith, encore indéterminés.
+
+## Audit général 150 · Campagne et cinq lots
+
+- 1–100 · Reprise du bilan corrigé du 100 et vérification des titres, registres et jalons. Trois ans avant le double donjon, portail volontaire, sommet privé, levée du sceau et fermeture au 56, régence acceptée au 68 pour le départ, fenêtre vers Séoul refermée au 75. Au jour 2, vétérans guéris, quatre fragments conservés, renardeaux adoptés, réserve approuvée puis départ en forêt.
+- 101–110 · Sköll, Hati, Neven, Eldarion puis Arachna. Consentement parental par étapes et portage à respecter. Figures de la halle distinctes des êtres ancestraux.
+- 111–120 · Langage et soies, Nerissa, Vespera. Lien avec Vlad distinct d’une conversation directe entre les parents et le petit. Rang de naissance de Nerissa toujours incertain.
+- 121–130 · Relais, foyer de Bjorndal, Néréthys et signalement des raies. Enquête sur le serpent et accès à Frosthal encore ouverts. Ne pas traiter les raies comme identifiées.
+- 131–140 · Retour chez les parents, accord de voyage, liaisons testées localement. Équipement en cours, invités revenus selon Alaric, huit coffrets payés. Aucun passage terrestre.
+- 141–150 · Trois portions remises, cinq cadeaux encore attendus. Roses validées en HRP, sans apparition ni voyage acquis. Soirée à venir, discours avec treize enfants et quatre souverains, retour de Neven après la fête. Réserve, régence, protection de Varden et maison sur Terre restent suivies dans la reprise. Aucun décès ou changement de forme nouveau relevé dans ce lot.
+
+Mesures minimales documentées sur 101–150. Menus trop fournis aux 111, 143 et 144, dispersion au 145 signalée en HRP. Deux initiatives non sélectionnées relevées au 143. Pas de demande de reconfirmation redondante repérée dans les cinq derniers dialogues. Deux réponses libres déterminantes aux 147–148. Test d’ordre du module 23 rejoué, 2-4-1 exclut la divulgation du 3. Application au 149, le choix 3 ne déclenche pas la projection du 4. Les essais ne certifient pas les scènes abrégées.
+
+## Contrôle du rapport 150
+
+Deux comptages, titres internes contre plages des fichiers et index. 33 archives, 150 numéros distincts, cinq lots de dix depuis le 100. Registre P000–P100, 101 fichiers identifiés, dont une colonie collective. Les 11 PNG liés depuis les chapitres sont accessibles avec signature PNG. Le portrait corrigé des Roses fait foi. Pas de nouvelle comparaison visuelle exhaustive. Contre-vérifications des fiches P062 (huit mois depuis le sauvetage), P080 et P082 (rang indéterminé), P001 et P002 (écart de 1 300 ans), P012 et P013 (écart de trois ans). Les résumés ne permettent pas de certifier la totalité des répliques ni de chiffrer tous les écarts antérieurs. Révision de départ 3058d3360650a1d322a7c2a6bfda798b46a18adf. Prochaines bornes 155, 160, 200.

@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 145 · Le côté du cœur** · Trois ans avant le double donjon.
+**Chapitre 150 · Encore une fois** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -90,3 +90,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 136 à 140](CHAPITRES/136-140.md)
 
 [Chapitres 141 à 145](CHAPITRES/141-145.md)
+
+[Chapitres 146 à 150](CHAPITRES/146-150.md)
