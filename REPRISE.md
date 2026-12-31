@@ -38,7 +38,7 @@ Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes
 
 [Chapitres 141 à 145](CHAPITRES/141-145.md) · [Contrôles](CONTROLES/SCENES_ET_CHOIX.md)
 
-Directive HRP après le chapitre 145. Chaque menu RP contient exactement cinq propositions distinctes et cumulables, numérotées de 1 à 5. Ajouter ensuite « Réponse libre » sur une ligne séparée, hors décompte. Tout reste dans le chat, sans bouton ni suggestion dans la zone de saisie. Aucun menu pendant une pause HRP.
+Directive HRP après le chapitre 145. Chaque menu RP contient exactement cinq propositions distinctes, numérotées de 1 à 5. Les cinq propositions sont des réponses possibles au même instant, chacune suffisante à elle seule face à la réplique ou à l’action en suspens. Varier le ton, l’intention ou le degré de confidence. Ne pas répartir la suite de la scène en cinq étapes, changer de sujet ou lancer la prochaine scène. Fusionner les choix compatibles retenus en une seule réaction naturelle. Ajouter ensuite « Réponse libre » sur une ligne séparée, hors décompte. Tout reste dans le chat, sans bouton ni suggestion dans la zone de saisie. Aucun menu pendant une pause HRP.
 
 Depuis plusieurs siècles, les cinq Roses sont les maîtresses de Vlad. Aucune n’est son épouse. Toutes connaissent l’existence des autres, certaines peuvent ressentir de la jalousie. Les treize enfants connaissent leur relation. Chacune a ses appartements au château, peut rejoindre spontanément Vlad chez lui et décide librement de ses rencontres. Tutoiement et prénom en privé, vouvoiement en public. Aucun départ pour la Terre établi pour elles. [Portrait validé](PERSONNAGES/IMAGES/Roses-de-Varden.png).
 
