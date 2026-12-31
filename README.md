@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 155 · Une excellente excuse** · Trois ans avant le double donjon.
+**Chapitre 160 · La mesure suivante** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -94,3 +94,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 146 à 150](CHAPITRES/146-150.md)
 
 [Chapitres 151 à 155](CHAPITRES/151-155.md)
+
+[Chapitres 156 à 160](CHAPITRES/156-160.md)

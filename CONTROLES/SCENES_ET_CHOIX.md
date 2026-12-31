@@ -198,3 +198,10 @@ Deux comptages, titres internes contre plages des fichiers et index. 33 archives
 ## Relecture au 155 · Jour 2
 
 [151–155](../CHAPITRES/151-155.md) · Libre, 4, 1 avec demande de sang, 2 avec précisions, 1-5. Les quatre premiers chapitres du lot sont archivés en synthèse. Cinq réponses par scène puis libre. La réponse 4 du menu 152 éludait la durée, la 4 du 153 abordait le retour. Au 155, chaque réponse explique directement la proximité de Vlad. Ordre respecté, rassurer puis laisser percevoir. Deux coupes posées, une gorgée confirmée. Aucune mesure, aucun transfert supplémentaire, aucune guérison instantanée de la réserve annoncée. Deux couturières ajoutées. Aucun témoin de l’échange privé, Alaric non prévenu, fête et retour de Neven à venir. Double contrôle et sauvegarde 160, audit 200.
+
+
+## Relecture 156–160 et double contrôle 151–160
+
+151–155 · Libre, 4, 1 avec texte, 2 avec texte, 1-5. Les enfants restent avec Darius. Passage du vouvoiement au tutoiement après le départ des deux couturières. Temps accordé jusqu’aux préparatifs, une gorgée, aucune alerte à Alaric. La perception consentie ne transfère rien. Les deux avis relèvent que certaines pistes déviaient de la question, notamment au 152.
+
+156–160 · 5, texte libre, 1, 1, « 1brutalement ». Compliment, robe gardée pour la fête, collier seul retiré, valse, caractère et baiser brusque réciproque dans le salon. Les deux contrôles concordent. 156, deux options proches. 159, répétition de la patience et inversion de pronom corrigée au 160. Ni chambre ni ellipse. Bouton dans la paume de Vlad. Aucune autre présence, transformation, image, progression vers le soir ou nouvelle promesse. Les yeux rubis, à vérifier selon le second lecteur, sont confirmés par P095. Après confrontation, 2 et 5 précisés pour ne présumer ni l’auteur de la chemise ni une première réaction. Cinq réponses à la question sur la couturière, puis libre. Le MJ vérifie les fiches et la sauvegarde séparément. 151–154 et 156–159 en synthèses, limites de vérification littérale du second lecteur. Prochaines bornes 165, 170, 200.
