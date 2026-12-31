@@ -110,3 +110,8 @@ Révision examinée bdfc7261091cdd5c4d837d63348860771a924f64. Nouvelle vérifica
 ## Sauvegarde 104
 
 Un échange HRP compté après le 100 puis scènes 101 à 104. Ordre 1-3-2, 1-3-5-6, 1-2-3-4-7, 1-2-5 et intention libre. Menus 8, 9, 9 et 5 possibilités avec libre. Aucun examen général de Varden, transmission aux enfants ou départ automatique. Le blanc familial et la discrétion du mana ne prouvent pas la cause de la taille. Six espèces selon ROYAUME, aucun total d’individus inféré. La vue panoramique illustre le geste du 101, sans fixer les proportions ni changer les lunes décrites au registre. Synthèses des trois scènes antérieures. Prochains contrôles 110 et 150.
+
+
+## Sauvegarde 108
+
+105–107 puis demande d’image avec recadrage dans le même lot et 108. Cinq réponses, quatre scènes. Ordre 1, télépathie puis 1-2-3-4, 1-2-8, enfin 1-2--3 et plaisanterie. Menus 9, 9, 9 et 6 entrées. Aucun départ pour la crête, pas de transmission automatique à Elias ou de visite présumée à Aureval. Réponse favorable d’Eldarion limitée au conseil. Vue élargie conservée, le récit fixe le geste et les proportions. Synthèses antérieures au 108. Échéances 110 et 150.

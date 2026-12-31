@@ -76,7 +76,10 @@
 | P069 | [Louveteau à la manche](FICHES/P069.md) | Louveteau sanguinaire | Inconnu | Chapitre 103 |
 | P070 | [Louveteau aux mèches](FICHES/P070.md) | Louveteau sanguinaire | Inconnu | Chapitre 103 |
 | P071 | [Louveteau affectueux](FICHES/P071.md) | Louveteau sanguinaire | Inconnu | Chapitre 103 |
-| P072 | [Cerf de la cascade](FICHES/P072.md) | Cerf spectral présumé ancestral | Inconnu | Chapitre 104 |
+| P072 | [Eldarion](FICHES/P072.md) | Cerf spectral ancestral | Plus de 12 000 ans estimés | Chapitre 104 |
 | P073 | [Celui qui dort sous la pierre](FICHES/P073.md) | Espèce inconnue | Inconnu | Chapitre 102 |
+| P074 | [Mère argentée à deux queues](FICHES/P074.md) | Espèce inconnue | Inconnu | Chapitre 107 |
+| P075 | [Premier faon auprès de Neven](FICHES/P075.md) | Cerf spectral | Inconnu | Chapitre 107 |
+| P076 | [Second faon auprès de Neven](FICHES/P076.md) | Cerf spectral | Inconnu | Chapitre 107 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P074.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P077.

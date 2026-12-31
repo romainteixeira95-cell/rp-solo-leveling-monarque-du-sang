@@ -208,3 +208,6 @@ Dans la forêt, un oiseau imite des sons et découvre des larves en faisant fuir
 
 
 [Chapitres 101 à 104](CHAPITRES/101-104.md) · Les six espèces du tableau possèdent des spécimens ancestraux recensés. Sköll est rencontré. Cinq rencontres restent à réaliser. Le cerf est une piste. La couleur blanche de Neven est familiale selon Hati. Aucun rang attribué. L’odeur de Vlad à travers Varden est un témoignage, son origine reste ouverte.
+
+
+[Chapitres 105 à 108](CHAPITRES/105-108.md) · Vallée derrière la cascade, seconde rencontre ancestrale avec Eldarion. Passage saisonnier entre lac et rivière pour les alevins. Eldarion accepte de conseiller Elias. Pas de site choisi, visite préalable souhaitée. Aucune introduction d’espèce étrangère envisagée actuellement.

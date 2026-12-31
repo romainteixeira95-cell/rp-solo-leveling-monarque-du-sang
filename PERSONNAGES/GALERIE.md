@@ -165,3 +165,8 @@ Au [chapitre 56](../CHAPITRES/054-058.md) le ciel redevient rouge sang avec deux
 🔵 [Terrasse Valcourt](IMAGES/Aureval-Valcourt-084.png) · [Chapitre 84](../CHAPITRES/082-086.md), jour 2. P000, P004, P006, P013, P040 restauré, P044 et P045 à genoux avant de se relever.
 
 🔵 [Gareth et Adélia rétablis](IMAGES/Aureval-veterans-088.png) · [Chapitre 88](../CHAPITRES/087-091.md). Le texte du 89 précise les traits vampiriques peu visibles sur ce portrait.
+
+
+## Les jardins d’Eldarion · Chapitre 107
+
+[Vue élargie](IMAGES/Eldarion-107.png) · Illustration de scène, proportions indicatives. La première vue coupait les bois. [Chapitres 105 à 108](../CHAPITRES/105-108.md)
