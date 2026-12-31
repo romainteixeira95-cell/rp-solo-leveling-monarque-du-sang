@@ -105,5 +105,7 @@
 | P098 | [Astrid](FICHES/P098.md) | Louve-garou | Inconnu / 26 | HRP 143 |
 | P099 | [Sigrid](FICHES/P099.md) | Louve-garou | Inconnu / 27 | HRP 143 |
 | P100 | [Jeune gargouille des jardins](FICHES/P100.md) | Gargouille | Inconnu | Chapitre 144 |
+| P101 | [Première couturière de la galerie](FICHES/P101.md) | Vampire | Inconnu | Chapitre 151 |
+| P102 | [Seconde couturière de la galerie](FICHES/P102.md) | Vampire | Inconnu | Chapitre 151 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P101.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P103.
