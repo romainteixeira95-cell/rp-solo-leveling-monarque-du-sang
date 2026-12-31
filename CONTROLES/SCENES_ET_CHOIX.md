@@ -105,3 +105,8 @@ Révision examinée bdfc7261091cdd5c4d837d63348860771a924f64. Nouvelle vérifica
 - Chronologie précisée. Candidatures au 58, acceptation au 68 et exercice pendant l’absence seulement. Séoul refermée au 75. Au 100 la rencontre reste sans contact au point de reprise. Réserve de 5 000 km² et 270 postes par addition des catégories, aucun recrutement intégral établi.
 - Limites du rapport. Les cinq décisions sont des exemples documentés, pas un taux. Le zéro d’écarts prouvés pour les choix 96–100 ne permet pas de certifier les dialogues résumés. La vérification des images a porté sur les références de Vlad et Fenrik pour la rencontre, sans inspection exhaustive de la galerie. Aucun résultat de test ne remplace la vérification d’une scène.
 - Conclusion avec réserve documentaire. Corriger l’âge sans retoucher le récit. Au 150, joindre systématiquement ce contrôle au bilan.
+
+
+## Sauvegarde 104
+
+Un échange HRP compté après le 100 puis scènes 101 à 104. Ordre 1-3-2, 1-3-5-6, 1-2-3-4-7, 1-2-5 et intention libre. Menus 8, 9, 9 et 5 possibilités avec libre. Aucun examen général de Varden, transmission aux enfants ou départ automatique. Le blanc familial et la discrétion du mana ne prouvent pas la cause de la taille. Six espèces selon ROYAUME, aucun total d’individus inféré. La vue panoramique illustre le geste du 101, sans fixer les proportions ni changer les lunes décrites au registre. Synthèses des trois scènes antérieures. Prochains contrôles 110 et 150.

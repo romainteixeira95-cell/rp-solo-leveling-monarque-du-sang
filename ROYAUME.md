@@ -205,3 +205,6 @@ Passerelle publique commandée à Gorgath, étude des accès en cours. Les cerfs
 [Chapitres 96 à 100](CHAPITRES/096-100.md) · Projet approuvé, emplacement en recherche, aucune ouverture constatée. Sur 5 000 km², 1 800 de forêts, 900 de montagnes, 800 de lacs, 650 de prairies, 600 de grottes, 250 d’installations. Sanctuaire, nurserie, laboratoires, bibliothèque, volières et observation. Les 270 postes prévus comprennent 80 éleveurs, 25 soigneurs, 30 chercheurs, 60 gardes, 20 loups-garous, 35 artisans et 20 administratifs. Le capitaine est compris dans les vingt volontaires.
 
 Dans la forêt, un oiseau imite des sons et découvre des larves en faisant fuir une colonie à six pattes qui imite la mousse et forme des ponts. Noms scientifiques inconnus. Le loup ancestral de Fenrik est rencontré au ruisseau. Son identité avec le loup de cendres reste hypothétique.
+
+
+[Chapitres 101 à 104](CHAPITRES/101-104.md) · Les six espèces du tableau possèdent des spécimens ancestraux recensés. Sköll est rencontré. Cinq rencontres restent à réaliser. Le cerf est une piste. La couleur blanche de Neven est familiale selon Hati. Aucun rang attribué. L’odeur de Vlad à travers Varden est un témoignage, son origine reste ouverte.

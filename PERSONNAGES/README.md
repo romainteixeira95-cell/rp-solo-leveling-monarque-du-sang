@@ -67,9 +67,16 @@
 | P060 | [Chauve-souris ivoire](FICHES/P060.md) | Chauve-souris géante | Inconnu | Chapitre 95 |
 | P061 | [Tisseuse aux pattes cuivrées](FICHES/P061.md) | Araignée géante | Inconnu | Chapitre 95 |
 | P062 | [Jeune serpent de la citerne](FICHES/P062.md) | Serpent titanesque | Inconnu | Chapitre 95 |
-| P063 | [Loup ancestral du ruisseau](FICHES/P063.md) | Loup sanguinaire ancestral | Inconnu | Chapitre 97 |
+| P063 | [Sköll](FICHES/P063.md) | Loup sanguinaire ancestral | 4 326 migrations | Chapitre 97 |
 | P064 | [Oiseau au bec translucide](FICHES/P064.md) | Espèce inconnue | Inconnu | Chapitre 100 |
 | P065 | [Colonie de la rive argentée](FICHES/P065.md) | Espèce inconnue | Inconnu | Chapitre 100 |
 | P066 | [Serpent du lac oriental](FICHES/P066.md) | Serpent titanesque | Inconnu | Chapitre 97 |
+| P067 | [Hati](FICHES/P067.md) | Louve sanguinaire | 4 192 migrations | Chapitre 102 |
+| P068 | [Neven](FICHES/P068.md) | Louveteau sanguinaire | 4 mois | Chapitre 103 |
+| P069 | [Louveteau à la manche](FICHES/P069.md) | Louveteau sanguinaire | Inconnu | Chapitre 103 |
+| P070 | [Louveteau aux mèches](FICHES/P070.md) | Louveteau sanguinaire | Inconnu | Chapitre 103 |
+| P071 | [Louveteau affectueux](FICHES/P071.md) | Louveteau sanguinaire | Inconnu | Chapitre 103 |
+| P072 | [Cerf de la cascade](FICHES/P072.md) | Cerf spectral présumé ancestral | Inconnu | Chapitre 104 |
+| P073 | [Celui qui dort sous la pierre](FICHES/P073.md) | Espèce inconnue | Inconnu | Chapitre 102 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P067.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P074.
