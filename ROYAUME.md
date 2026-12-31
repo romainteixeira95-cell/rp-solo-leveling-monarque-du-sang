@@ -217,3 +217,6 @@ Dans la forêt, un oiseau imite des sons et découvre des larves en faisant fuir
 
 
 [Chapitres 113 à 115](CHAPITRES/113-115.md) · Fil cuivré de la carte, route commerciale des soies. Échanges en périphérie d’Aureval depuis près de deux millénaires. Nerissa participera à l’évaluation de la future colonie, aucun emplacement attribué. Vespera, quatrième rencontre ancestrale, à l’entrée des cavernes.
+
+
+[Chapitres 116 à 120](CHAPITRES/116-120.md) · Vespera accepte de conseiller les études souterraines. Trois sites potentiels, aucun choix. Les galeries de sa montagne desservent un lac où Néréthys a pondu et le versant occidental fréquenté par Bjorndal. Ces deux individus restent à rencontrer.

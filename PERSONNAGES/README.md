@@ -77,7 +77,7 @@
 | P070 | [Louveteau aux mèches](FICHES/P070.md) | Louveteau sanguinaire | Inconnu | Chapitre 103 |
 | P071 | [Louveteau affectueux](FICHES/P071.md) | Louveteau sanguinaire | Inconnu | Chapitre 103 |
 | P072 | [Eldarion](FICHES/P072.md) | Cerf spectral ancestral | Plus de 12 000 ans estimés | Chapitre 104 |
-| P073 | [Celui qui dort sous la pierre](FICHES/P073.md) | Espèce inconnue | Inconnu | Chapitre 102 |
+| P073 | [Bjorndal, celui qui dort sous la pierre](FICHES/P073.md) | Ours démoniaque ancestral | Inconnu | Chapitre 102 |
 | P074 | [Mère argentée à deux queues](FICHES/P074.md) | Espèce inconnue | Inconnu | Chapitre 107 |
 | P075 | [Premier faon auprès de Neven](FICHES/P075.md) | Cerf spectral | Inconnu | Chapitre 107 |
 | P076 | [Second faon auprès de Neven](FICHES/P076.md) | Cerf spectral | Inconnu | Chapitre 107 |
@@ -88,5 +88,9 @@
 | P081 | [Petite araignée de la pouponnière](FICHES/P081.md) | Araignée blanche | Inconnu | Chapitre 113 |
 | P082 | [Sœur aînée de Nerissa](FICHES/P082.md) | Araignée | Inconnu | Chapitre 114 |
 | P083 | [Vespera](FICHES/P083.md) | Chauve-souris géante ancestrale | Inconnu | Chapitre 114 |
+| P084 | [Fille cadette de Vespera](FICHES/P084.md) | Chauve-souris | Inconnu | Chapitre 117 |
+| P085 | [Jeune serpent aux yeux dorés](FICHES/P085.md) | Serpent titanesque | Inconnu | Chapitre 119 |
+| P086 | [Serpent de l’îlot](FICHES/P086.md) | Serpent titanesque | Inconnu | Chapitre 119 |
+| P087 | [Néréthys](FICHES/P087.md) | Serpent titanesque ancestral | Inconnu | Chapitre 118 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P084.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P088.
