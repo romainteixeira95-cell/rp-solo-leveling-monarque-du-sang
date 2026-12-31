@@ -84,5 +84,9 @@
 | P077 | [Arachna](FICHES/P077.md) | Araignée géante ancestrale | Inconnu | Chapitre 109 |
 | P078 | [Jeune araignée au présent de soie](FICHES/P078.md) | Araignée blanche | Inconnu | Chapitre 111 |
 | P079 | [Écureuil de la passerelle](FICHES/P079.md) | Écureuil argenté à deux queues | Inconnu | Chapitre 112 |
+| P080 | [Nerissa](FICHES/P080.md) | Araignée géante argentée | Inconnu | Chapitre 113 |
+| P081 | [Petite araignée de la pouponnière](FICHES/P081.md) | Araignée blanche | Inconnu | Chapitre 113 |
+| P082 | [Sœur aînée de Nerissa](FICHES/P082.md) | Araignée | Inconnu | Chapitre 114 |
+| P083 | [Vespera](FICHES/P083.md) | Chauve-souris géante ancestrale | Inconnu | Chapitre 114 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P080.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P084.

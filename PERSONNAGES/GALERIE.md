@@ -175,3 +175,8 @@ Au [chapitre 56](../CHAPITRES/054-058.md) le ciel redevient rouge sang avec deux
 ## Rencontre avec Arachna · Chapitre 111
 
 [Vue panoramique](IMAGES/Arachna-111.png) · Illustration de scène. Proportions d’Eldarion approximatives, conserver les six mètres au garrot. [Chapitre 111](../CHAPITRES/109-112.md). Au 107, la lune rouge de l’image est écartée pour les futures illustrations. Deux lunes argentées après la levée du sceau.
+
+
+## Pou­ponnière et cavernes
+
+[Vue large 113](IMAGES/Nerissa-113.png) · [Panorama corrigé 115](IMAGES/Vespera-115.png) · Proportions indicatives. La première version avec disque solaire est écartée. [Scènes](../CHAPITRES/113-115.md).

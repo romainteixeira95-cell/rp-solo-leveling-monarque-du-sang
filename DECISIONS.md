@@ -73,7 +73,7 @@ Vlad ignorait l’opération au moment du scellement.
 ## Varden et suivi de la préparation
 
 - XVI · 5 — Forêt à plusieurs kilomètres de la capitale.
-- Règle HRP — Sauvegarde toutes les cinq réponses du MJ, préparation incluse. Les contrôles restent liés aux scènes jouées.
+- Règle HRP au chapitre 115 — Un seul compteur visible, le numéro du dernier chapitre joué. Dès le 115, chaque multiple de 5 déclenche ensemble sauvegarde et réapplication intégrale des règles aux cinq scènes et à leurs choix. Aux multiples de 10 ajouter le double contrôle indépendant des dix scènes. Aux multiples de 50 ajouter l’audit général et le contrôle de cet audit. Les images, le HRP et les corrections sont archivés sans avancer le compteur. Une sauvegarde exceptionnelle ne décale aucune borne. Regrouper les échéances identiques dans une seule ligne et signaler toute opération non vérifiée. Le contrôle avant chaque scène reste obligatoire.
 - Famille — Les vampires de la famille de Vlad ont tous des crocs légèrement visibles et non rétractables, des oreilles légèrement pointues et des ongles transformables en griffes. Des veines écarlates apparaissent autour des yeux en cas de soif. Les couleurs individuelles des yeux et des cheveux sont conservées.
 - XVII · Réponse libre — Varden.
 - XVIII · 3 — Aureval, capitale dans la vallée.

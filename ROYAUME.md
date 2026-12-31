@@ -214,3 +214,6 @@ Dans la forêt, un oiseau imite des sons et découvre des larves en faisant fuir
 
 
 [Chapitres 109 à 112](CHAPITRES/109-112.md) · Arachna, troisième rencontre ancestrale, reçoit le langage et accepte de conseiller Elias avec Eldarion. Elle demande les plans et une nuit d’observation sans perturbation. Gorgath doit encore en être informé. Sur la carte de soie un fil cuivré rejoint le quartier du marché. Sa signification reste ouverte.
+
+
+[Chapitres 113 à 115](CHAPITRES/113-115.md) · Fil cuivré de la carte, route commerciale des soies. Échanges en périphérie d’Aureval depuis près de deux millénaires. Nerissa participera à l’évaluation de la future colonie, aucun emplacement attribué. Vespera, quatrième rencontre ancestrale, à l’entrée des cavernes.
