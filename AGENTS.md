@@ -38,3 +38,8 @@ Dès le 112, appliquer toutes les règles de génération à chaque scène et à
 
 
 Directive HRP au chapitre 177. Proposer jusqu’à cinq choix numérotés et cumulables pour faire progresser la scène. Varier les paroles, les initiatives et les actions possibles, sans imposer cinq variantes de la même réponse. Fusionner les choix retenus dans leur ordre en une seule scène cohérente. Garder la réponse libre à part, hors décompte. Tout reste dans le chat, sans bouton ni suggestion dans la zone de saisie. Aucun menu pendant une pause HRP.
+
+
+### Expressions des personnages · HRP 177
+
+Pour chaque illustration, les références fixent l’identité et les traits physiques. Déduire l’expression de chacun de ses actes, paroles, émotions et connaissances à l’instant représenté. Pour chaque visage visible, déterminer qui ou quoi il regarde et adapter les yeux, sourcils, bouche, orientation de la tête et posture. Ne pas recopier le sourire d’une fiche, généraliser une émotion à la foule ou imposer un sourire pour montrer les crocs. Préserver les expressions discrètes et les réactions partagées quand la scène les justifie. Contrôler le rendu personnage par personnage avant de le retenir. La première version du balcon 177 est écartée. Correction hors compteur.

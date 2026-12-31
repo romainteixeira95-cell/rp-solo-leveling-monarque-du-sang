@@ -203,6 +203,9 @@ Illustration de scène, la tenue du soir de Katerina reste sous le velours. Les 
 
 ## Chapitre 177 · Fête de la Liberté
 
-![Arrivée sur le grand balcon de Vesperis](IMAGES/Vesperis-balcon-177.png)
+![Arrivée sur le grand balcon de Vesperis](IMAGES/Vesperis-balcon-177-v2.png)
 
 Vue panoramique avant le discours. Les treize enfants sont présents dans le récit, sans être tous reconnaissables sur cette illustration.
+
+
+Version 2 proposée après correction HRP des expressions. La première version, aux sourires uniformes, est écartée des références.

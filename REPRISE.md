@@ -64,3 +64,8 @@ HRP après le 100 · Contrôle du rapport effectué et correction de P062. Un é
 
 
 Directive HRP du 130. Sous chaque scène, afficher systématiquement les quatre compteurs chiffrés sur quatre lignes distinctes, synchronisés sur le chapitre joué. 💾 Sauvegarde n/5, 📖 Réapplication des règles n/5, 🔍 Double contrôle n/10, 📊 Audit et vérification n/50. À une borne, afficher le compteur plein et le résultat. Au chapitre suivant, reprendre à 1 les seuls cycles vérifiés et achevés. Dès le 115, chaque multiple de 5 déclenche ensemble sauvegarde et réapplication intégrale des règles aux cinq scènes et à leurs choix. Aux multiples de 10 ajouter le double contrôle indépendant des dix scènes. Aux multiples de 50 ajouter l’audit général et le contrôle de cet audit. Les images, le HRP et les corrections sont archivés sans avancer le compteur. Une sauvegarde exceptionnelle ne décale aucune borne. Conserver les quatre lignes même si les échéances coïncident et signaler les opérations non vérifiées. Le contrôle avant chaque scène reste obligatoire.
+
+
+### Expressions des personnages · HRP 177
+
+Pour chaque illustration, les références fixent l’identité et les traits physiques. Déduire l’expression de chacun de ses actes, paroles, émotions et connaissances à l’instant représenté. Pour chaque visage visible, déterminer qui ou quoi il regarde et adapter les yeux, sourcils, bouche, orientation de la tête et posture. Ne pas recopier le sourire d’une fiche, généraliser une émotion à la foule ou imposer un sourire pour montrer les crocs. Préserver les expressions discrètes et les réactions partagées quand la scène les justifie. Contrôler le rendu personnage par personnage avant de le retenir. La première version du balcon 177 est écartée. Correction hors compteur.

@@ -220,3 +220,8 @@ Les deux lectures concordent. Les menus abrégés limitent le contrôle littéra
 ## Relecture au 175 · [171–175](../CHAPITRES/171-175.md)
 
 Choix 1, 5, 1, image puis 3, 1-2. Motif achevé, pas de roses ajoutées. Baiser puis accessoires portés. Départ sans voir la robe. Menus 172 et 173 comportaient des actions allant au-delà de la réponse immédiate. Image sans incrément. Le clin d’œil correspond au départ, les détails de tenue et des portraits écrits priment. 175, invitation temporaire puis Sköll, huit mètres au garrot selon P063. Aucun voyage terrestre révélé, canal privé, informations indirectes attribuées. Cinq réponses sur la place de Neven et libre séparée. 171–174 condensés. Double contrôle et sauvegarde 180, audit 200.
+
+
+### Expressions des personnages · HRP 177
+
+Pour chaque illustration, les références fixent l’identité et les traits physiques. Déduire l’expression de chacun de ses actes, paroles, émotions et connaissances à l’instant représenté. Pour chaque visage visible, déterminer qui ou quoi il regarde et adapter les yeux, sourcils, bouche, orientation de la tête et posture. Ne pas recopier le sourire d’une fiche, généraliser une émotion à la foule ou imposer un sourire pour montrer les crocs. Préserver les expressions discrètes et les réactions partagées quand la scène les justifie. Contrôler le rendu personnage par personnage avant de le retenir. La première version du balcon 177 est écartée. Correction hors compteur.
