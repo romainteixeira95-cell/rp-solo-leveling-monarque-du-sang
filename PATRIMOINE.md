@@ -16,3 +16,6 @@ Revenus, participations, vins et réserves complémentaires à évaluer. Au chap
 [Chapitres 64 à 66](CHAPITRES/064-066.md) · Mille lingots de 1 kg préparés dans les coffres. Pas de transfert ni vente. Évangéline propose une activité de luxe et demande 50 millions de wons mensuels. Vlad attend un projet chiffré avant toute décision d’investissement. Les dépenses personnelles restent distinctes et non approuvées.
 
 [Chapitres 72 à 76](CHAPITRES/072-076.md) · Vlad prendra personnellement en charge les festivités. Les régents transmettent les besoins à Évangéline. Montant inconnu.
+
+
+[Chapitres 96 à 100](CHAPITRES/096-100.md) · Trois renardeaux et fournitures achetés, montant non établi ici. Construction et entretien de la réserve approuvés sur les fonds personnels de Vlad. Aucun débit chiffré déduit ni lingot attribué sans justificatif.

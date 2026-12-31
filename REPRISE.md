@@ -1,6 +1,6 @@
-# Reprise active · Chapitre 95 · Le pensionnaire de la citerne
+# Reprise active · Chapitre 100 · Le troisième pas
 
-31 décembre 2026 · Jour 2, quatre-vingt-quinze scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
+31 décembre 2026 · Jour 2, cent scènes jouées. Lieu initial fixé, horaire ouvert. Le départ est prévu trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom originel validé — Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -34,19 +34,19 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Il ignore sa célébrité et les œuvres qui lui sont consacrées. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 95 · Le pensionnaire de la citerne
+## Chapitre 100 · Le troisième pas
 
-[Chapitres 93 à 95](CHAPITRES/093-095.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md)
+[Chapitres 96 à 100](CHAPITRES/096-100.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md)
 
-Jour 2, matin, heure indéterminée. Vlad avec Elias dans la citerne du cloître au marché des éleveurs. Le jeune serpent titanesque touche sa manche avec la langue. Lignée ancestrale non confirmée. Darius surveille Noé et Lilith chez les renards. Aucune adoption ni achat. Gorgath a reçu l’ordre de construire une passerelle publique et d’examiner les accès de la capitale. Rapport attendu. Vlad chemise noire, pantalon ajusté, bottes, porte douze pâtisseries et le coffret de Lilith. Robe bordeaux, ruban, bottines et sac chauve-souris. Mina a reçu le second coffret. Trois vétérans restaurés. Lucian garde les quatre fragments. Isabella organise les examens avec les quatre futurs régents. Nuit ensemble tenue. Deux lunes, ciel rouge sang, pas de soleil terrestre. Ce soir premier discours de la fête de la Liberté au grand balcon royal avec les treize et les quatre souverains, chasseurs invités. Tenues sobres des humains confiées à Évangéline. Go informé, fenêtre refermée, accord individuel des chasseurs à vérifier. Essais principaux finis, mesures complémentaires prévues ce matin, essayages envisagés dans trois jours à compter du soir du jour 1. Équipements de commandant sous cinq à sept jours estimés. Évangéline doit préparer son projet et son budget. Ni financement ni argent de poche promis. [Mille lingots](PATRIMOINE.md) prêts, trésor refermé.
+Jour 2, matin, heure indéterminée. Forêt des Âmes perdues. Vlad en chemise noire, pantalon ajusté et bottes, Fenrik humain, loup ancestral de huit mètres au garrot à portée de bras. Aucun contact ni combat engagé. Fenrik appelle son compagnon Vlad. Voir le menu du 100. Darius, Lilith et Noé en route pour le château avec Kuro, Ruby et Luna, douze pâtisseries et les dix-huit figurines. Darius doit prévenir Alaric. Vlad rentrera pour le discours. Réserve approuvée sur fonds personnels, travaux et recrutements à suivre. Elias directeur, Noé peut apprendre auprès de lui. Gorgath a reçu l’ordre de construire une passerelle publique et d’examiner les accès de la capitale. Rapport attendu. Lilith porte une robe bordeaux, ruban, bottines et sac chauve-souris. Mina a reçu le second coffret. Trois vétérans restaurés. Lucian garde les quatre fragments. Isabella organise les examens avec les quatre futurs régents. Nuit ensemble tenue. Deux lunes, ciel rouge sang, pas de soleil terrestre. Ce soir premier discours de la fête de la Liberté au grand balcon royal avec les treize et les quatre souverains, chasseurs invités. Tenues sobres des humains confiées à Évangéline. Go informé, fenêtre refermée, accord individuel des chasseurs à vérifier. Essais principaux finis, mesures complémentaires prévues ce matin, essayages envisagés dans trois jours à compter du soir du jour 1. Équipements de commandant sous cinq à sept jours estimés. Évangéline doit préparer son projet et son budget. Ni financement ni argent de poche promis. [Mille lingots](PATRIMOINE.md) prêts, trésor refermé.
 
 Les sept projections ont disparu. Sceau levé et portail rouge fermé, aucune protection de remplacement. Seule la destination est repérée. Vlad ouvrira son passage après les préparatifs avec le forgeron et accompagnera les chasseurs avec ses enfants volontaires. Les treize ont confirmé leur participation. Les aînés se relaieront. Projet de maison en montagne avec quatorze chambres. Apprentissage des portails envisagé, sans transmission pour le moment. Régence collégiale validée pour le départ, arbitrage de Vlad. Annonce confiée à Alaric. Liaison privée entre 18 personnes active. Protection de Varden à créer avant départ. Aucun départ ni document délivré. La communication avec Séoul a été refermée au 75. Aucun savoir du sommet transmis aux humains au-delà de la levée du sceau. Promesses maintenues envers Lilith et Alaric, soleil miniature, araignées et légitime défense à suivre.
 
 | Suivi | Progression | Première échéance |
 |---|---|---|
 | Sauvegarde périodique | 0/5 | 5 réponses de fond restantes |
-| Double contrôle indépendant | 5/10 | 100e scène |
-| Audit général | 45/50 | 100e scène |
+| Double contrôle indépendant | 0/10 | 110e scène |
+| Audit général | 0/50 | 150e scène |
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 

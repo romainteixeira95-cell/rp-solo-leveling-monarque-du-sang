@@ -198,3 +198,10 @@ Quartier des Tisserands. Le pont des Charretiers dessert les deux rives. Une pas
 ## [Chapitres 93 à 95](CHAPITRES/093-095.md)
 
 Passerelle publique commandée à Gorgath, étude des accès en cours. Les cerfs spectraux sont des montures et des bêtes de trait. Le renard du Crépuscule vit dans les sous-bois du nord. Elias annonce 45 à 55 cm au garrot, 1,30 m avec la queue, 180 à 250 ans et un rang E à D adulte. Brume momentanée, perception du mana et discrétion. Régime de viande, petites proies et fruits nocturnes. Compagnie et espace nécessaires. Le rang A du mâle loup au 94 est exceptionnel au regard des repères ordinaires C à B, sans preuve de lignée ancestrale.
+
+
+## Réserve royale et forêt des Âmes perdues
+
+[Chapitres 96 à 100](CHAPITRES/096-100.md) · Projet approuvé, emplacement en recherche, aucune ouverture constatée. Sur 5 000 km², 1 800 de forêts, 900 de montagnes, 800 de lacs, 650 de prairies, 600 de grottes, 250 d’installations. Sanctuaire, nurserie, laboratoires, bibliothèque, volières et observation. Les 270 postes prévus comprennent 80 éleveurs, 25 soigneurs, 30 chercheurs, 60 gardes, 20 loups-garous, 35 artisans et 20 administratifs. Le capitaine est compris dans les vingt volontaires.
+
+Dans la forêt, un oiseau imite des sons et découvre des larves en faisant fuir une colonie à six pattes qui imite la mousse et forme des ponts. Noms scientifiques inconnus. Le loup ancestral de Fenrik est rencontré au ruisseau. Son identité avec le loup de cendres reste hypothétique.
