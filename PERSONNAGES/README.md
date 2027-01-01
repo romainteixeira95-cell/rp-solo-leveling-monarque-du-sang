@@ -126,6 +126,11 @@
 | P119 | [Passante près de l’animalerie](FICHES/P119.md) | Centre commercial | Inconnu | Chapitre 231 |
 | P120 | [Amie de la passante près de l’animalerie](FICHES/P120.md) | Centre commercial | Inconnu | Chapitre 231 |
 | P121 | [Employée de l’animalerie](FICHES/P121.md) | Centre commercial | Inconnu | Chapitre 231 |
-| P122 | [Serveuse de la terrasse](FICHES/P122.md) | Centre commercial | Une vingtaine | Chapitre 232 |
+| P122 | [Kim Ha-yoon, serveuse de la terrasse](FICHES/P122.md) | Centre commercial | Une vingtaine | Chapitre 232 |
+| P123 | [Collègue de Ha-yoon](FICHES/P123.md) | Centre commercial | Inconnu | Chapitre 238 |
+| P124 | [Vendeuse de fournitures artistiques](FICHES/P124.md) | Centre commercial | Inconnu | Chapitre 239 |
+| P125 | [Chasseur à l’appareil](FICHES/P125.md) | Parc | Inconnu | Chapitre 239 |
+| P126 | [Second chasseur du parc](FICHES/P126.md) | Parc | Inconnu | Chapitre 239 |
+| P127 | [Chasseuse du parc](FICHES/P127.md) | Parc | Inconnu | Chapitre 239 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P123.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P128.

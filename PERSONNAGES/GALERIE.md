@@ -231,3 +231,9 @@ Correction HRP 222 · Les versions avec tenues modernes sont écartées. Avant l
 ![Les douze autres enfants, version corrigée](IMAGES/Fratrie-229.png)
 
 Au 229, les détails des canines et des ongles sont parfois peu lisibles. Les fiches font foi pour les tailles et les traits physiques.
+
+## Chapitre 237
+
+![Vlad et Lilith, bracelets assortis, cliché privé corrigé](IMAGES/Vlad-Lilith-237.png)
+
+![Kim Ha-yoon, illustration hors récit](IMAGES/Kim-Ha-yoon-237.png)
