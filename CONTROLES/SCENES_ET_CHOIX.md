@@ -392,3 +392,7 @@ Avis favorable avec les vérifications de confidentialité signalées. Aucun cha
 ### Confrontation et relecture au 220
 
 Accord. P107 et la présentation de Vladimir Țepeș par Go au 214 établissent que Kang connaît le patronyme. Aucune révélation sur Varden. Seraphina ne donne pas sa durée de vie devant Go. Le lien télépathique de Neven reste privé. Les cinq choix et la réponse libre du 220 distinguent le portrait familial de l’identité administrative. Huit scènes condensées, 215 et 220 intégraux. Vérification distante par le MJ. Prochaines bornes 225, 230 et 250.
+
+## Réapplication au 225 · [221–225](../CHAPITRES/221-225.md)
+
+1-2, 1-2-3 puis correction HRP des images, 1-2-3-4, 1-2-3-5, 3-4-5. Les deux panoramas corrigés et vérifiés sont les références. Tenues médiévales jusqu’aux essayages, y compris pour Alaric et Vlad. Apparence habituelle retrouvée au 222. Les cinq Roses sont à Varden, seules Katerina et Vlad connaissent le portrait demandé. Aucune divulgation aux passants. Go prend des mesures en boutique, aucune suppression de clichés présumée. Évangéline ne dirige pas l’essayage et attend à la porte. Le salon de Vlad est distinct des autres. Offre et essai, aucun achat, téléphones à venir. L’avance accordée au 224 remplace son état antérieur. Ni versement de Kang ni transfert d’or. Nouveaux P108 à P113. 221–224 en synthèses, 225 intégral et cinq propositions avec libre séparée. Prochaines bornes 230 et 250.

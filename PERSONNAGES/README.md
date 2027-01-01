@@ -112,5 +112,11 @@
 | P105 | [Serviteur à la coupe](FICHES/P105.md) | Service du balcon | Inconnu | Chapitre 179 |
 | P106 | [Assistant de Go Gunhee](FICHES/P106.md) | Association | Inconnu | Chapitre 197 |
 | P107 | [Kang Min-seok](FICHES/P107.md) | Expert en métaux précieux | Inconnu / environ 55 ans | Chapitre 214 |
+| P108 | [Park Soo-jin](FICHES/P108.md) | Responsable de boutique | Environ 30 ans | Chapitre 224 |
+| P109 | [Passante du parvis](FICHES/P109.md) | Passante | Jeune adulte | Chapitre 224 |
+| P110 | [Amie de la passante](FICHES/P110.md) | Passante | Inconnu | Chapitre 224 |
+| P111 | [Passant du parvis](FICHES/P111.md) | Passant | Inconnu | Chapitre 224 |
+| P112 | [Adolescente du parvis](FICHES/P112.md) | Passante | Adolescente | Chapitre 224 |
+| P113 | [Camarade de l’adolescente](FICHES/P113.md) | Passante | Adolescente | Chapitre 224 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P108.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P114.
