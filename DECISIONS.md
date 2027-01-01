@@ -188,3 +188,5 @@ Les loups-garous ont des canines beaucoup plus saillantes que celles des vampire
 ## Correction HRP · chapitre 92
 
 Les habitants des cinq peuples sont généralement plus forts que les humains ordinaires. Un charretier vampire dégage seul une roue coincée. Les chevaux sont absents de Varden. Les cerfs spectraux assurent la traction et servent de montures. Appliquer rétroactivement aux récits et aux futures illustrations. [Les deux rives](CHAPITRES/092.md).
+
+**HRP après le chapitre 226** — Le joueur valide les [effets de la présence des vampires sur les humains](ROYAUME.md#influence-des-vampires-sur-les-humains), leurs variations individuelles, la résistance des chasseurs puissants, la distinction avec l’hypnose volontaire et l’amplification propre à Vlad.

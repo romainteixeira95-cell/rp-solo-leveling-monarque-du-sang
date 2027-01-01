@@ -31,3 +31,5 @@ Tous les vampires ont les mêmes canines supérieures que Vlad, fines et visible
 Les loups-garous ont des canines beaucoup plus saillantes que celles des vampires. Leurs ongles sont encore plus pointus et forment de véritables griffes.
 
 [Modèle validé pour les canines et les ongles de Vlad](IMAGES/Vlad-balcon-Vesperis-v2.png)
+
+Pour toute nouvelle fiche de vampire, reprendre la rubrique « Influence des vampires sur les humains » de [ROYAUME.md](../ROYAUME.md#influence-des-vampires-sur-les-humains). La présence royale reste exclusive à Vlad.

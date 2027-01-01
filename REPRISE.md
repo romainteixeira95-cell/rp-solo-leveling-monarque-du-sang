@@ -75,3 +75,19 @@ Directive HRP du 130. Sous chaque scène, afficher systématiquement les quatre 
 Pour chaque illustration, les références fixent l’identité et les traits physiques. Déduire l’expression de chacun de ses actes, paroles, émotions et connaissances à l’instant représenté. Pour chaque visage visible, déterminer qui ou quoi il regarde et adapter les yeux, sourcils, bouche, orientation de la tête et posture. Ne pas recopier le sourire d’une fiche, généraliser une émotion à la foule ou imposer un sourire pour montrer les crocs. Préserver les expressions discrètes et les réactions partagées quand la scène les justifie. Contrôler le rendu personnage par personnage avant de le retenir. La première version du balcon 177 est écartée. Correction hors compteur.
 
 Correction HRP du chapitre 177 · Vlad ne donne jamais de surnoms de couple à ses cinq Roses, y compris en privé, en télépathie et dans les propositions. Écarter « mon amour », « ma chérie », « ma belle » et les appellations similaires. Employer leur prénom ou un surnom personnel, taquin ou lié à leur caractère ou métier. Les anciens emplois par Vlad ne servent plus de modèle. Cette règle concerne les paroles de Vlad envers les Roses, sans modifier leurs propres façons de s’adresser à lui.
+
+## Influence des vampires sur les humains
+
+*Canon de Varden validé par le joueur en HRP après le chapitre 226.*
+
+La simple présence d’un vampire peut provoquer plusieurs réactions chez un humain, même sans intention de sa part.
+
+- **Beauté surnaturelle** — Le regard s’attarde. La fascination peut rendre difficile de détourner les yeux.
+- **Magnétisme vampirique** — L’humain peut ressentir une attirance spontanée, l’envie de se rapprocher ou de faire bonne impression.
+- **Regard vampirique** — Un échange de regards peut troubler, faire rougir ou interrompre momentanément la concentration.
+- **Parfum naturel** — L’odeur du vampire peut paraître particulièrement agréable et captivante.
+- **Instinct de survie** — L’humain peut sentir qu’il se trouve devant un prédateur. Cette appréhension peut coexister avec la fascination.
+
+La réaction dépend de la personnalité, de la volonté, de la puissance et des préférences de chaque humain. Les chasseurs puissants sont généralement plus résistants. Aucune réaction n’est systématique. L’hypnose par le regard est une capacité distincte qui exige une action volontaire.
+
+**Présence royale propre à Vlad** — Chez Vlad seul, ces effets sont considérablement amplifiés. Sa présence peut inspirer à la fois fascination, respect et appréhension.

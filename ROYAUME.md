@@ -229,3 +229,19 @@ Dans la forêt, un oiseau imite des sons et découvre des larves en faisant fuir
 
 
 [Chapitres 131 à 135](CHAPITRES/131-135.md) · Sköll et Hati acceptent de conseiller la réserve. Pistes, tanières et accueil éventuel de louveteaux orphelins. Rencontre proposée avec Elias après sélection des vingt volontaires. Le lien envisagé entre les parents et Neven est distinct du réseau de régence.
+
+## Influence des vampires sur les humains
+
+*Canon de Varden validé par le joueur en HRP après le chapitre 226.*
+
+La simple présence d’un vampire peut provoquer plusieurs réactions chez un humain, même sans intention de sa part.
+
+- **Beauté surnaturelle** — Le regard s’attarde. La fascination peut rendre difficile de détourner les yeux.
+- **Magnétisme vampirique** — L’humain peut ressentir une attirance spontanée, l’envie de se rapprocher ou de faire bonne impression.
+- **Regard vampirique** — Un échange de regards peut troubler, faire rougir ou interrompre momentanément la concentration.
+- **Parfum naturel** — L’odeur du vampire peut paraître particulièrement agréable et captivante.
+- **Instinct de survie** — L’humain peut sentir qu’il se trouve devant un prédateur. Cette appréhension peut coexister avec la fascination.
+
+La réaction dépend de la personnalité, de la volonté, de la puissance et des préférences de chaque humain. Les chasseurs puissants sont généralement plus résistants. Aucune réaction n’est systématique. L’hypnose par le regard est une capacité distincte qui exige une action volontaire.
+
+**Présence royale propre à Vlad** — Chez Vlad seul, ces effets sont considérablement amplifiés. Sa présence peut inspirer à la fois fascination, respect et appréhension.
