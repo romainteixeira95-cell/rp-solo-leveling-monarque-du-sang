@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 250 · La place de chacun** · Trois ans avant le double donjon.
+**Chapitre 255 · Ceux qui manquent à l’appel** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -132,3 +132,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 241 à 245](CHAPITRES/241-245.md)
 
 [Chapitres 246 à 250](CHAPITRES/246-250.md) · [Audit général 250 et vérification](CONTROLES/AUDIT-250.md)
+
+[Chapitres 251 à 255](CHAPITRES/251-255.md)

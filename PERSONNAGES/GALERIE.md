@@ -253,3 +253,7 @@ Expressions individualisées. Les deux lignes de noms suivent les rangées. Fich
 ![Vue du grand salon au générique](IMAGES/Salon-249.png)
 
 Illustrations de scène. Les deux vues du salon ne constituent pas deux séances. Les détails des crocs et des ongles varient selon le cadrage. Les 13 spectateurs nommés ne comprennent pas Neven. La présence de Nero n’est pas confirmée.
+
+### Chapitres 251 à 255
+
+[Les cinq Roses en tenue de nuit avec Vlad](IMAGES/Roses-nuit-252.png) · Chapitre 252. Le bracelet de Vlad se porte à gauche malgré le dessin.

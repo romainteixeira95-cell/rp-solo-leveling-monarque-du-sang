@@ -426,3 +426,7 @@ Contrôle indépendant · Relecture des dix scènes et du brouillon 250, accord 
 ## Audit général 250 et vérification de l’audit
 
 [Rapport complet et vérification](AUDIT-250.md) · 53 archives, séquence 1–250, 128 fiches. Recoupement des dix lots de cinq des chapitres 201–250, des tableaux de montants et des contre-exemples. Vérification distincte des versions d’images. La portée du contrôle reste limitée par les archives condensées. Prochaines bornes 255, 260 et 300.
+
+### Chapitres 251 à 255
+
+Réapplication 5/5. Choix joués 1-2-3-4-5, 1-2-3-4, 2-1-3-4-5, 1-2 et déplacement direct à Varden puis 4, enfin 2-4-5. Image hors compteur. Le bracelet reste à gauche. Audience physique, communications privées. Campagne des chapitres 83–84 poursuivie. Les quatre fragments déjà confiés à Lucian restent distincts des nouvelles observations. Diagnostic ouvert. Cadeau fermé. Aucun paiement reçu. Prochain double contrôle au 260 et audit au 300.
