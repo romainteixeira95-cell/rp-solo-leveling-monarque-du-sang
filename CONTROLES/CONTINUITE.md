@@ -48,3 +48,8 @@ J16, 9 h 21, Séoul. Vlad seul parmi les spectateurs du guitariste P134. T-shirt
 ## [281–285](../CHAPITRES/281-285.md)
 
 Jour 16, 9 h 58. Vlad seul avec Choi devant l’ascenseur ouvert dans le hall public de la guilde des Chasseurs à Séoul. Poignée de main et anecdote de la promenade. Choi propose la présence de la responsable des mesures. Salle réservée jusqu’à 11 h. Menu 285 en attente. Aucun choix de tiers ni accès aux installations effectué. Aucun détail sensible évoqué. T-shirt blanc, pantalon noir, baskets noires, bracelet gauche. Katerina à 15 h. Contact KakaoTalk de Seo-ah. Aucune promesse de poser. Référence portefeuille photographique au 284.
+
+
+## [286–290](../CHAPITRES/286-290.md)
+
+J16, 10 h 14, salle d’essais de la guilde à Séoul réservée jusqu’à 11 h. Vlad, Choi, Park Ji-eun et Balthazar. Portail refermé après la venue de Balthazar. Il demande le relevé thermique antérieur au mage. Réponse et menu 290 en attente. Dispositif en préparation, transmission interdite sans nouvel ordre. Origine et réserves confidentielles. Choi autorisé à joindre Go pour de nouvelles mesures, appel non confirmé. Aucune vente, aucun débit. Katerina à 15 h. Park connaît le principe des runes et a vu le portail. Choi connaît Balthazar depuis le 57. Nul accord de démonstration ou de transmission.

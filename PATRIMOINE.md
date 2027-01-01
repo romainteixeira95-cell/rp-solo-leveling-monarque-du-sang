@@ -77,3 +77,6 @@ Vente à Kang terminée pour les 2 kg à 92 000 000 ₩. 998 lingots préparés 
 
 
 [281–285](CHAPITRES/281-285.md) · 85 038 100 − 5 000 ₩ au guitariste = 85 033 100 ₩. Aucune transaction à la guilde.
+
+
+[286–290](CHAPITRES/286-290.md) · Choi conditionne une négociation sur 10 kg à la vérification des runes. Aucune offre ferme. Essais de la guilde estimés à 48 M ₩, dépenses non engagées par Vlad. Échantillon de 1 kg déjà compté. Cristaux à 99,98 % et 99,99 % de pureté estimée, valeurs inconnues. Solde 85 033 100 ₩.

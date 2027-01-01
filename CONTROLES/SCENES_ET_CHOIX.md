@@ -465,3 +465,8 @@ Relecture MJ et contrôle indépendant confrontés. Début 261 corrigé et 262 e
 ## 285 · Relecture [281–285](../CHAPITRES/281-285.md)
 
 3-4-5, 1-2-3, 1-2-3-4 avec les quatre images, 1-5, 1-2. Débit unique 5 000 ₩. Portrait de profil autorisé pour le portfolio, aucune publication jouée. Cliché du billet corrigé, bracelet gauche. Départ 9 h 33 + 24 min = arrivée 9 h 57. Au 285 pas de visite, essai ou question sur les anciens invités. Cadre public préservé. 5/5, 5/5, 5/10, 35/50. Prochain double contrôle 290.
+
+
+## 290 · Double contrôle [281–285](../CHAPITRES/281-285.md) et [286–290](../CHAPITRES/286-290.md)
+
+Relecture MJ et retour indépendant confrontés aux choix. 3-4-5, 1-2-3, 1-2-3-4 avec photos, 1-5, 1-2. Débit unique 5 000 ₩. Portfolio autorisé, quatre photos. Arrivée seul à 9 h 57. 1-2-4 résolu en deux temps, réponse libre avant contact, 1-2-5, 1-2-4-5 puis télépathie et 4. Présences et sources vérifiées. Retenu du contrôle indépendant : retrouvailles pour Choi, pas de question répétée sur la confidentialité, distinction entre appel autorisé et effectué. Le portail ne vaut pas autorisation de livrer. 24 + 16 + 8 = 48 M ₩ prévisionnels pour la guilde. 5/5, 5/5, 10/10, 40/50. Audit et double contrôle au 300.
