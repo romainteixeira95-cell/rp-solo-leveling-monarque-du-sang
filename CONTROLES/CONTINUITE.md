@@ -16,3 +16,8 @@ Complément à [REPRISE](../REPRISE.md). Les lignes datent les faits, le point d
 ## Vérifications de non-répétition
 
 Avant chaque scène, retrouver le dernier échange pertinent pour chaque sujet et pour chaque option. Si un choix consiste à sélectionner le nom des enfants, le 204 suffit à le supprimer. Si un brouillon fait partir la famille au centre, le 240 impose de vérifier un changement explicite de lieu. Le 253 change l’horaire, pas le lieu. Une nouvelle rencontre avec les cinq Roses ne rend pas Katerina inconnue. Une promesse d’appel ne prouve pas que le téléphone a sonné. Appliquer le même raisonnement aux sujets nouveaux.
+
+
+## [262](../CHAPITRES/262.md) · Après le 261 corrigé
+
+Jour 9 · 10 h 06 · Séoul, petit salon de la résidence familiale. Han Ji-won envisage un statut exceptionnel de résidents étrangers sous garantie de l’Association. La reconnaissance diplomatique reste une possibilité. Nyssara va demander à Morgrath les archives de la lignée royale. Elle attend la réponse mentale de Vlad sur une attestation de souveraineté. Aucun choix du menu 262 joué. Ne pas rejouer le café ni la demande des archives. Validation visuelle HRP sans transformation dans le salon.

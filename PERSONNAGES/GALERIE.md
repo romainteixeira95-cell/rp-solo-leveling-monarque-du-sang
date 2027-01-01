@@ -136,11 +136,13 @@ Vlad reste debout sur ses deux jambes. La tête et la fourrure reprennent la Cha
 ![Vlad en pied](IMAGES/Vlad-forme-1-2-7-6.png)
 
 
-### Vlad · Étape spectrale validée
+### Vlad · Formes validées après le 262
 
-Le Loup Écarlate · Base 6, loup-garou noir bipède aux fines veines rouges, crocs vampiriques et ailes écarlates déployées. Héritage spectral validé en HRP après le 262, détails 1, 3, 5 et 11 réunis. Brume aux épaules, crinière fantomatique, flammes violettes aux épaules et aux avant-bras, paire d’ailes fantômes au-dessus des ailes physiques. Les deux paires sont relevées. Pas de couronne. Gargouilles puis goules à définir. Aucun nouveau pouvoir.
+![Forme originelle · Le Loup Écarlate](IMAGES/Vlad-Loup-Ecarlate.png)
 
-![Le Loup Écarlate](IMAGES/Vlad-Loup-Ecarlate-spectres.png)
+![Forme hybride · Le Roi de Basalte, modèle 2 sans retouches](IMAGES/Vlad-Roi-de-Basalte.png)
+
+[Étape spectrale antérieure](IMAGES/Vlad-Loup-Ecarlate-spectres.png)
 
 ### Vlad · Ancienne variante bestiale archivée
 
