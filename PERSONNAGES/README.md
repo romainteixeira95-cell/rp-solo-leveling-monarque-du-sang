@@ -135,5 +135,8 @@
 | P128 | [Roderick](FICHES/P128.md) | Vampire | Inconnu | Chapitre 256 |
 | P129 | [Helena](FICHES/P129.md) | Vampire | Inconnu | Chapitre 256 |
 | P130 | [Ulric](FICHES/P130.md) | Loup-garou | Inconnu | Chapitre 256 |
+| P131 | [Han Ji-won](FICHES/P131.md) | Entretien administratif | Environ 40 ans | Chapitre 261 |
+| P132 | [Premier collègue de Han Ji-won](FICHES/P132.md) | Entretien administratif | Inconnu | Chapitre 261 |
+| P133 | [Second collègue de Han Ji-won](FICHES/P133.md) | Entretien administratif | Inconnu | Chapitre 261 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P131.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P134.

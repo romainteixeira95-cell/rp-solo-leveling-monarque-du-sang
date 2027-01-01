@@ -434,3 +434,9 @@ Réapplication 5/5. Choix joués 1-2-3-4-5, 1-2-3-4, 2-1-3-4-5, 1-2 et déplacem
 ## Chapitre 260 · Double contrôle 251–260
 
 Relecture MJ et contrôle indépendant concordants, y compris scène et menu 260. Pour 251–254, vérification sur synthèses et menus abrégés, texte original intégral indisponible. 255–260 sur scènes et menus. Réapplication 256–260. Choix 1, 1, ellipse HRP, consigne financière et tout, 1-2-3-. La délégation et les soins sont narrés dans l’ellipse, pas un choix explicite de diagnostic ou de guérison totale. Cadeau fermé, 31 noms en suspens. Éviter de confondre les trois visites et les quatre erreurs de registre. P128–130 ajoutés, assistant déjà enregistré P106. La remarque de Go sur la famille n’établit aucune filiation. Dette 46 361 900 ₩ et non une recette de vente. 13 + 1 SIM, ni activation confirmée ni demande de cinq autres. Aucun appel effectué. Prochain double contrôle 270, audit 300.
+
+## Rectification HRP 261 · Contrôle transversal
+
+Le contrôle 260 a manqué la rencontre du 245 en se concentrant sur les dix derniers chapitres. La directive 214 existait déjà. Appliquer désormais le [contrôle avant rédaction et avant envoi](../AGENTS.md) avec les [antécédents sourcés](CONTINUITE.md). Vérification thématique des 55 archives 1–260, du 261 dans le chat, de la reprise, du patrimoine et des fiches de la famille, de Go et de Katerina. Certaines archives sont des synthèses. Aucune certification mot à mot des échanges absents.
+
+Écarts et corrections au [261](../CHAPITRES/261.md). Nom et patronyme déjà fixés, lieu et ordre de l’entretien rétablis, distinction entre proposition de prêt et activation réelle. Au 260, présentation collective avec retrouvailles pour Katerina. Le menu 261 non joué est retiré. Contrôle HRP hors compteur, aucune échéance déplacée.

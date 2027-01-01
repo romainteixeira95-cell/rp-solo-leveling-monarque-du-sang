@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 260 · Le premier appel** · Trois ans avant le double donjon.
+**Chapitre 261 · Une existence officielle · Pause HRP** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -136,3 +136,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 251 à 255](CHAPITRES/251-255.md)
 
 [Chapitres 256 à 260](CHAPITRES/256-260.md)
+
+[Chapitre 261 · Pause HRP et rectification](CHAPITRES/261.md) · [Continuité](CONTROLES/CONTINUITE.md)

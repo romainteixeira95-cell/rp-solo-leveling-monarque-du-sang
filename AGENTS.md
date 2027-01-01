@@ -60,3 +60,11 @@ Garder des choix développés, naturels et immersifs avec des paroles possibles 
 ### Rythme · correction du joueur après le 247
 
 Scène courte à moyenne par défaut, même si les cinq choix sont retenus. Les fondre dans un seul récit, condenser trajets et gestes ordinaires et limiter les tours de parole aux interventions utiles. Réserver les développements aux moments forts. Maintenir les choix immersifs et non intrusifs. Les images et les bilans techniques restent hors compteur.
+
+## Correction HRP 261 · Contrôle avant chaque scène et chaque choix
+
+Appliquer la directive 214 avant de rédiger puis sur le brouillon final. Lire [les décisions sourcées](CONTROLES/CONTINUITE.md), REPRISE, les fiches concernées et les échanges du chat depuis la sauvegarde, y compris les corrections HRP. Rechercher dans les archives les noms, alias, interlocuteurs, synonymes du sujet et engagements associés. Remonter au passage d’origine et vérifier si une décision plus récente l’a modifié. Ne pas limiter cette recherche aux dix derniers chapitres.
+
+Pour chaque réplique factuelle, découverte, déplacement, plaisanterie et option, identifier en privé le dernier état, sa source, qui le connaît et ce qui change. Écarter toute redite déguisée. Résumer les formalités déjà convenues et ne jouer que les conséquences ou décisions ouvertes. Une option écartée, un projet et une action accomplie ont des statuts distincts. Aucune première rencontre ni première révélation par simple absence d’une mention dans une synthèse.
+
+Avant envoi, confronter le texte et chaque option aux choix exacts, à l’heure, au lieu, aux présences, aux promesses, aux objets et aux comptes. Corriger le brouillon avant publication. Si un détail reste incertain, l’omettre si possible. À la sauvegarde, actualiser la table des sujets, les fiches et la reprise avec les références des changements. Lors des contrôles périodiques, vérifier aussi les antécédents hors du lot. Rester en pause pendant le HRP sans publier de scène ni de choix.
