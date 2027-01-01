@@ -460,3 +460,8 @@ Relecture MJ et contrôle indépendant confrontés. Début 261 corrigé et 262 e
 ## Double contrôle 271–280
 
 [271–275](../CHAPITRES/271-275.md) : 1-3-5, tous, ellipse libre, 1-2, 1-2-4. Photographies et démarches achevées, sortie à deux proposée, aucune sortie promise à Lilith. [276–280](../CHAPITRES/276-280.md) : réponse libre confirmant 15 h, 1-3 + rappel de liberté + 4, 1-2-3-4, correction à 1-3-4, puis 3 avec illustration. Le départ de Valéria à la charnière 278–279 est unique. Contrôle MJ confronté à la relecture indépendante. Invitation et boulangerie écartées. 39 minutes avant Choi. Solde inchangé. Choix 1 à 3 alternatifs. Illustration panoramique avec bracelet gauche, détails fins des canines et ongles non discernables. 5/5, 5/5, 10/10, 30/50.
+
+
+## 285 · Relecture [281–285](../CHAPITRES/281-285.md)
+
+3-4-5, 1-2-3, 1-2-3-4 avec les quatre images, 1-5, 1-2. Débit unique 5 000 ₩. Portrait de profil autorisé pour le portfolio, aucune publication jouée. Cliché du billet corrigé, bracelet gauche. Départ 9 h 33 + 24 min = arrivée 9 h 57. Au 285 pas de visite, essai ou question sur les anciens invités. Cadre public préservé. 5/5, 5/5, 5/10, 35/50. Prochain double contrôle 290.

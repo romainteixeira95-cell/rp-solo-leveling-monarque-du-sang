@@ -139,5 +139,10 @@
 | P132 | [Premier collègue de Han Ji-won](FICHES/P132.md) | Entretien administratif | Inconnu | Chapitre 261 |
 | P133 | [Second collègue de Han Ji-won](FICHES/P133.md) | Entretien administratif | Inconnu | Chapitre 261 |
 | P134 | [Guitariste de rue](FICHES/P134.md) | Musicien à Séoul | Inconnu | Chapitres 279–280 |
+| P135 | [Yoon Seo-ah](FICHES/P135.md) | Photographe amateur | À établir | Chapitre 281 |
+| P136 | [Réceptionniste de la guilde des Chasseurs](FICHES/P136.md) | Accueil | À établir | Chapitre 284 |
+| P137 | [Premier chasseur du hall](FICHES/P137.md) | Visiteur | À établir | Chapitre 284 |
+| P138 | [Second chasseur du hall](FICHES/P138.md) | Visiteur | À établir | Chapitre 284 |
+| P139 | [Responsable des mesures](FICHES/P139.md) | Guilde des Chasseurs | À établir | Chapitre 285 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P134.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P140.

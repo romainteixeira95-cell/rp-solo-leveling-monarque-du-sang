@@ -270,3 +270,14 @@ Illustrations de scène. Les deux vues du salon ne constituent pas deux séances
 ### [280 · Vlad parmi les spectateurs](../CHAPITRES/276-280.md)
 
 ![Vue d’ensemble](IMAGES/Seoul-guitariste-280.png)
+
+
+### [283 · Clichés de Yoon Seo-ah](../CHAPITRES/281-285.md)
+
+![Vue d’ensemble](IMAGES/Seo-ah-283-1.png)
+
+![Profil](IMAGES/Seo-ah-283-2.png)
+
+![Sourire](IMAGES/Seo-ah-283-3.png)
+
+![Billet, bracelet gauche corrigé](IMAGES/Seo-ah-283-4.png)

@@ -74,3 +74,6 @@ Vente à Kang terminée pour les 2 kg à 92 000 000 ₩. 998 lingots préparés 
 ## [277–280](CHAPITRES/276-280.md) · J16
 
 Évangéline présente le bilan de 85 038 100 ₩. Dettes réglées. 8 diamants vendus. Les 5 expertisés par Choi ne constituent pas une vente supplémentaire. Pureté excellente, aucune propriété magique détectée. Adamantine estimée 180 à 250 M ₩/kg, compatibilité à tester. Premier cristal hors plage, second test interrompu. Aucune vente de ces matériaux. Aucun don au 280.
+
+
+[281–285](CHAPITRES/281-285.md) · 85 038 100 − 5 000 ₩ au guitariste = 85 033 100 ₩. Aucune transaction à la guilde.
