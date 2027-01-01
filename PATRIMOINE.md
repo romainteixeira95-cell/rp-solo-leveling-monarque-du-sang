@@ -60,3 +60,12 @@ Aucune vente, aucun montant alloué. Hébergement temporaire accepté, aucune ac
 [Chapitres 246–250](CHAPITRES/246-250.md) · Location 4 500 ₩ ajoutée aux 26 357 400 ₩ déjà avancés. Dette 26 361 900 ₩. Solde théorique après Kang 65 638 100 ₩. Avance supplémentaire demandée 20 000 000 ₩ prévue au J9, encore non remise. Budget prévisionnel incluant les livres et vêtements, pas un débit supplémentaire. Aucun mandat à Kang pour les autres ressources, pas de sortie de stock.
 
 [Chapitres 256 à 260](CHAPITRES/256-260.md) · Reçu signé et remis à Go. Évangéline détient les 20 000 000 ₩ de l’avance. Dette totale envers Go de 46 361 900 ₩. 26 361 900 + 20 000 000 = 46 361 900 ₩. Sur les 92 M conditionnels de Kang, il resterait 45 638 100 ₩ après remboursement, hors espèces déjà détenues. Aucun produit de vente encaissé. Achats des Roses raisonnables en attendant, sans plafond chiffré. 14 SIM provisoires distribuées, une à Vlad et une par enfant. Activation non confirmée.
+
+
+## [J9–J16](CHAPITRES/271-275.md) · Bilan proposé
+
+Vente à Kang terminée pour les 2 kg à 92 000 000 ₩. 998 lingots préparés restent à Vesperis. Ventes supplémentaires organisées. Détail simulé en HRP à distinguer du prix négocié de l’or.
+
+- 5 diamants à 3 200 000 et 3 à 4 800 000, soit 30 400 000 ₩. Sélection restante simulée 2 992, stock privé 1 849 992, échantillons inclus une seule fois. Ni adamantine ni cristaux vendus.
+- Vêtements Katerina 1 350 000, Morgana 1 180 000, Astrid 1 050 000, Freyja 1 320 000, Sigrid 950 000. Livres 1 540 000, alimentation 2 350 000, loisirs 760 000, quotidien 500 000. Total 11 000 000 ₩.
+- 20 000 000 détenus + 122 400 000 de ventes − 46 361 900 remboursés à Go − 11 000 000 = 85 038 100 ₩ prévisionnels. Aucun argent de poche déduit. Bilan prêt, pas encore présenté à Vlad.

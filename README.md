@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 270 · Un portrait très sérieux** · Trois ans avant le double donjon.
+**Chapitre 275 · Le secret de Katerina** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -142,3 +142,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [262](CHAPITRES/262.md) · [263 à 265](CHAPITRES/263-265.md)
 
 [266 à 270](CHAPITRES/266-270.md)
+
+[271–275 · Ellipse et réveil](CHAPITRES/271-275.md)

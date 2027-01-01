@@ -33,3 +33,8 @@ Jour 9, 10 h 11, petit salon à Séoul. Vlad refuse la voie diplomatique, toute 
 ## [266–270](../CHAPITRES/266-270.md)
 
 Jour 9, 10 h 24, petit salon de la résidence. Vlad paraît 23 ans et demande 25 ans. Noé et Lilith comme enfants, les onze autres comme frères et sœurs sur les papiers uniquement. Les treize sont prévenus et restent ses enfants. Évangéline a remis à Han les souhaits d’anniversaire des quatorze. Aucune validation administrative. Portraits de Vlad, Lilith et Noé pris. Elina approche. Noé demande à voir son portrait à côté de celui de Vlad. Gâteau sans réponse. Menu 270 en attente. Distinguer ces portraits des clichés privés des chapitres 221–222. Les onze autres portraits restent à prendre.
+
+
+## [271–275](../CHAPITRES/271-275.md)
+
+Jour 16, 8 h 16, chambre de Vlad à la résidence temporaire de Séoul. Vlad au lit avec Lilith et Katerina. Sortie à deux acceptée pour aujourd’hui, départ à 15 h proposé par Katerina, pas encore confirmé. Destination secrète. Aucun engagement de sortie avec Lilith. Messages de Valéria, Évangéline et Choi sans réponse. Menu 275 en attente. Démarches achevées pendant l’ellipse. Premier appel à Lilith effectué. Dates et répartition du 269 corrigé en vigueur. Aucune sortie de fonds nouvelle au réveil.
