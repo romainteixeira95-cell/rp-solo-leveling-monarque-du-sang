@@ -243,3 +243,13 @@ Au 229, les détails des canines et des ongles sont parfois peu lisibles. Les fi
 ![Vlad, ses treize enfants et Neven avant l’arrivée des Roses](IMAGES/Seoul-crepuscule-243.png)
 
 Expressions individualisées. Les deux lignes de noms suivent les rangées. Fiches prioritaires pour les tailles, les canines et les ongles peu lisibles à cette échelle.
+
+## Soirée du jour 8 · 246–249
+
+![Les cinq Roses en vêtements prêtés](IMAGES/Roses-246.png)
+
+![Projection en famille](IMAGES/Cinema-248.png)
+
+![Vue du grand salon au générique](IMAGES/Salon-249.png)
+
+Illustrations de scène. Les deux vues du salon ne constituent pas deux séances. Les détails des crocs et des ongles varient selon le cadrage. Les 13 spectateurs nommés ne comprennent pas Neven. La présence de Nero n’est pas confirmée.

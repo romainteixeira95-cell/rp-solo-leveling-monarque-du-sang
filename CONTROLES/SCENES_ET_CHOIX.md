@@ -416,3 +416,13 @@ Contrôle indépendant · Même ordre confirmé. Restaurant 682 000 ₩ incluant
 ## Réapplication au 245 · [241–245](../CHAPITRES/241-245.md)
 
 241 retour libre, pas de résolution du parc. 242 choix 1-2-4 et invitation libre puis 5. 243 cinq choix et panorama avant arrivée. Contrôle du nombre et de l’ordre des noms, huit au fond, six devant avec Neven, expressions différenciées selon les interactions. Les petites pointes des ongles et canines ne se distinguent pas partout. 244 cinq choix, photos montrées, film non loué. 245 cinq choix et invitation libre sans durée fixée, prêt prévu. Kang ignore la provenance dimensionnelle. Katerina assiste sans diriger. Canal privé collectif puis échange séparé avec Évangéline. Les onze centimètres avec Freyja sont vérifiés. Aucune remise ni crédit supplémentaire. L’entretien et la carte SIM restent à confirmer. Prix conservé sous condition de dossier transmis dans le délai. Choix non intrusifs et cumulables. Synthèses 241–244 avec menus abrégés, 245 intégral. Prochaine borne commune 250 avec audit et vérification.
+
+## Double contrôle 241–250 et réapplication 246–250
+
+MJ · Retour libre 241, invitation au 242, panorama et arrivée au 243, découverte 244, négociation 245. Interventions 246, 1–5 et ressources puis image, 247 tous les choix et chevet, 248 1-2-4-5, 249 1-2-5, 250 1–5. Une seule scène par réponse. Rappel de brièveté inscrit. Menu 250 relu, souvenir, recherches, proposition de film, terrasse et fin de soirée restent libres et cumulables.
+
+Contrôle indépendant · Relecture des dix scènes et du brouillon 250, accord après précisions sur la projection à domicile, les enceintes et le devenir adulte du garçon. Prix global 92 M. Un échange avec Go via le fixe au 247, location unique. Aucun envoi de photo à Kang. Images distinctes de la séance, présence de Nero indécidable. Neven a bien joint ses parents. Le délai et la garde des biens, les cartes SIM, les portraits et les montants ont été confrontés et corrigés dans la reprise. Limites et écarts détaillés au rapport.
+
+## Audit général 250 et vérification de l’audit
+
+[Rapport complet et vérification](AUDIT-250.md) · 53 archives, séquence 1–250, 128 fiches. Recoupement des dix lots de cinq des chapitres 201–250, des tableaux de montants et des contre-exemples. Vérification distincte des versions d’images. La portée du contrôle reste limitée par les archives condensées. Prochaines bornes 255, 260 et 300.

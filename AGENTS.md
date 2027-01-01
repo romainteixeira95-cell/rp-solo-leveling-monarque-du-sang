@@ -55,3 +55,8 @@ Correction HRP 214 · Avant chaque scène et ses cinq propositions, comparer les
 ### Précision HRP au 238 · Propositions
 
 Garder des choix développés, naturels et immersifs avec des paroles possibles et des gestes concrets. Respecter la vie privée des PNJ. Ne pas ajouter de demandes personnelles, d’horaires ou d’initiatives intimes au-delà de l’intention du joueur. Conserver la spontanéité des PNJ et le ton joueur de Vlad. Laisser au joueur le degré de rapprochement. Éviter les menus réduits à des intitulés.
+
+
+### Rythme · correction du joueur après le 247
+
+Scène courte à moyenne par défaut, même si les cinq choix sont retenus. Les fondre dans un seul récit, condenser trajets et gestes ordinaires et limiter les tours de parole aux interventions utiles. Réserver les développements aux moments forts. Maintenir les choix immersifs et non intrusifs. Les images et les bilans techniques restent hors compteur.
