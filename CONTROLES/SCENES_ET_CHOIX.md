@@ -445,3 +445,8 @@ Le contrôle 260 a manqué la rencontre du 245 en se concentrant sur les dix der
 ## 261 à 265 · Relecture au 265
 
 261 corrigé à la résidence, ancien menu exclu. Seule une synthèse du 261 corrigé et du 262 est disponible pour le début du lot. Les deux séries 1-2-3-4-5 mènent au 262 puis au 263. Le refus libre du 263 écarte les cinq options, dont le contact des Roses. Au 264 les cinq choix joués conduisent au [265](../CHAPITRES/263-265.md). Annulation limitée à l’attestation. Correction avant diffusion du 265, aucune estimation inventée du nombre de témoins. Question ouverte sur les dates, ni choix de date ni acceptation de la demande. Les documents et les lignes ne sont pas confirmés. Compteurs 5/5, 5/5, 5/10 et 15/50. Prochain double contrôle au 270.
+
+
+## 270 · Double contrôle du 261 au 270
+
+Relecture MJ et contrôle indépendant confrontés. Début 261 corrigé et 262 en partie synthétiques, sans certification mot à mot. Vérification du lieu fixé au 240, de l’entretien, de l’annulation de l’attestation, du rapport encore à vérifier et des choix du [lot](../CHAPITRES/266-270.md). 265 → 1, 3 et demande libre. 266 → 3, 4, 5. 267 → 1, 3, 4, 5. 268 → 1, 4 et répartition libre rectifiée à 25 ans. 269 corrigé → 2 à 5. Aucun effet de la version retirée. Le MJ distingue 23 ans d’apparence et 25 demandés. Le contrôle indépendant relève que les dates échangées en privé ne sont pas automatiquement connues d’Évangéline. Confirmation ajoutée avant transmission. 14 noms, 13 dates distinctes, 3 photos prises, 11 restantes. Aucune promesse de gâteau ou activation de SIM. Question de l’horaire déjà acquis écartée, délai d’examen ouvert. Vérification finale du menu, des liens et du point de reprise. Cycles 5/5, 5/5, 10/10 et 20/50.

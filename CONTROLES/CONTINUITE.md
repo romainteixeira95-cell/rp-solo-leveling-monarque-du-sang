@@ -28,3 +28,8 @@ Jour 9 · 10 h 06 · Séoul, petit salon de la résidence familiale. Han Ji-won 
 Jour 9, 10 h 11, petit salon à Séoul. Vlad refuse la voie diplomatique, toute entrée étrangère à Varden, les sollicitations d’accords et la diffusion des origines. Il demande de laisser son titre hors des dossiers. Attestation demandée au 263 puis annulée auprès de Nyssara au 265. La demande d’archives demeure, aucune remise autorisée. Go doit vérifier la diffusion du rapport de Choi et communiquer le nombre en privé. Han va soumettre la demande confidentielle. Aucun accord administratif acquis. Les Roses n’ont pas été sollicitées. Han demande comment les naissances sont datées à Varden. Menu 265 en attente.
 
 [Choi et le rapport au périmètre](../CHAPITRES/029-033.md) · [Liaison avec Go](../CHAPITRES/034-038.md). Distinguer présence à Varden, récit entendu et accès à un rapport.
+
+
+## [266–270](../CHAPITRES/266-270.md)
+
+Jour 9, 10 h 24, petit salon de la résidence. Vlad paraît 23 ans et demande 25 ans. Noé et Lilith comme enfants, les onze autres comme frères et sœurs sur les papiers uniquement. Les treize sont prévenus et restent ses enfants. Évangéline a remis à Han les souhaits d’anniversaire des quatorze. Aucune validation administrative. Portraits de Vlad, Lilith et Noé pris. Elina approche. Noé demande à voir son portrait à côté de celui de Vlad. Gâteau sans réponse. Menu 270 en attente. Distinguer ces portraits des clichés privés des chapitres 221–222. Les onze autres portraits restent à prendre.
