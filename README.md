@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 295 · Une seule chauffe** · Trois ans avant le double donjon.
+**Chapitre 300 · La première place** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -152,3 +152,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [286–290 · Essais sur l’adamantine](CHAPITRES/286-290.md)
 
 [291–295 · Prototype de forge](CHAPITRES/291-295.md)
+
+[296–300 · La première place](CHAPITRES/296-300.md) · [Audit 300 et vérification](CONTROLES/AUDIT-300.md)

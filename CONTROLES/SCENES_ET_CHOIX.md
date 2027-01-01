@@ -475,3 +475,14 @@ Relecture MJ et retour indépendant confrontés aux choix. 3-4-5, 1-2-3, 1-2-3-4
 ## 295 · Relecture [291–295](../CHAPITRES/291-295.md)
 
 290 → 1-2-3. 291 → 1-2-4-5 et remarque libre. 292 → 1-2-5. 293 → 1-2-3. 294 → question sur les échantillons fournis et choix 5. Comparaison avec les mesures du 288 et le bilan privé du 293. Le premier relevé plafonné ne garantit aucune durée et le second essai reste interrompu. Coûts privés maintenus hors échange public. Aucune acceptation implicite du prêt ou de la modification du four. Han identifié sous P140. 5/5, 5/5, 5/10, 45/50. Audit et double contrôle au 300.
+
+
+## 300 · Réapplication et double contrôle 291–300
+
+[291–295](../CHAPITRES/291-295.md) · 1-2-3, 1-2-4-5 et précision de cadence, 1-2-5, 1-2-3, question libre et 5. [296–300](../CHAPITRES/296-300.md) · libre, 1-2-3-5, ordre privé, 1-2-3 et gratuité puis 5, enfin 1-3-4. Le menu 292 comptait six choix, écart conservé en archive, le sixième n’a pas été joué. Le menu 300 en propose cinq. Aucun déplacement de Vlad à la forge.
+
+Confrontation MJ et contrôle indépendant. Convergence sur les présences, le prêt en suspens, l’origine non établie des trois cristaux de tablier et l’absence de vente. Ne pas opposer la réservation du premier four au temps de réponse. Choi propose un délai à discuter. Recoupement supplémentaire du 190 avec le 297. Pas de rendement garanti. Ancien menu 255 dans P000 archivé. [Audit et contre-vérification](AUDIT-300.md). Cycles 5/5, 5/5, 10/10 et 50/50.
+
+### Contrôle du rapport 300 après rédaction
+
+Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et huit PNG. Vérification des choix, des contre-exemples et des calculs par le MJ. Solde, besoins et horaires concordants. Limites 251–254, 261 et 262 consignées dans [l’audit](AUDIT-300.md). Prochaines bornes 305, 310 et 350.

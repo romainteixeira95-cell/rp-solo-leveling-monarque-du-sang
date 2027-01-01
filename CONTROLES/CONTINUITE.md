@@ -58,3 +58,8 @@ J16, 10 h 14, salle d’essais de la guilde à Séoul réservée jusqu’à 11 h
 ## [291–295](../CHAPITRES/291-295.md)
 
 J16, 10 h 31, salle d’essais réservée jusqu’à 11 h. Vlad, Choi, Balthazar, Park et Han Dae-sik. Prototype autorisé après analyses avec quatre artisans supplémentaires, début non confirmé. Balthazar estime le premier cristal exceptionnel probablement suffisant pour une chauffe sous réserve du débit. Second indéterminé. Quatre cristaux supérieurs intégrés distincts, détail privé. Anneau amovible proposé, économies à mesurer. Prêt de deux rang A contre reçu en attente. Aucune commande, aucun essai sur les deux échantillons exceptionnels dans le four. Visite proposée, pas encore jouée. Menu 295 en attente. Délai de quatre jours optimiste hors essais. Dispositif de démonstration distinct. Katerina à 15 h.
+
+
+## [296–300](../CHAPITRES/296-300.md)
+
+J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée jusqu’à 11 h. Balthazar et Han visitent l’atelier. Choi prioritaire, autres guildes possibles. Prix réservé par Vlad. Choi demande trois jours pour obtenir l’accord de sa direction après essai concluant et prix acceptable. Délai non accordé. Reprendre au menu 300. Vérifier [les disparités du 190](../CHAPITRES/186-190.md) avant toute prévision par lot. La provenance et les stocks n’ont pas été communiqués à Park ou Han. Go et Choi ont déjà visité le trésor. Seul le lot offert par four a été révélé publiquement dans cette réunion. [Audit](AUDIT-300.md).

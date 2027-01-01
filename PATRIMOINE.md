@@ -83,3 +83,20 @@ Vente à Kang terminée pour les 2 kg à 92 000 000 ₩. 998 lingots préparés 
 
 
 [291–295](CHAPITRES/291-295.md) · Nomenclature confidentielle au 293, aucun prélèvement comptabilisé. 0,8 kg d’adamantine estimés à 144–200 M ₩, coût complet inconnu. Projet d’investissement de 800 M à 1,2 Md ₩ par unité sous conditions, une puis quatre supplémentaires possibles. Aucun prêt accepté, aucune commande. Solde 85 033 100 ₩.
+
+
+## [296–300](CHAPITRES/296-300.md) · Engagements au J16
+
+Trésorerie privée de 85 033 100 ₩. Aucun mouvement depuis le 281. Prix non arrêté. Les 1 500 000 000 ₩ sont une proposition conditionnelle du premier acheteur potentiel. Ni acompte ni créance. La priorité ne vaut ni commande ni exclusivité.
+
+| Besoin | Par four | Lot de 5, prototype compris |
+|---|---:|---:|
+| Adamantine | 800 g | 4 kg |
+| Mithril | 2 kg | 10 kg |
+| Orichalque | 500 g | 2,5 kg |
+| Acier renforcé | 450 kg | 2 250 kg |
+| Matrices runiques | 6 | 30 |
+| Cristaux supérieurs intégrés | 4 | 20 |
+| Cristaux ordinaires fournis gratuitement | 500 | 2 500 |
+
+Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière provient des stocks privés de référence, le disponible théorique après réservation serait de 24 497 500 ordinaires et 3 849 980 supérieurs. Les trois pierres de l’artisan ne sont pas imputées d’office. Ne pas confondre avec l’inventaire public des mines, les deux exceptionnels chez Choi ou le prêt de deux A encore proposé. Seuil de rentabilité inconnu. [Calculs et limites](CONTROLES/AUDIT-300.md).
