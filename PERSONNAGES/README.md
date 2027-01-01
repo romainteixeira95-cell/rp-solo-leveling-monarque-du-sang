@@ -121,5 +121,11 @@
 | P114 | [Directeur de la boutique](FICHES/P114.md) | Boutique | Environ 50 ans | Chapitre 228 |
 | P115 | [Vendeuse près d’Alaric](FICHES/P115.md) | Boutique | Inconnu | Chapitre 229 |
 | P116 | [Employé près de Valéria](FICHES/P116.md) | Boutique | Inconnu | Chapitre 229 |
+| P117 | [Vendeur de téléphonie](FICHES/P117.md) | Centre commercial | Inconnu | Chapitre 231 |
+| P118 | [Vendeuse aux coques](FICHES/P118.md) | Centre commercial | Inconnu | Chapitre 231 |
+| P119 | [Passante près de l’animalerie](FICHES/P119.md) | Centre commercial | Inconnu | Chapitre 231 |
+| P120 | [Amie de la passante près de l’animalerie](FICHES/P120.md) | Centre commercial | Inconnu | Chapitre 231 |
+| P121 | [Employée de l’animalerie](FICHES/P121.md) | Centre commercial | Inconnu | Chapitre 231 |
+| P122 | [Serveuse de la terrasse](FICHES/P122.md) | Centre commercial | Une vingtaine | Chapitre 232 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P117.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P123.

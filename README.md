@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 230 · La poche secrète** · Trois ans avant le double donjon.
+**Chapitre 235 · Une question en retour** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -124,3 +124,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 221 à 225](CHAPITRES/221-225.md)
 
 [Chapitres 226 à 230](CHAPITRES/226-230.md)
+
+[Chapitres 231 à 235](CHAPITRES/231-235.md)
