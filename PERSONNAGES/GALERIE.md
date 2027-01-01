@@ -217,3 +217,5 @@ Version 2 proposée après correction HRP des expressions. La première version,
 ![Vlad à 23 ans, Lilith dans ses bras, près du pont](IMAGES/Seoul-famille-221.png)
 
 ![Vlad sous son apparence temporaire de 50 ans, coiffé par Évangéline](IMAGES/Seoul-famille-222.png)
+
+Correction HRP 222 · Les versions avec tenues modernes sont écartées. Avant les premiers achats à Séoul, la famille porte les vêtements médiévaux gothiques apportés de Varden. Ce sont les deux panoramas corrigés ci-dessus qui servent de références pour la scène.
