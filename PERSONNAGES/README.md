@@ -118,5 +118,8 @@
 | P111 | [Passant du parvis](FICHES/P111.md) | Passant | Inconnu | Chapitre 224 |
 | P112 | [Adolescente du parvis](FICHES/P112.md) | Passante | Adolescente | Chapitre 224 |
 | P113 | [Camarade de l’adolescente](FICHES/P113.md) | Passante | Adolescente | Chapitre 224 |
+| P114 | [Directeur de la boutique](FICHES/P114.md) | Boutique | Environ 50 ans | Chapitre 228 |
+| P115 | [Vendeuse près d’Alaric](FICHES/P115.md) | Boutique | Inconnu | Chapitre 229 |
+| P116 | [Employé près de Valéria](FICHES/P116.md) | Boutique | Inconnu | Chapitre 229 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P114.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P117.

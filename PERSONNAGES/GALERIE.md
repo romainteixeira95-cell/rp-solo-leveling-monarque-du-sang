@@ -219,3 +219,15 @@ Version 2 proposée après correction HRP des expressions. La première version,
 ![Vlad sous son apparence temporaire de 50 ans, coiffé par Évangéline](IMAGES/Seoul-famille-222.png)
 
 Correction HRP 222 · Les versions avec tenues modernes sont écartées. Avant les premiers achats à Séoul, la famille porte les vêtements médiévaux gothiques apportés de Varden. Ce sont les deux panoramas corrigés ci-dessus qui servent de références pour la scène.
+
+## Séoul · 226–229
+
+![Portrait privé de Vlad pour Katerina](IMAGES/Vlad-Katerina-226.png)
+
+![Trois manteaux](IMAGES/Manteaux-227.png)
+
+![Les tenues d’Évangéline](IMAGES/Evangeline-228.png)
+
+![Les douze autres enfants, version corrigée](IMAGES/Fratrie-229.png)
+
+Au 229, les détails des canines et des ongles sont parfois peu lisibles. Les fiches font foi pour les tailles et les traits physiques.
