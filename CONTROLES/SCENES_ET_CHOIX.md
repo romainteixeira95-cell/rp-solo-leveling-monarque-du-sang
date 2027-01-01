@@ -430,3 +430,7 @@ Contrôle indépendant · Relecture des dix scènes et du brouillon 250, accord 
 ### Chapitres 251 à 255
 
 Réapplication 5/5. Choix joués 1-2-3-4-5, 1-2-3-4, 2-1-3-4-5, 1-2 et déplacement direct à Varden puis 4, enfin 2-4-5. Image hors compteur. Le bracelet reste à gauche. Audience physique, communications privées. Campagne des chapitres 83–84 poursuivie. Les quatre fragments déjà confiés à Lucian restent distincts des nouvelles observations. Diagnostic ouvert. Cadeau fermé. Aucun paiement reçu. Prochain double contrôle au 260 et audit au 300.
+
+## Chapitre 260 · Double contrôle 251–260
+
+Relecture MJ et contrôle indépendant concordants, y compris scène et menu 260. Pour 251–254, vérification sur synthèses et menus abrégés, texte original intégral indisponible. 255–260 sur scènes et menus. Réapplication 256–260. Choix 1, 1, ellipse HRP, consigne financière et tout, 1-2-3-. La délégation et les soins sont narrés dans l’ellipse, pas un choix explicite de diagnostic ou de guérison totale. Cadeau fermé, 31 noms en suspens. Éviter de confondre les trois visites et les quatre erreurs de registre. P128–130 ajoutés, assistant déjà enregistré P106. La remarque de Go sur la famille n’établit aucune filiation. Dette 46 361 900 ₩ et non une recette de vente. 13 + 1 SIM, ni activation confirmée ni demande de cinq autres. Aucun appel effectué. Prochain double contrôle 270, audit 300.

@@ -132,5 +132,8 @@
 | P125 | [Chasseur à l’appareil](FICHES/P125.md) | Parc | Inconnu | Chapitre 239 |
 | P126 | [Second chasseur du parc](FICHES/P126.md) | Parc | Inconnu | Chapitre 239 |
 | P127 | [Chasseuse du parc](FICHES/P127.md) | Parc | Inconnu | Chapitre 239 |
+| P128 | [Roderick](FICHES/P128.md) | Vampire | Inconnu | Chapitre 256 |
+| P129 | [Helena](FICHES/P129.md) | Vampire | Inconnu | Chapitre 256 |
+| P130 | [Ulric](FICHES/P130.md) | Loup-garou | Inconnu | Chapitre 256 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P128.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P131.
