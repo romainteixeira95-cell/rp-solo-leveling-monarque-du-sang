@@ -356,3 +356,39 @@ Point de reprise du chat · Pavillon privé, famille, Neven et Go sur place. Kan
 ## Réapplication au 215 · [211–215](../CHAPITRES/211-215.md)
 
 Libre, libre, 1-2-3-4, 1, HRP et reprise au 214, 1-2-3-4. Récit du lit clos. Go organise le déjeuner puis l’expertise sans avance. Version corrigée du 214 retenue sans doubler le trajet ni l’arrivée de Kang. Seule la provenance familiale est divulguée. Les analyses autorisées laissent les deux pièces intactes. Pas de retrait de Vlad pour passer à table (option 5 non sélectionnée). Estimation du 46, calcul 2 × 43 millions, rachat 2 × 42 millions. Aucune vente, refonte, transmission de photos ou décision sur le budget. P107 ajouté, aucune image nouvelle. Menus et réponses libres contrôlés. 211–214 en synthèses, 215 intégral. Prochaines échéances 220 et 250.
+
+## Contrôle MJ · 211–220
+
+211–215 · Libre, libre, 1-2-3-4, 1 seul, correction HRP et reprise au 214 puis 1-2-3-4. Lit et lustre résolus. Déjeuner réservé, déplacement unique. Avance non acceptée. Expertise de deux lingots sans dommage, pas de cession ni de photographie.
+216–220 · 4 seul, 1 et geste de fierté, 1, 1-2 et invitation à Noé, 2 seul. Négociation puis promesse d’achat de 92 millions garantie sept jours. Deux pièces chez Évangéline et pas d’argent reçu. Pas de prime financière. Kang absent après le 217. Noé a reçu une seule leçon. Réponses aux baguettes et au kimchi, appel de Go, puis simple proposition physique de Vlad. À distinguer des options non choisies, notamment délégation, modification d’état civil et métamorphose. Aucun cliché, aucun mouvement au jardin, aucune date de naissance imposée. L’appel ne nomme aucun interlocuteur nouveau. Aucune image générée.
+
+# Contrôle indépendant 211–220
+
+Sources locales 211-215.md, 216-219.md et 220.md. Textes 215 et 220 intégraux. Les huit résumés limitent le contrôle des formulations, voix et transitions. Chaque menu comporte cinq options. La réponse libre est indiquée pour 211–215 et 220, sa présentation n’est pas vérifiable aux 216–219.
+
+| Scène | Décision et contre-épreuve |
+|---|---|
+| 211 | Libre. Alaric raconte la catastrophe à six ans, compatible avec sa place d’unique enfant à cette époque. Pas de révélation anticipée des indices. |
+| 212 | Libre. Accès à la chambre, sang, odeur et plumes. Le lustre n’est pas ajouté comme preuve. |
+| 213 | 1 à 4. Affection, souvenirs, réservation et préparatifs. Quinze personnes correspondent à Vlad, treize enfants et Go. Neven admis en plus. Pas d’achat de téléphones. |
+| 214 | 1 seule. Expertise, trajet et arrivée de Kang. Aucune avance, ni carte bancaire, plafond ou cession. La demande télépathique de viande de Neven reste à suivre. |
+| 215 | 1 à 4. Provenance familiale, procédés expliqués par Évangéline, analyse autorisée sans dommage réalisé, double estimation. Aucune photographie ni vente. Vérifier la source du patronyme employé par Kang ou conserver « mademoiselle ». |
+| 216 | 4. Négociation confiée à Évangéline pour les deux lingots. Confidentialité et présentation éventuelle après acquisition. Aucune photographie présumée. |
+| 217 | 1 et geste libre de fierté. Accord au prix négocié, promesse garantie sept jours. Ni prime ni paiement effectif. Kang remet sa carte professionnelle et repart. |
+| 218 | 1 seule. Vlad apprend puis guide Lilith. L’initiative des deux sœurs ne vaut pas dégustation choisie par Vlad. |
+| 219 | 1, 2 et parole libre. Encouragement, kimchi et apprentissage de Noé. Défi du riz encore en cours. L’appel de Go n’entraîne aucune délivrance de document. |
+| 220 | 2 seule. Proposition de vieillir visuellement pour les photos. Réassurance ordinaire à Lilith, aucune démonstration ni délégation, filiation non imposée et aucun âge administratif décidé. |
+
+## Contrôles croisés
+
+Deux kilos à 43 000 wons le gramme valent 86 millions. L’offre initiale est de 84 millions, puis 92 millions pour les deux, soit huit millions supplémentaires. Le prix initial d’un lingot représente trois fois quatorze millions. Les deux pièces restent à Évangéline. Aucune somme disponible à dépenser au titre de cette promesse.
+
+Jour 8, début d’après-midi. Le trajet et l’examen prennent environ vingt minutes chacun. Le groupe reste au pavillon au 220. Le jardin est proposé. Kang est parti. La demande privée de Neven est connue de Vlad seul. Le portrait ancien de Go est compatible avec les soins antérieurs sans démontrer leur effet durable. Vlad aurait l’air d’avoir 33 ans après dix années supplémentaires, près des 32 apparents d’Alaric. La remarque sur les jumeaux est une plaisanterie. Les 17 200 ans de Seraphina sont cohérents, mais les préciser devant Go pourrait lui révéler une donnée nouvelle. Préférer « Depuis ma naissance » si ce détail reste confidentiel.
+
+Les cinq choix du 220 distinguent première photo, apparence suggérée, vieillissement progressif, consultation administrative préalable et jeu de poses. Libre séparée. Si plusieurs sont retenus, prendre la photo actuelle avant les modifications quand elle est demandée. Ne pas confondre photos familiales et clichés officiels.
+
+Avis favorable avec les vérifications de confidentialité signalées. Aucun changement GitHub ni inspection distante des fiches, illustrations ou compteurs.
+
+### Confrontation et relecture au 220
+
+Accord. P107 et la présentation de Vladimir Țepeș par Go au 214 établissent que Kang connaît le patronyme. Aucune révélation sur Varden. Seraphina ne donne pas sa durée de vie devant Go. Le lien télépathique de Neven reste privé. Les cinq choix et la réponse libre du 220 distinguent le portrait familial de l’identité administrative. Huit scènes condensées, 215 et 220 intégraux. Vérification distante par le MJ. Prochaines bornes 225, 230 et 250.
