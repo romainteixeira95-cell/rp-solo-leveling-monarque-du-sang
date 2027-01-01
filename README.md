@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 240 · Entre deux battements** · Trois ans avant le double donjon.
+**Chapitre 245 · Les petits caractères** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -128,3 +128,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 231 à 235](CHAPITRES/231-235.md)
 
 [Chapitres 236 à 240](CHAPITRES/236-240.md)
+
+[Chapitres 241 à 245](CHAPITRES/241-245.md)

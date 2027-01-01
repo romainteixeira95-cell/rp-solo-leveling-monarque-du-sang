@@ -237,3 +237,9 @@ Au 229, les détails des canines et des ongles sont parfois peu lisibles. Les fi
 ![Vlad et Lilith, bracelets assortis, cliché privé corrigé](IMAGES/Vlad-Lilith-237.png)
 
 ![Kim Ha-yoon, illustration hors récit](IMAGES/Kim-Ha-yoon-237.png)
+
+## Chapitre 243 · Coucher du soleil à Séoul
+
+![Vlad, ses treize enfants et Neven avant l’arrivée des Roses](IMAGES/Seoul-crepuscule-243.png)
+
+Expressions individualisées. Les deux lignes de noms suivent les rangées. Fiches prioritaires pour les tailles, les canines et les ongles peu lisibles à cette échelle.
