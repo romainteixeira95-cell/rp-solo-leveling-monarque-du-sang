@@ -138,5 +138,6 @@
 | P131 | [Han Ji-won](FICHES/P131.md) | Entretien administratif | Environ 40 ans | Chapitre 261 |
 | P132 | [Premier collègue de Han Ji-won](FICHES/P132.md) | Entretien administratif | Inconnu | Chapitre 261 |
 | P133 | [Second collègue de Han Ji-won](FICHES/P133.md) | Entretien administratif | Inconnu | Chapitre 261 |
+| P134 | [Guitariste de rue](FICHES/P134.md) | Musicien à Séoul | Inconnu | Chapitres 279–280 |
 
 Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P134.

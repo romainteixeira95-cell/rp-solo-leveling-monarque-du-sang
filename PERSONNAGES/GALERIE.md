@@ -265,3 +265,8 @@ Illustrations de scène. Les deux vues du salon ne constituent pas deux séances
 ### Chapitres 251 à 255
 
 [Les cinq Roses en tenue de nuit avec Vlad](IMAGES/Roses-nuit-252.png) · Chapitre 252. Le bracelet de Vlad se porte à gauche malgré le dessin.
+
+
+### [280 · Vlad parmi les spectateurs](../CHAPITRES/276-280.md)
+
+![Vue d’ensemble](IMAGES/Seoul-guitariste-280.png)

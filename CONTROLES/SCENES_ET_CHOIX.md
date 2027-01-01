@@ -455,3 +455,8 @@ Relecture MJ et contrôle indépendant confrontés. Début 261 corrigé et 262 e
 ## 275 · Relecture et réapplication 271–275
 
 [Scènes et menus](../CHAPITRES/271-275.md). 270 → 1-3-5. 271 → les cinq. 272 → ellipse libre, menu non joué. 273 → 1 et 2. 274 → 1, 2 et 4. 14 portraits avant l’ellipse, démarches pour les 19 terminées ensuite. Distinction entre données du J9 et état actif, ventes simulées séparées du prix de l’or. Contrôle du tutoiement, absence de surnom de couple, pas de sortie promise à Lilith ni de douche, trois messages sans réponse. 15 h proposé seulement. Cycles 5/5, 5/5, 5/10, 25/50. Prochain double contrôle 280.
+
+
+## Double contrôle 271–280
+
+[271–275](../CHAPITRES/271-275.md) : 1-3-5, tous, ellipse libre, 1-2, 1-2-4. Photographies et démarches achevées, sortie à deux proposée, aucune sortie promise à Lilith. [276–280](../CHAPITRES/276-280.md) : réponse libre confirmant 15 h, 1-3 + rappel de liberté + 4, 1-2-3-4, correction à 1-3-4, puis 3 avec illustration. Le départ de Valéria à la charnière 278–279 est unique. Contrôle MJ confronté à la relecture indépendante. Invitation et boulangerie écartées. 39 minutes avant Choi. Solde inchangé. Choix 1 à 3 alternatifs. Illustration panoramique avec bracelet gauche, détails fins des canines et ongles non discernables. 5/5, 5/5, 10/10, 30/50.

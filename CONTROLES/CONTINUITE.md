@@ -38,3 +38,8 @@ Jour 9, 10 h 24, petit salon de la résidence. Vlad paraît 23 ans et demande 25
 ## [271–275](../CHAPITRES/271-275.md)
 
 Jour 16, 8 h 16, chambre de Vlad à la résidence temporaire de Séoul. Vlad au lit avec Lilith et Katerina. Sortie à deux acceptée pour aujourd’hui, départ à 15 h proposé par Katerina, pas encore confirmé. Destination secrète. Aucun engagement de sortie avec Lilith. Messages de Valéria, Évangéline et Choi sans réponse. Menu 275 en attente. Démarches achevées pendant l’ellipse. Premier appel à Lilith effectué. Dates et répartition du 269 corrigé en vigueur. Aucune sortie de fonds nouvelle au réveil.
+
+
+## [276–280](../CHAPITRES/276-280.md)
+
+J16, 9 h 21, Séoul. Vlad seul parmi les spectateurs du guitariste P134. T-shirt blanc, pantalon noir, baskets noires, bracelet gauche. Le musicien demande au public de choisir la suite. Menu 280 en attente. Aucun don, aucun itinéraire consulté. Adresse reçue, entrée principale de la guilde pour Choi à 10 h, surprise avec Katerina à 15 h. Valéria sortie de son côté. Les enfants prennent leurs initiatives dans les règles. Évangéline informée, non invitée. Boulangerie annulée.

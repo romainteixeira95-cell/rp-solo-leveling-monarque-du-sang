@@ -69,3 +69,8 @@ Vente à Kang terminée pour les 2 kg à 92 000 000 ₩. 998 lingots préparés 
 - 5 diamants à 3 200 000 et 3 à 4 800 000, soit 30 400 000 ₩. Sélection restante simulée 2 992, stock privé 1 849 992, échantillons inclus une seule fois. Ni adamantine ni cristaux vendus.
 - Vêtements Katerina 1 350 000, Morgana 1 180 000, Astrid 1 050 000, Freyja 1 320 000, Sigrid 950 000. Livres 1 540 000, alimentation 2 350 000, loisirs 760 000, quotidien 500 000. Total 11 000 000 ₩.
 - 20 000 000 détenus + 122 400 000 de ventes − 46 361 900 remboursés à Go − 11 000 000 = 85 038 100 ₩ prévisionnels. Aucun argent de poche déduit. Bilan prêt, pas encore présenté à Vlad.
+
+
+## [277–280](CHAPITRES/276-280.md) · J16
+
+Évangéline présente le bilan de 85 038 100 ₩. Dettes réglées. 8 diamants vendus. Les 5 expertisés par Choi ne constituent pas une vente supplémentaire. Pureté excellente, aucune propriété magique détectée. Adamantine estimée 180 à 250 M ₩/kg, compatibilité à tester. Premier cristal hors plage, second test interrompu. Aucune vente de ces matériaux. Aucun don au 280.
