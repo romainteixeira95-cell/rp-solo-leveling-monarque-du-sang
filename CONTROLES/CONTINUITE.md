@@ -21,3 +21,10 @@ Avant chaque scène, retrouver le dernier échange pertinent pour chaque sujet e
 ## [262](../CHAPITRES/262.md) · Après le 261 corrigé
 
 Jour 9 · 10 h 06 · Séoul, petit salon de la résidence familiale. Han Ji-won envisage un statut exceptionnel de résidents étrangers sous garantie de l’Association. La reconnaissance diplomatique reste une possibilité. Nyssara va demander à Morgrath les archives de la lignée royale. Elle attend la réponse mentale de Vlad sur une attestation de souveraineté. Aucun choix du menu 262 joué. Ne pas rejouer le café ni la demande des archives. Validation visuelle HRP sans transformation dans le salon.
+
+
+## [263–265](../CHAPITRES/263-265.md)
+
+Jour 9, 10 h 11, petit salon à Séoul. Vlad refuse la voie diplomatique, toute entrée étrangère à Varden, les sollicitations d’accords et la diffusion des origines. Il demande de laisser son titre hors des dossiers. Attestation demandée au 263 puis annulée auprès de Nyssara au 265. La demande d’archives demeure, aucune remise autorisée. Go doit vérifier la diffusion du rapport de Choi et communiquer le nombre en privé. Han va soumettre la demande confidentielle. Aucun accord administratif acquis. Les Roses n’ont pas été sollicitées. Han demande comment les naissances sont datées à Varden. Menu 265 en attente.
+
+[Choi et le rapport au périmètre](../CHAPITRES/029-033.md) · [Liaison avec Go](../CHAPITRES/034-038.md). Distinguer présence à Varden, récit entendu et accès à un rapport.

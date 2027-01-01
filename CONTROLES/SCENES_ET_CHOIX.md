@@ -440,3 +440,8 @@ Relecture MJ et contrôle indépendant concordants, y compris scène et menu 260
 Le contrôle 260 a manqué la rencontre du 245 en se concentrant sur les dix derniers chapitres. La directive 214 existait déjà. Appliquer désormais le [contrôle avant rédaction et avant envoi](../AGENTS.md) avec les [antécédents sourcés](CONTINUITE.md). Vérification thématique des 55 archives 1–260, du 261 dans le chat, de la reprise, du patrimoine et des fiches de la famille, de Go et de Katerina. Certaines archives sont des synthèses. Aucune certification mot à mot des échanges absents.
 
 Écarts et corrections au [261](../CHAPITRES/261.md). Nom et patronyme déjà fixés, lieu et ordre de l’entretien rétablis, distinction entre proposition de prêt et activation réelle. Au 260, présentation collective avec retrouvailles pour Katerina. Le menu 261 non joué est retiré. Contrôle HRP hors compteur, aucune échéance déplacée.
+
+
+## 261 à 265 · Relecture au 265
+
+261 corrigé à la résidence, ancien menu exclu. Seule une synthèse du 261 corrigé et du 262 est disponible pour le début du lot. Les deux séries 1-2-3-4-5 mènent au 262 puis au 263. Le refus libre du 263 écarte les cinq options, dont le contact des Roses. Au 264 les cinq choix joués conduisent au [265](../CHAPITRES/263-265.md). Annulation limitée à l’attestation. Correction avant diffusion du 265, aucune estimation inventée du nombre de témoins. Question ouverte sur les dates, ni choix de date ni acceptation de la demande. Les documents et les lignes ne sont pas confirmés. Compteurs 5/5, 5/5, 5/10 et 15/50. Prochain double contrôle au 270.

@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 262 · Le sceau d’un souverain** · Trois ans avant le double donjon.
+**Chapitre 265 · Ce qui restera entre nous** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -138,3 +138,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [Chapitres 256 à 260](CHAPITRES/256-260.md)
 
 [Chapitre 261 · Pause HRP et rectification](CHAPITRES/261.md) · [Continuité](CONTROLES/CONTINUITE.md)
+
+[262](CHAPITRES/262.md) · [263 à 265](CHAPITRES/263-265.md)
