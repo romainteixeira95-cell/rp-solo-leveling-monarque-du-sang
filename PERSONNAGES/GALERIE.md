@@ -209,3 +209,11 @@ Vue panoramique avant le discours. Les treize enfants sont présents dans le ré
 
 
 Version 2 proposée après correction HRP des expressions. La première version, aux sourires uniformes, est écartée des références.
+
+## Jardin de Séoul · Jour 8 · Chapitres 221 et 222
+
+🔵 P000 à P013 et P068. Go Gunhee derrière l’objectif. Repères de noms ajoutés à l’illustration. Les tailles des fiches priment sur la perspective et les poses. La première épreuve sans le nom de Vlad est écartée. Ces portraits de famille ne sont pas des photographies administratives.
+
+![Vlad à 23 ans, Lilith dans ses bras, près du pont](IMAGES/Seoul-famille-221.png)
+
+![Vlad sous son apparence temporaire de 50 ans, coiffé par Évangéline](IMAGES/Seoul-famille-222.png)
