@@ -80,3 +80,6 @@ Vente à Kang terminée pour les 2 kg à 92 000 000 ₩. 998 lingots préparés 
 
 
 [286–290](CHAPITRES/286-290.md) · Choi conditionne une négociation sur 10 kg à la vérification des runes. Aucune offre ferme. Essais de la guilde estimés à 48 M ₩, dépenses non engagées par Vlad. Échantillon de 1 kg déjà compté. Cristaux à 99,98 % et 99,99 % de pureté estimée, valeurs inconnues. Solde 85 033 100 ₩.
+
+
+[291–295](CHAPITRES/291-295.md) · Nomenclature confidentielle au 293, aucun prélèvement comptabilisé. 0,8 kg d’adamantine estimés à 144–200 M ₩, coût complet inconnu. Projet d’investissement de 800 M à 1,2 Md ₩ par unité sous conditions, une puis quatre supplémentaires possibles. Aucun prêt accepté, aucune commande. Solde 85 033 100 ₩.

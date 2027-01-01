@@ -1,6 +1,6 @@
 # Solo Leveling · Le Monarque du Sang
 
-**Chapitre 290 · La ligne de trop** · Trois ans avant le double donjon.
+**Chapitre 295 · Une seule chauffe** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -150,3 +150,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [281–285 · Seo-ah et arrivée à la guilde](CHAPITRES/281-285.md)
 
 [286–290 · Essais sur l’adamantine](CHAPITRES/286-290.md)
+
+[291–295 · Prototype de forge](CHAPITRES/291-295.md)

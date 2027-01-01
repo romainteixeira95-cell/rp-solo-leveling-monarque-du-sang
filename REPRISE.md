@@ -1,6 +1,6 @@
-# Reprise active · Chapitre 290 · La ligne de trop
+# Reprise active · Chapitre 295 · Une seule chauffe
 
-Jour 16 · 290 scènes jouées. Départ trois ans avant le double donjon.
+Jour 16 · 295 scènes jouées. Départ trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom complet donné par son père — Vladimir Țepeș, usuellement Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -34,7 +34,7 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Choi lui apprend la célébrité de Dracula au 13. Au 239 il observe des couvertures sans lire les ouvrages en entier. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 290 · La ligne de trop
+## Chapitre 295 · Une seule chauffe
 
 [Chapitre 261 rectifié](CHAPITRES/261.md) · [Décisions à vérifier avant chaque scène](CONTROLES/CONTINUITE.md) · [Contrôles](CONTROLES/SCENES_ET_CHOIX.md)
 
@@ -42,7 +42,7 @@ Directive HRP au chapitre 177. Proposer jusqu’à cinq choix numérotés et cum
 
 Depuis plusieurs siècles, les cinq Roses sont les maîtresses de Vlad. Aucune n’est son épouse. Toutes connaissent l’existence des autres, certaines peuvent ressentir de la jalousie. Les treize enfants connaissent leur relation. Chacune a ses appartements au château, peut rejoindre spontanément Vlad chez lui et décide librement de ses rencontres. Tutoiement et prénom en privé, vouvoiement en public. Vlad a dit à Katerina qu’il ferait venir les cinq Roses une fois sa famille installée sur Terre et passerait du temps avec elles. Première visite effective au 243, sans divulgation du sommet. Les six ont établi une liaison mentale volontaire, privée ou collective, révocable, sans lecture des pensées, prévue pour fonctionner entre dimensions, testée localement avec les Roses. Fête et moment privé passés au J2. [Portrait validé](PERSONNAGES/IMAGES/Roses-de-Varden.png).
 
-[286–290](CHAPITRES/286-290.md) · J16, 10 h 14, salle d’essais de la guilde à Séoul réservée jusqu’à 11 h. Vlad, Choi, Park Ji-eun et Balthazar. Portail refermé après la venue de Balthazar. Il demande le relevé thermique antérieur au mage. Réponse et menu 290 en attente. Dispositif en préparation, transmission interdite sans nouvel ordre. Origine et réserves confidentielles. Choi autorisé à joindre Go pour de nouvelles mesures, appel non confirmé. Aucune vente, aucun débit. Katerina à 15 h. T-shirt blanc, pantalon noir, baskets noires, bracelet gauche. Seo-ah sur KakaoTalk, quatre photos reçues, accord pour le portrait de profil dans son portfolio, elle promet des nouvelles. Aucune publication constatée. Valéria sortie de son côté, Évangéline non invitée.
+[291–295](CHAPITRES/291-295.md) · J16, 10 h 31, salle d’essais réservée jusqu’à 11 h. Vlad, Choi, Balthazar, Park et Han Dae-sik. Prototype autorisé après analyses avec quatre artisans supplémentaires, début non confirmé. Balthazar estime le premier cristal exceptionnel probablement suffisant pour une chauffe sous réserve du débit. Second indéterminé. Quatre cristaux supérieurs intégrés distincts, détail privé. Anneau amovible proposé, économies à mesurer. Prêt de deux rang A contre reçu en attente. Aucune commande, aucun essai sur les deux échantillons exceptionnels dans le four. Visite proposée, pas encore jouée. Menu 295 en attente. Dispositif en préparation, transmission interdite sans nouvel ordre. Origine et réserves confidentielles. Choi autorisé à joindre Go pour de nouvelles mesures, appel non confirmé. Aucune vente, aucun débit. Katerina à 15 h. T-shirt blanc, pantalon noir, baskets noires, bracelet gauche. Seo-ah sur KakaoTalk, quatre photos reçues, accord pour le portrait de profil dans son portfolio, elle promet des nouvelles. Aucune publication constatée. Valéria sortie de son côté, Évangéline non invitée.
 
 Vente à Kang finalisée et ventes supplémentaires organisées. Projets individuels des enfants. Roses libres de circuler entre Varden et la Terre, certaines recherchent une activité. Papa ou Père même en public. Vlad explore librement. Documents terminés pour les 19, comptes et cartes opérationnels selon les âges, téléphones actifs, premier appel réservé à Lilith effectué. Confidentialité respectée. Vlad a 25 ans sur ses documents, paraît 23 ans. Noé et Lilith sont déclarés enfants, les onze autres frères et sœurs. Anniversaires du 270 retenus. Argent de poche selon l’âge à chiffrer. Vlad pratiquement inconnu du public. Photo des bracelets sur son chevet. [Bilan présenté au 277](PATRIMOINE.md) de 85 038 100 ₩, puis 5 000 ₩ donnés au guitariste. Solde 85 033 100 ₩.
 
@@ -58,12 +58,12 @@ Portail du trésor fermé au 196. Choi parti au 198 avec les échantillons remis
 
 Les sept projections ont disparu. Sceau levé et portail rouge fermé, aucune protection de remplacement. Les aînés se relaieront. Projet de maison en montagne avec dix-neuf chambres dont cinq pour les Roses. Apprentissage des portails envisagé, sans transmission pour le moment. Régence collégiale en exercice, arbitrage de Vlad. Liaison des 18 active, échanges Vlad et quatre régents confirmés entre dimensions. Barrière expressément refusée, surveillance confiée aux régents. Aucun savoir du sommet transmis aux humains au-delà de la levée du sceau. Promesses maintenues envers Lilith et Alaric, soleil miniature, araignées et légitime défense à suivre.
 
-**Suivi synchronisé · chapitre 290**
+**Suivi synchronisé · chapitre 295**
 
-- 💾 Sauvegarde 5/5 · prochaine au 295
-- 📖 Réapplication des règles 5/5 · prochaine au 295
-- 🔍 Double contrôle 10/10 · prochain au 300
-- 📊 Audit et vérification 40/50 · prochain au 300
+- 💾 Sauvegarde 5/5 · prochaine au 300
+- 📖 Réapplication des règles 5/5 · prochaine au 300
+- 🔍 Double contrôle 5/10 · prochain au 300
+- 📊 Audit et vérification 45/50 · prochain au 300
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 

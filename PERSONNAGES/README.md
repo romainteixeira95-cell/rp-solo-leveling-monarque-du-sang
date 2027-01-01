@@ -144,7 +144,7 @@
 | P137 | [Premier chasseur du hall](FICHES/P137.md) | Visiteur | À établir | Chapitre 284 |
 | P138 | [Second chasseur du hall](FICHES/P138.md) | Visiteur | À établir | Chapitre 284 |
 | P139 | [Park Ji-eun](FICHES/P139.md) | Responsable des analyses de mana | Environ 35 ans | 285–286 |
-| P140 | [Responsable de la forge](FICHES/P140.md) | Guilde des Chasseurs | Inconnu | 289 |
+| P140 | [Han Dae-sik](FICHES/P140.md) | Responsable de la forge de la guilde | Environ 50 ans | 289, nommé au 293 |
 | P141 | [Mage de feu des essais](FICHES/P141.md) | Essais d’adamantine | Inconnu | 286 |
 
 Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P142.

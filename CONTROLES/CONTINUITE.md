@@ -53,3 +53,8 @@ Jour 16, 9 h 58. Vlad seul avec Choi devant l’ascenseur ouvert dans le hall pu
 ## [286–290](../CHAPITRES/286-290.md)
 
 J16, 10 h 14, salle d’essais de la guilde à Séoul réservée jusqu’à 11 h. Vlad, Choi, Park Ji-eun et Balthazar. Portail refermé après la venue de Balthazar. Il demande le relevé thermique antérieur au mage. Réponse et menu 290 en attente. Dispositif en préparation, transmission interdite sans nouvel ordre. Origine et réserves confidentielles. Choi autorisé à joindre Go pour de nouvelles mesures, appel non confirmé. Aucune vente, aucun débit. Katerina à 15 h. Park connaît le principe des runes et a vu le portail. Choi connaît Balthazar depuis le 57. Nul accord de démonstration ou de transmission.
+
+
+## [291–295](../CHAPITRES/291-295.md)
+
+J16, 10 h 31, salle d’essais réservée jusqu’à 11 h. Vlad, Choi, Balthazar, Park et Han Dae-sik. Prototype autorisé après analyses avec quatre artisans supplémentaires, début non confirmé. Balthazar estime le premier cristal exceptionnel probablement suffisant pour une chauffe sous réserve du débit. Second indéterminé. Quatre cristaux supérieurs intégrés distincts, détail privé. Anneau amovible proposé, économies à mesurer. Prêt de deux rang A contre reçu en attente. Aucune commande, aucun essai sur les deux échantillons exceptionnels dans le four. Visite proposée, pas encore jouée. Menu 295 en attente. Délai de quatre jours optimiste hors essais. Dispositif de démonstration distinct. Katerina à 15 h.

@@ -470,3 +470,8 @@ Relecture MJ et contrôle indépendant confrontés. Début 261 corrigé et 262 e
 ## 290 · Double contrôle [281–285](../CHAPITRES/281-285.md) et [286–290](../CHAPITRES/286-290.md)
 
 Relecture MJ et retour indépendant confrontés aux choix. 3-4-5, 1-2-3, 1-2-3-4 avec photos, 1-5, 1-2. Débit unique 5 000 ₩. Portfolio autorisé, quatre photos. Arrivée seul à 9 h 57. 1-2-4 résolu en deux temps, réponse libre avant contact, 1-2-5, 1-2-4-5 puis télépathie et 4. Présences et sources vérifiées. Retenu du contrôle indépendant : retrouvailles pour Choi, pas de question répétée sur la confidentialité, distinction entre appel autorisé et effectué. Le portail ne vaut pas autorisation de livrer. 24 + 16 + 8 = 48 M ₩ prévisionnels pour la guilde. 5/5, 5/5, 10/10, 40/50. Audit et double contrôle au 300.
+
+
+## 295 · Relecture [291–295](../CHAPITRES/291-295.md)
+
+290 → 1-2-3. 291 → 1-2-4-5 et remarque libre. 292 → 1-2-5. 293 → 1-2-3. 294 → question sur les échantillons fournis et choix 5. Comparaison avec les mesures du 288 et le bilan privé du 293. Le premier relevé plafonné ne garantit aucune durée et le second essai reste interrompu. Coûts privés maintenus hors échange public. Aucune acceptation implicite du prêt ou de la modification du four. Han identifié sous P140. 5/5, 5/5, 5/10, 45/50. Audit et double contrôle au 300.
