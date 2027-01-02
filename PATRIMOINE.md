@@ -118,3 +118,6 @@ Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière p
 
 
 [346–350](CHAPITRES/346-350.md) · D13, don au 348. Une épée courte choisie, paire de dagues, veste noire ajustée, protège-bras, jambières et bottes. Valeur estimée par Choi 95 M ₩. Veste brune, seconde épée et outils exclus. Aucun mouvement de trésorerie, solde 85 033 100 ₩. E16 non chiffré, aucun versement.
+
+
+[361–365](CHAPITRES/361-365.md) · Nero annonce 27 parties à 500 ₩, soit 13 500 ₩ pour le dragon. Dépense déjà faite, compte payeur inconnu, aucun débit supplémentaire imputé à Vlad.

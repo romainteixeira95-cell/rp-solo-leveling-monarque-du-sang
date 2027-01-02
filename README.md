@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 360 · Le premier virage** · Trois ans avant le double donjon.
+**Chapitre 365 · La photo de travers** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -195,3 +195,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [356–360](CHAPITRES/356-360.md) · Le premier virage · J16, 19 h 15.
+
+
+[361–365](CHAPITRES/361-365.md) · La photo de travers · J16, 20 h 02.

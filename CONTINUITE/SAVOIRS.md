@@ -25,6 +25,9 @@
 | K18 | Vlad | 350, confection de la ceinture expliquée par Katerina | Destination révélée au 353 |
 | K19 | Vlad | 355, messages de Jinwoo et Choi, échanges privés avec Balthazar et Alaric | Lilith voit la photo en hanbok |
 | K20 | Valéria | 360, entend Alaric demander une patinoire | Aucune réception de la conversation mentale privée |
+| K21 | Famille à table | 365, photos des hanboks et 27 parties de Nero dont une victoire | Aucun saut organisé |
+
+[2 janvier 2027 · 361–365](../CHAPITRES/361-365.md)
 
 [2 janvier 2027 · 356–360](../CHAPITRES/356-360.md)
 

@@ -22,6 +22,9 @@
 | S16 | 349–350 | Tissu bleu nuit choisi la veille, explication de la ceinture | Défi achevé au 351 |
 | S17 | 355 | Fours, appareils, mines, passerelle, tarifs partiels | Relevé et devis presse attendus |
 | S18 | 358–360 | Vacances et intérêt d’Alaric pour la vitesse sur glace | Course proposée par Valéria, aucune sortie fixée |
+| S19 | 361–365 | Journées racontées, photos montrées, avis sur Terre | Lyria demande comment dessiner Aureval |
+
+[2 janvier 2027 · 361–365](../CHAPITRES/361-365.md)
 
 [2 janvier 2027 · 356–360](../CHAPITRES/356-360.md)
 

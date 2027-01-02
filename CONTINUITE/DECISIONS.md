@@ -19,6 +19,9 @@
 | D13 | 348 | Don du lot sélectionné à Jinwoo, coordonnées échangées | Pas de remboursement ni de second transfert |
 | D14 | 351–354 | Dessin confié à Katerina, rendez-vous terminé | Robe encore à confectionner |
 | D15 | 360 | Alaric de retour par portail | Aucun changement permanent de fonction |
+| D16 | 364 HRP | Katerina répond directement à Vlad en le tutoyant | Respecter le destinataire même en groupe |
+
+[2 janvier 2027 · 361–365](../CHAPITRES/361-365.md)
 
 [2 janvier 2027 · 356–360](../CHAPITRES/356-360.md)
 

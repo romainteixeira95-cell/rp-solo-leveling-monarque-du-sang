@@ -102,3 +102,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [356–360](../CHAPITRES/356-360.md) · Alaric laisse les dossiers à Varden. Vacances, exception limitée aux urgences. Valéria entend la demande de patinoire. Neven P068 par télépathie au 357.
+
+
+[361–365](../CHAPITRES/361-365.md) · Réponse privée ou collective selon le destinataire réel. Photos montrées au 365, dessin de Lilith attendu et page d’Aureval ouverte.

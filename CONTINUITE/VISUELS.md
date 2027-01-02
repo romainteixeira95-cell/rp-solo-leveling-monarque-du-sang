@@ -1269,3 +1269,6 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 
 [351–355](../CHAPITRES/351-355.md) · P095 · [Robe future, face et dos](../PERSONNAGES/IMAGES/Katerina-352.png). Illustration du projet uniquement.
+
+
+[361–365](../CHAPITRES/361-365.md) · [Dîner 363](../PERSONNAGES/IMAGES/Diner-363.png) · Illustration de scène avec le carnet de Lyria. Ne remplace pas les portraits.
