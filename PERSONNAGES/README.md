@@ -156,7 +156,7 @@
 | P149 | [Technicien de l’Association aux relevés locaux](FICHES/P149.md) | Évaluation | À établir | 329 |
 | P150 | [Technicien aux relevés en Arcans](FICHES/P150.md) | Évaluation | À établir | 329 |
 | P151 | [Assistante de la salle d’évaluation](FICHES/P151.md) | Association | À établir | 333 |
-| P152 | [Volontaire E · minimum](FICHES/P152.md) | Association | À établir | 334 |
+| P152 | [Sung Jinwoo](FICHES/P152.md) | Chasseur de rang E | À établir | 334 et 336 corrigés |
 | P153 | [Volontaire E · moyenne basse](FICHES/P153.md) | Association | À établir | 334 |
 | P154 | [Volontaire E · moyenne haute](FICHES/P154.md) | Association | À établir | 334 |
 | P155 | [Volontaire D · moyenne basse](FICHES/P155.md) | Association | À établir | 335 |

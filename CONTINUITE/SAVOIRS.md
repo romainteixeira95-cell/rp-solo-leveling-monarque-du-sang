@@ -16,6 +16,9 @@
 | K09 | Choi | 329, Vlad évoque Eldarion | Rencontre non établie |
 | K10 | Techniciens | 330, fonctionnement et relevés | Origine de Varden non divulguée |
 | K11 | Go et équipe de mesure, 335 | Chevauchement des réserves D et C observé | Aucun seuil ni cause établis |
+| K12 | Vlad | 336, P152 se présente comme Sung Jinwoo | Pas de connaissance de sa vie privée |
+
+[Correction du 2 janvier 2027](../CHAPITRES/336.md)
 
 [2 janvier 2027 · 331–335](../CHAPITRES/331-335.md)
 

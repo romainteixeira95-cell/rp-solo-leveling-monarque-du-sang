@@ -11,5 +11,8 @@
 | R05 | 301, trois jours présumés acceptés | Accord retiré des synthèses au 310 | Aucun blocage de stock |
 | R06 | 303, deux blondes confondues et ordre des choix inversé | P142 sportive, P143 combattante | Contrôler image, nom, équipement et ordre réel |
 | R07 | 301–302, sources partielles | Garder la lacune visible | Refuser toute certification intégrale du mot à mot |
+| R08 | 334–336, attribution de P152 à Kim Dong-hyun et ancien relevé 112 Ar, 9 Ar/s | Remplacés avec accord HRP par Sung Jinwoo, 48 Ar, 4 Ar/s | Un seul participant, aucun double test, P144 distinct |
+
+[Correction du 2 janvier 2027](../CHAPITRES/336.md)
 
 [Table des sujets](../CONTROLES/CONTINUITE.md) · [Contrôles par lot](../CONTROLES/SCENES_ET_CHOIX.md) · [Atelier 316–320](../CHAPITRES/316-320.md) · [Comptes](../PATRIMOINE.md) · [Lois](../ROYAUME.md)

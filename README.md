@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 335 · Cinquante Arcans d’écart** · Trois ans avant le double donjon.
+**Chapitre 336 · Au-delà des chiffres** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -177,3 +177,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [331–335](CHAPITRES/331-335.md) · J16, 14 h 21, salle privée de l’Association à Séoul. Onze profils sur vingt testés en complément des six du 330. P157 D maximum 2 680 Ar et 204 Ar/s, P158 C minimum 2 630 Ar et 241 Ar/s. Réserve seule insuffisante. Reprendre au menu 335. Go disponible jusqu’à 14 h 30. Test confidentiel toujours en attente du départ des volontaires.
+
+
+[336 corrigé](CHAPITRES/336.md) · J16, 14 h 22. Vlad vient de saluer Sung Jinwoo (P152), qui se présente et demande si Vlad voulait lui parler de son résultat. Reprendre au menu 336. Aucun choix du 336 joué.

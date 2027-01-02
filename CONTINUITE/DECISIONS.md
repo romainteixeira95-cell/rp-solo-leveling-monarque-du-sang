@@ -13,6 +13,9 @@
 | D07 | 322–324, accord de Vlad | Yu-ri peut refaire la mesure et venir au rendez-vous | Ne pas rejouer le premier test |
 | D08 | 329–330 | Déjeuner payé par Choi, six essais effectués | Conserver les mesures du matin |
 | D09 | 331–335 | Onze essais complémentaires réalisés sur vingt profils | Six initiaux séparés, S hors échelle |
+| D10 | Accord HRP au 336 | P152 désigne Jinwoo dès le 334 | Autres valeurs et compteurs préservés |
+
+[Correction du 2 janvier 2027](../CHAPITRES/336.md)
 
 [2 janvier 2027 · 331–335](../CHAPITRES/331-335.md)
 

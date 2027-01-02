@@ -1212,9 +1212,9 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 [Fiche](../PERSONNAGES/FICHES/P151.md) · Aucun portrait validé. Apparence non établie.
 
-## P152 · Volontaire E · minimum
+## P152 · Sung Jinwoo
 
-[Fiche](../PERSONNAGES/FICHES/P152.md) · Aucun portrait validé. Apparence non établie.
+[Fiche](../PERSONNAGES/FICHES/P152.md) · [336 corrigé](../CHAPITRES/336.md). Mince, traits juvéniles, cheveux noirs en bataille. Aucune apparence ultérieure. Aucun portrait local validé.
 
 ## P153 · Volontaire E · moyenne basse
 

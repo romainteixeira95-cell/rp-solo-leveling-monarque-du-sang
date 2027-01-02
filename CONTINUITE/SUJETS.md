@@ -16,6 +16,9 @@
 | S10 | Choi et Vlad, 327–329 | Famille, Vesperis, trésor, artisans, Eldarion | Aucune offre de transfert |
 | S11 | Association, 330 | Deux séries comparées | Étalonnage à approfondir |
 | S12 | 334–335 | Confidentialité proposée, compatibilité à mesurer arme en main | Aucun essai d’arme réalisé |
+| S13 | Vlad et Jinwoo, 336 | Salutation et présentation de Jinwoo | Vlad n’a pas encore répondu |
+
+[Correction du 2 janvier 2027](../CHAPITRES/336.md)
 
 [2 janvier 2027 · 331–335](../CHAPITRES/331-335.md)
 

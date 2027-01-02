@@ -507,3 +507,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [331–335](../CHAPITRES/331-335.md) · 2 janvier 2027. Relecture 331–335, méthode E évolution 13. Demande libre après 330, pause documentaire sans scène, 123, 3, 1234, 1234. Les deux derniers menus distincts sont résolus une fois. 3 E et 8 autres profils, 9 manquants. D et C, 50 Ar et 37 Ar/s en sens opposés. Le dialogue répond à la crainte de recrutement du 334 sans imposer de politique. Prêt non exécuté, aucun test de Go. 9 minutes avant la réunion. Prochain double contrôle 340. Réserve 301–302 maintenue.
+
+
+[336 corrigé](../CHAPITRES/336.md) · Correction HRP du 2 janvier 2027. P152 rectifié au 334 et au 336. Aucun changement de mesure au 335. Le témoignage du premier chasseur E reste P144. Une seule scène 336, intervention libre au 335, aucun choix du 336. Sauvegarde exceptionnelle sans décalage du 340.
