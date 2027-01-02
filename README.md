@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 330 · Les deux échelles** · Trois ans avant le double donjon.
+**Chapitre 335 · Cinquante Arcans d’écart** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -174,3 +174,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [326–330](CHAPITRES/326-330.md) · J16, 13 h 44, salle privée de l’Association à Séoul. Six essais comparatifs effectués, E, D, C, B, Yu-ri et Choi. Aucune conversion générale établie. Go accepte un test confidentiel après le départ des volontaires. Tous encore présents, aucune mesure de Go. Reprendre au menu 330.
+
+
+[331–335](CHAPITRES/331-335.md) · J16, 14 h 21, salle privée de l’Association à Séoul. Onze profils sur vingt testés en complément des six du 330. P157 D maximum 2 680 Ar et 204 Ar/s, P158 C minimum 2 630 Ar et 241 Ar/s. Réserve seule insuffisante. Reprendre au menu 335. Go disponible jusqu’à 14 h 30. Test confidentiel toujours en attente du départ des volontaires.

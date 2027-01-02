@@ -15,6 +15,10 @@
 | E09 | Association, 321–324 | 13 h 30 confirmé avec quatre volontaires et Yu-ri | Six essais réalisés au 330, voir E11 |
 | E10 | Balthazar, 324 | Préparation de trois exemplaires demandée | Réception aux forges et transfert non établis |
 | E11 | Go, 330 | Accepte après le départ des volontaires | Confidentialité, mesure en attente |
+| E12 | Go et Balthazar, 334 | Prêt proposé d’un appareil coréen | Effacement préalable, aucun transfert |
+| E13 | 332–334 | Invitations S en préparation, Choi sollicite sa guilde, Yu-ri rédige | Aucun autre accord établi |
+
+[2 janvier 2027 · 331–335](../CHAPITRES/331-335.md)
 
 [2 janvier 2027 · 326–330](../CHAPITRES/326-330.md)
 

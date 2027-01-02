@@ -15,6 +15,9 @@
 | S09 | Vlad et Choi, 325 | Boricha recommandé | Commandé et servi au 326 |
 | S10 | Choi et Vlad, 327–329 | Famille, Vesperis, trésor, artisans, Eldarion | Aucune offre de transfert |
 | S11 | Association, 330 | Deux séries comparées | Étalonnage à approfondir |
+| S12 | 334–335 | Confidentialité proposée, compatibilité à mesurer arme en main | Aucun essai d’arme réalisé |
+
+[2 janvier 2027 · 331–335](../CHAPITRES/331-335.md)
 
 [2 janvier 2027 · 326–330](../CHAPITRES/326-330.md)
 

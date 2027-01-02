@@ -15,6 +15,9 @@
 | K09 | Vlad | 324, message mental de Balthazar sur la transmission | Aucun témoin présumé |
 | K09 | Choi | 329, Vlad évoque Eldarion | Rencontre non établie |
 | K10 | Techniciens | 330, fonctionnement et relevés | Origine de Varden non divulguée |
+| K11 | Go et équipe de mesure, 335 | Chevauchement des réserves D et C observé | Aucun seuil ni cause établis |
+
+[2 janvier 2027 · 331–335](../CHAPITRES/331-335.md)
 
 [2 janvier 2027 · 326–330](../CHAPITRES/326-330.md)
 

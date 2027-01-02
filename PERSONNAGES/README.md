@@ -155,5 +155,18 @@
 | P148 | [Serveuse du salon privé face à la guilde](FICHES/P148.md) | Restaurant | À établir | 324–325 |
 | P149 | [Technicien de l’Association aux relevés locaux](FICHES/P149.md) | Évaluation | À établir | 329 |
 | P150 | [Technicien aux relevés en Arcans](FICHES/P150.md) | Évaluation | À établir | 329 |
+| P151 | [Assistante de la salle d’évaluation](FICHES/P151.md) | Association | À établir | 333 |
+| P152 | [Volontaire E · minimum](FICHES/P152.md) | Association | À établir | 334 |
+| P153 | [Volontaire E · moyenne basse](FICHES/P153.md) | Association | À établir | 334 |
+| P154 | [Volontaire E · moyenne haute](FICHES/P154.md) | Association | À établir | 334 |
+| P155 | [Volontaire D · moyenne basse](FICHES/P155.md) | Association | À établir | 335 |
+| P156 | [Volontaire D · moyenne haute](FICHES/P156.md) | Association | À établir | 335 |
+| P157 | [Volontaire D · maximum](FICHES/P157.md) | Association | À établir | 335 |
+| P158 | [Volontaire C · minimum](FICHES/P158.md) | Association | À établir | 335 |
+| P159 | [Volontaire C · moyenne basse](FICHES/P159.md) | Association | À établir | 335 |
+| P160 | [Volontaire B · moyenne basse](FICHES/P160.md) | Association | À établir | 335 |
+| P161 | [Volontaire B · moyenne haute](FICHES/P161.md) | Association | À établir | 335 |
+| P162 | [Volontaire A · moyenne haute](FICHES/P162.md) | Association | À établir | 335 |
+| P163 | [Responsable du personnel de la guilde](FICHES/P163.md) | Association | À établir | 333 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P151.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P164.

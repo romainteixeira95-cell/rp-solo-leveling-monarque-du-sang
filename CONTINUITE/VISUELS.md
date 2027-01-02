@@ -1207,3 +1207,55 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 ## P150 · Technicien aux relevés en Arcans
 
 [Fiche](../PERSONNAGES/FICHES/P150.md) · Apparence inconnue, aucun portrait validé.
+
+## P151 · Assistante de la salle d’évaluation
+
+[Fiche](../PERSONNAGES/FICHES/P151.md) · Aucun portrait validé. Apparence non établie.
+
+## P152 · Volontaire E · minimum
+
+[Fiche](../PERSONNAGES/FICHES/P152.md) · Aucun portrait validé. Apparence non établie.
+
+## P153 · Volontaire E · moyenne basse
+
+[Fiche](../PERSONNAGES/FICHES/P153.md) · Aucun portrait validé. Apparence non établie.
+
+## P154 · Volontaire E · moyenne haute
+
+[Fiche](../PERSONNAGES/FICHES/P154.md) · Aucun portrait validé. Apparence non établie.
+
+## P155 · Volontaire D · moyenne basse
+
+[Fiche](../PERSONNAGES/FICHES/P155.md) · Aucun portrait validé. Apparence non établie.
+
+## P156 · Volontaire D · moyenne haute
+
+[Fiche](../PERSONNAGES/FICHES/P156.md) · Aucun portrait validé. Apparence non établie.
+
+## P157 · Volontaire D · maximum
+
+[Fiche](../PERSONNAGES/FICHES/P157.md) · Aucun portrait validé. Apparence non établie.
+
+## P158 · Volontaire C · minimum
+
+[Fiche](../PERSONNAGES/FICHES/P158.md) · Aucun portrait validé. Apparence non établie.
+
+## P159 · Volontaire C · moyenne basse
+
+[Fiche](../PERSONNAGES/FICHES/P159.md) · Aucun portrait validé. Apparence non établie.
+
+## P160 · Volontaire B · moyenne basse
+
+[Fiche](../PERSONNAGES/FICHES/P160.md) · Aucun portrait validé. Apparence non établie.
+
+## P161 · Volontaire B · moyenne haute
+
+[Fiche](../PERSONNAGES/FICHES/P161.md) · Aucun portrait validé. Apparence non établie.
+
+## P162 · Volontaire A · moyenne haute
+
+[Fiche](../PERSONNAGES/FICHES/P162.md) · Aucun portrait validé. Apparence non établie.
+
+## P163 · Responsable du personnel de la guilde
+
+[Fiche](../PERSONNAGES/FICHES/P163.md) · Aucun portrait validé. Apparence non établie.

@@ -504,3 +504,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [326–330](../CHAPITRES/326-330.md) · 2 janvier 2027. Relecture 326–330 et double contrôle 321–330. Demande libre, 12345, questions libres, pause et reprise sans incrément, 12345, 12, 123, 45, 1235, Eldarion et ellipse, 12345. Vérification MJ — un coffret, menu 329 consommé, pas de test de Go, pas de contrat. La plaisanterie de Choi reprend le gril du 326 sans divulguer la conversation privée. Contrôle indépendant — même ordre, deux séries conservées, aucune extrapolation de la récupération. Écart de 4 870 Ar et 80 Ar/s confirmé. Menu revu pour permettre à Yu-ri de répondre avant le départ. Réserve 301–302 maintenue.
+
+
+[331–335](../CHAPITRES/331-335.md) · 2 janvier 2027. Relecture 331–335, méthode E évolution 13. Demande libre après 330, pause documentaire sans scène, 123, 3, 1234, 1234. Les deux derniers menus distincts sont résolus une fois. 3 E et 8 autres profils, 9 manquants. D et C, 50 Ar et 37 Ar/s en sens opposés. Le dialogue répond à la crainte de recrutement du 334 sans imposer de politique. Prêt non exécuté, aucun test de Go. 9 minutes avant la réunion. Prochain double contrôle 340. Réserve 301–302 maintenue.
