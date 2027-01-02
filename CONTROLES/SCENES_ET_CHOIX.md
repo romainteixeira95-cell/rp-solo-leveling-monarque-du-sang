@@ -522,3 +522,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [351–355](../CHAPITRES/351-355.md) · Relecture 5/5 · Méthode E renforcée. 351 choix 1, 352 choix 1345 et illustration HRP, 353 choix 24, 354 ellipse, 355 choix 12345. Menu 355 ouvert. Aucun achat commercial, aucune livraison des appareils. Don maintenu, rémunérations distinctes. Réserve 301–302 maintenue. Double contrôle 5/10, audit 5/50.
+
+
+[356–360](../CHAPITRES/356-360.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Double contrôle 351–360, archives 351–355, fil 356–359 et projet du 360. MJ et agent indépendant concordent sur 1, 1345, 24, ellipse, 12345, 1, 45, parole puis 5, rappel libre, 12345. Écart corrigé au 357 selon P068 et 176–180, 211–220. Neven est le louveteau, contact mental sans filiation. Retour de Valéria à 19 h 12 conforme aux vingt minutes. Rivalité P001/P003 après question audible, choix de sortie intact. Invitation maintenue, aucun achat ni changement des comptes. Menu 360 ouvert. Réserve 301–302 maintenue.

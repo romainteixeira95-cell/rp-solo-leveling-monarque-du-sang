@@ -99,3 +99,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [351–355](../CHAPITRES/351-355.md) · Dessin et sortie clos. Tarif partiel et relevé des réserves à distinguer. Dîner à confirmer.
+
+
+[356–360](../CHAPITRES/356-360.md) · Alaric laisse les dossiers à Varden. Vacances, exception limitée aux urgences. Valéria entend la demande de patinoire. Neven P068 par télépathie au 357.

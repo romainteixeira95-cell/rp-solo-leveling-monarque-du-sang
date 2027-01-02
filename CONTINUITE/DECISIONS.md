@@ -18,6 +18,9 @@
 | D12 | 342 et 345 | Aller et retour de Balthazar accomplis | Deux portails fermés |
 | D13 | 348 | Don du lot sélectionné à Jinwoo, coordonnées échangées | Pas de remboursement ni de second transfert |
 | D14 | 351–354 | Dessin confié à Katerina, rendez-vous terminé | Robe encore à confectionner |
+| D15 | 360 | Alaric de retour par portail | Aucun changement permanent de fonction |
+
+[2 janvier 2027 · 356–360](../CHAPITRES/356-360.md)
 
 [2 janvier 2027 · 346–350](../CHAPITRES/346-350.md)
 

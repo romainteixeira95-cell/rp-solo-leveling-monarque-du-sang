@@ -2,15 +2,15 @@
 
 [Reprise active](../REPRISE.md) · [Conduite](../AGENTS.md) · [Sources de la migration](https://github.com/romainteixeira95-cell/rp-solo-leveling-monarque-du-sang/tree/8457330bbae2a7a058bfff31d42b12e8c68b8bbc)
 
-**Vlad · J16, 18 h 47 · Résidence** — [Chapitre 355 et menu ouvert](../CHAPITRES/351-355.md). Les cinq choix du 354 ont été joués.
+**Vlad · J16, 19 h 15 · Résidence** — [Chapitre 360 et menu ouvert](../CHAPITRES/356-360.md). Les cinq choix du 359 ont été joués.
 
-| À vérifier | État au 355 |
+| À vérifier | État au 360 |
 |---|---|
-| Présences | Vlad, Katerina et Lilith à la résidence. Dîner proposé, retours en attente. |
+| Présences | Cuisine avec Vlad, Katerina, Lilith, Valéria et Alaric, arrivé sans dossiers. Neven attendu, arrivée non jouée. |
 | Mesures | Six essais initiaux et onze complémentaires. P152 rectifié à 48 Ar, 4 Ar/s et 89,4 %. Manquent E max., D min., C moyenne haute et max., B min. et max., A min., moyenne basse et max. Aucune conversion générale. |
 | Argent | 85 033 100 ₩. Équipement donné à Jinwoo. Rémunération des essais à fixer. |
-| Agenda | Go propose demain pour son test privé, horaire à confirmer. Sortie terminée, dîner proposé, deux cristaux demain à 9 h. |
-| Cycles | Sauvegarde et relecture 5/5, double contrôle 5/10, audit 5/50. Prochaines bornes 360 et 400. [Réserve 301–302](../CONTROLES/AUDIT-350.md) maintenue. |
+| Agenda | Go propose demain pour son test privé, horaire à confirmer. Sortie terminée, dîner à 19 h 30, patinage non décidé, deux cristaux demain à 9 h. |
+| Cycles | Sauvegarde et relecture 5/5, double contrôle 10/10, audit 10/50. Prochaines bornes 365, 370 et 400. [Réserve 301–302](../CONTROLES/AUDIT-350.md) maintenue. |
 
 [Table des sujets](../CONTROLES/CONTINUITE.md) · [Contrôles par lot](../CONTROLES/SCENES_ET_CHOIX.md) · [Atelier 316–320](../CHAPITRES/316-320.md) · [Comptes](../PATRIMOINE.md) · [Lois](../ROYAUME.md)
 

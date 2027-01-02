@@ -21,6 +21,9 @@
 | S15 | 343–345 | Familles et âge de Jinwoo abordés | Essais et remise réalisés aux 346–348 |
 | S16 | 349–350 | Tissu bleu nuit choisi la veille, explication de la ceinture | Défi achevé au 351 |
 | S17 | 355 | Fours, appareils, mines, passerelle, tarifs partiels | Relevé et devis presse attendus |
+| S18 | 358–360 | Vacances et intérêt d’Alaric pour la vitesse sur glace | Course proposée par Valéria, aucune sortie fixée |
+
+[2 janvier 2027 · 356–360](../CHAPITRES/356-360.md)
 
 [2 janvier 2027 · 346–350](../CHAPITRES/346-350.md)
 

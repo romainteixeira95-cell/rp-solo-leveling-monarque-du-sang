@@ -21,7 +21,10 @@
 | E15 | 342–345 | Ordre de récupération exécuté | Matériel présenté, aucune cession |
 | E16 | 348–349 | Essais rémunérés, messages et photos, sans risque supplémentaire | Montant, fréquence et versement en suspens |
 | E17 | 350, Katerina | Dessin reconnu, confection promise au 351 | Robe à réaliser |
-| E18 | 355 | Dîner proposé à la famille | 19 h 30 à confirmer |
+| E18 | 355 | Dîner confirmé au 356 | 19 h 30, arrivées progressives |
+| E19 | 360 | Alaric en vacances, travail interdit sauf urgence véritable | Les régents assurent le quotidien |
+
+[2 janvier 2027 · 356–360](../CHAPITRES/356-360.md)
 
 [2 janvier 2027 · 346–350](../CHAPITRES/346-350.md)
 

@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 355 · Une place à table** · Trois ans avant le double donjon.
+**Chapitre 360 · Le premier virage** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -192,3 +192,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [351–355](CHAPITRES/351-355.md) · Une place à table · J16, 18 h 47.
+
+
+[356–360](CHAPITRES/356-360.md) · Le premier virage · J16, 19 h 15.

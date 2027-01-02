@@ -24,6 +24,9 @@
 | K17 | Jinwoo | 348–349, limites expliquées par Balthazar et retours précisés par Vlad | Aucun rapport transmis |
 | K18 | Vlad | 350, confection de la ceinture expliquée par Katerina | Destination révélée au 353 |
 | K19 | Vlad | 355, messages de Jinwoo et Choi, échanges privés avec Balthazar et Alaric | Lilith voit la photo en hanbok |
+| K20 | Valéria | 360, entend Alaric demander une patinoire | Aucune réception de la conversation mentale privée |
+
+[2 janvier 2027 · 356–360](../CHAPITRES/356-360.md)
 
 [2 janvier 2027 · 346–350](../CHAPITRES/346-350.md)
 
