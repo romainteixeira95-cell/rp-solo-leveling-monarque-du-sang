@@ -69,3 +69,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [306–310](../CHAPITRES/306-310.md) · J16, 11 h 16, salle de mesure attenante au hall de la guilde à Séoul. Yu-ri a montré son rang A devant Vlad, Choi et Hae-In. Affichage à zéro. Vlad n’a rien essayé, rien promis. Choi propose de se renseigner, aucune démarche. Demain 9 h reste réservé aux deux cristaux. Déjeuner privé à midi et Katerina à 15 h. Reprendre au menu 310.
+
+
+[311–315](../CHAPITRES/311-315.md) · J16, 11 h 28. Départ imminent de la salle de mesure vers la forge avec Choi et Yu-ri. Hae-In prend congé pour déjeuner avec son amie. Han et Balthazar à l’atelier. Coffret encore aux forges royales. Aucun transfert, aucun volontaire sollicité. Reprendre au menu 315. Titres distincts de la classification. Mesures conservées, aucune homologation. Go non contacté à ce stade pour Vlad. Deux cristaux seuls prévus demain.

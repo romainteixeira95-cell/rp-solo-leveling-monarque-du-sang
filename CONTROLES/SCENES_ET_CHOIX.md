@@ -492,3 +492,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [306–310](../CHAPITRES/306-310.md) · Relecture 306–310 et contrôle indépendant croisé 301–310. Choix 14, 15 et demande, 4 et questions, 2 et précisions, 1 et question puis 45. Au 303 ordre inversé, sans changement des actions. Au 301 la saisie 345 et le texte du joueur confirment l’essai avant discussion du prix. Retrait de l’accord erroné dans sept fichiers et correction de la trace de contrôle. Estimation d'installation distincte de la demande commerciale. Au 310, conserver la confidentialité, aucune garantie de remplacement, aucun test de Vlad. Limite du contrôle décennal et du précédent lot maintenue, originaux 301–302 incomplets.
+
+
+[311–315](../CHAPITRES/311-315.md) · Relecture 311–315, menus et actions libres. 12345, 12345, 1235, 1234, télépathie puis 145. Pas d’effacement au 313. Émission variable, réserve inconnue. Titre lié à Kamish (manhwa 115). Position du coffret uniquement mentale. Aucun transport ou accès à Varden accordé. Aucune dépense. Réserve 301–302 maintenue.
