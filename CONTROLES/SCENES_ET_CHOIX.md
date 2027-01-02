@@ -531,3 +531,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [366–370](../CHAPITRES/366-370.md) · 2 janvier 2027 · Relecture 366–370, double contrôle 361–370. Archives 361–365, fil 366–369, scénario 370. MJ et agent indépendant concordent sur 45, 1234, 4 et image, 45 et rectification HRP, 12345, 25, 24, question libre, école puis 1, 12345. Contrôle final du menu ouvert. Croquis et dessin distincts. Aîné libre de converser, sans mission. E05 inchangé, prix après essais. D17 et E22 distinguent scolarité et inscriptions. Katerina reprend son idée du 353 et répond à Vlad. Réserve 301–302 maintenue.
+
+
+[371–375](../CHAPITRES/371-375.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Choix 125, 1 puis parole, 13, 123 et portrait, compliment puis 124. Vérification du calendrier J16–J18, du tutoiement en privé, du portrait P096 et de la distinction entre influence passive et hypnose. Ni réaction humaine acquise, ni pari accepté, ni débit. Menu ouvert. Réserve 301–302 maintenue.

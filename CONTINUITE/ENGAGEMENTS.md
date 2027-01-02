@@ -23,9 +23,12 @@
 | E17 | 350, Katerina | Dessin reconnu, confection promise au 351 | Robe à réaliser |
 | E18 | 355 | Dîner confirmé au 356 | Dîner terminé au 366 |
 | E19 | 360 | Alaric en vacances, travail interdit sauf urgence véritable | Les régents assurent le quotidien |
-| E20 | 365 | Dessin montré au 366 | Aide pour les cheveux de Lyria demandée |
+| E20 | 365 | Dessin montré au 366 | Bleu terminé au 371, six pattes à corriger |
 | E21 | 367 | Encadrement accepté par Lilith une fois le dessin terminé | Cadre non acheté |
 | E22 | 370 | Évangéline comparera les établissements pour six | Aucune inscription |
+| E23 | 372 | Randonnée à deux J18, Sigrid prépare le trajet et réveille Vlad | Aucun gage convenu |
+
+[2 janvier 2027 · 371–375](../CHAPITRES/371-375.md)
 
 [2 janvier 2027 · 366–370](../CHAPITRES/366-370.md)
 

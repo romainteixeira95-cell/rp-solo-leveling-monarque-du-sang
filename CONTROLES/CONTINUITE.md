@@ -108,3 +108,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [366–370](../CHAPITRES/366-370.md) · Dessin de Lilith vu, bleu et six pattes en suspens. Orientation professionnelle et école distinctes. Alaric reste en vacances. Aucune sortie acceptée.
+
+
+[371–375](../CHAPITRES/371-375.md) · Invitation de Sigrid confirmée. Jeu des regards proposé par Morgana. Aucun départ en taxi.

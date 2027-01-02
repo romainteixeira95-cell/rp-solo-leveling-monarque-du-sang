@@ -27,6 +27,9 @@
 | K20 | Valéria | 360, entend Alaric demander une patinoire | Aucune réception de la conversation mentale privée |
 | K21 | Famille à table | 365, photos des hanboks et 27 parties de Nero dont une victoire | Aucun saut organisé |
 | K22 | Évangéline | 370, demande de renseignements scolaires | Aucun mandat de dépense ou de création de société |
+| K23 | Vlad | Morgana prétend que quelqu’un s’est retourné | Aucun témoin établi |
+
+[2 janvier 2027 · 371–375](../CHAPITRES/371-375.md)
 
 [2 janvier 2027 · 366–370](../CHAPITRES/366-370.md)
 

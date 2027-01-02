@@ -1272,3 +1272,6 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 
 [361–365](../CHAPITRES/361-365.md) · [Dîner 363](../PERSONNAGES/IMAGES/Diner-363.png) · Illustration de scène avec le carnet de Lyria. Ne remplace pas les portraits.
+
+
+[371–375](../CHAPITRES/371-375.md) · [Morgana en pied au 374](../PERSONNAGES/IMAGES/Morgana-374.png) · Tenue terrestre de soirée, d’après la deuxième Rose du portrait de groupe.
