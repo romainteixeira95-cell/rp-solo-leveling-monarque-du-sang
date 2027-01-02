@@ -156,4 +156,7 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [296–300 · La première place](CHAPITRES/296-300.md) · [Audit 300 et vérification](CONTROLES/AUDIT-300.md)
 
 
-[301–305](CHAPITRES/301-305.md) · J16, 11 h, hall de la guilde à Séoul. Vlad avec Choi, Cha Hae-In (P142, athlète non éveillée) et la chasseuse blonde Kang Yu-ri (P143). Hae-In demande si le changement de rythme était volontaire. Reprendre au menu 305. Déjeuner privé avec Choi à midi, Katerina à 15 h. Demain à 9 h, mesures confidentielles des deux exceptionnels avec Go. Balthazar avec Han, relevé de prix demandé, aucun achat. Trois jours accordés à Choi à compter des résultats et du prix, aucune vente.
+[301–305](CHAPITRES/301-305.md) · J16, 11 h, hall de la guilde à Séoul. Vlad avec Choi, Cha Hae-In (P142, athlète non éveillée) et la chasseuse blonde Kang Yu-ri (P143). Hae-In demande si le changement de rythme était volontaire. Reprendre au menu 305. Déjeuner privé avec Choi à midi, Katerina à 15 h. Demain à 9 h, mesures confidentielles des deux exceptionnels avec Go. Balthazar avec Han, relevé de prix demandé, aucun achat. Trois jours demandés par Choi, non accordés. Essai avant discussion du prix. Aucune vente.
+
+
+[306–310](CHAPITRES/306-310.md) · J16, 11 h 16, salle de mesure attenante au hall de la guilde à Séoul. Yu-ri a montré son rang A devant Vlad, Choi et Hae-In. Affichage à zéro. Vlad n’a rien essayé, rien promis. Choi propose de se renseigner, aucune démarche. Demain 9 h reste réservé aux deux cristaux. Déjeuner privé à midi et Katerina à 15 h. Reprendre au menu 310.

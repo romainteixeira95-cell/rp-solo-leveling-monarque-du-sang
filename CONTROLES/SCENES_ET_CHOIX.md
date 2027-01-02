@@ -488,4 +488,7 @@ Confrontation MJ et contrôle indépendant. Convergence sur les présences, le p
 Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et huit PNG. Vérification des choix, des contre-exemples et des calculs par le MJ. Solde, besoins et horaires concordants. Limites 251–254, 261 et 262 consignées dans [l’audit](AUDIT-300.md). Prochaines bornes 305, 310 et 350.
 
 
-[301–305](../CHAPITRES/301-305.md) · Contrôle partiel. Choix 135, 135, 1345, 1234, 1245. Correction de la confusion entre P142 et P143 et du visuel. Pas de date de course demandée ni d’hypnose. Texte et menus complets 301–302 indisponibles. Vérification intégrale laissée ouverte.
+[301–305](../CHAPITRES/301-305.md) · Contrôle partiel. Choix 345 et texte libre, 135, 1345, 1234, 1245. Correction de la confusion entre P142 et P143 et du visuel. Pas de date de course demandée ni d’hypnose. Texte et menus complets 301–302 indisponibles. Vérification intégrale laissée ouverte.
+
+
+[306–310](../CHAPITRES/306-310.md) · Relecture 306–310 et contrôle indépendant croisé 301–310. Choix 14, 15 et demande, 4 et questions, 2 et précisions, 1 et question puis 45. Au 303 ordre inversé, sans changement des actions. Au 301 la saisie 345 et le texte du joueur confirment l’essai avant discussion du prix. Retrait de l’accord erroné dans sept fichiers et correction de la trace de contrôle. Estimation d'installation distincte de la demande commerciale. Au 310, conserver la confidentialité, aucune garantie de remplacement, aucun test de Vlad. Limite du contrôle décennal et du précédent lot maintenue, originaux 301–302 incomplets.
