@@ -100,3 +100,6 @@ Trésorerie privée de 85 033 100 ₩. Aucun mouvement depuis le 281. Prix non a
 | Cristaux ordinaires fournis gratuitement | 500 | 2 500 |
 
 Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière provient des stocks privés de référence, le disponible théorique après réservation serait de 24 497 500 ordinaires et 3 849 980 supérieurs. Les trois pierres de l’artisan ne sont pas imputées d’office. Ne pas confondre avec l’inventaire public des mines, les deux exceptionnels chez Choi ou le prêt de deux A encore proposé. Seuil de rentabilité inconnu. [Calculs et limites](CONTROLES/AUDIT-300.md).
+
+
+[301–305](CHAPITRES/301-305.md) · J16, 11 h, hall de la guilde à Séoul. Vlad avec Choi, Cha Hae-In (P142, athlète non éveillée) et la chasseuse blonde Kang Yu-ri (P143). Hae-In demande si le changement de rythme était volontaire. Reprendre au menu 305. Déjeuner privé avec Choi à midi, Katerina à 15 h. Demain à 9 h, mesures confidentielles des deux exceptionnels avec Go. Balthazar avec Han, relevé de prix demandé, aucun achat. Trois jours accordés à Choi à compter des résultats et du prix, aucune vente.

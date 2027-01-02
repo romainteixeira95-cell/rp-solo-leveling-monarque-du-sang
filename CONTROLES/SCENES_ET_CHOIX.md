@@ -486,3 +486,6 @@ Confrontation MJ et contrôle indépendant. Convergence sur les présences, le p
 ### Contrôle du rapport 300 après rédaction
 
 Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et huit PNG. Vérification des choix, des contre-exemples et des calculs par le MJ. Solde, besoins et horaires concordants. Limites 251–254, 261 et 262 consignées dans [l’audit](AUDIT-300.md). Prochaines bornes 305, 310 et 350.
+
+
+[301–305](../CHAPITRES/301-305.md) · Contrôle partiel. Choix 135, 135, 1345, 1234, 1245. Correction de la confusion entre P142 et P143 et du visuel. Pas de date de course demandée ni d’hypnose. Texte et menus complets 301–302 indisponibles. Vérification intégrale laissée ouverte.

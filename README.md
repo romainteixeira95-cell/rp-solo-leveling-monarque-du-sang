@@ -154,3 +154,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 [291–295 · Prototype de forge](CHAPITRES/291-295.md)
 
 [296–300 · La première place](CHAPITRES/296-300.md) · [Audit 300 et vérification](CONTROLES/AUDIT-300.md)
+
+
+[301–305](CHAPITRES/301-305.md) · J16, 11 h, hall de la guilde à Séoul. Vlad avec Choi, Cha Hae-In (P142, athlète non éveillée) et la chasseuse blonde Kang Yu-ri (P143). Hae-In demande si le changement de rythme était volontaire. Reprendre au menu 305. Déjeuner privé avec Choi à midi, Katerina à 15 h. Demain à 9 h, mesures confidentielles des deux exceptionnels avec Go. Balthazar avec Han, relevé de prix demandé, aucun achat. Trois jours accordés à Choi à compter des résultats et du prix, aucune vente.

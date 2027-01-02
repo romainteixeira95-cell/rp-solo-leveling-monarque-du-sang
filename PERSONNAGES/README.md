@@ -146,5 +146,7 @@
 | P139 | [Park Ji-eun](FICHES/P139.md) | Responsable des analyses de mana | Environ 35 ans | 285–286 |
 | P140 | [Han Dae-sik](FICHES/P140.md) | Responsable de la forge de la guilde | Environ 50 ans | 289, nommé au 293 |
 | P141 | [Mage de feu des essais](FICHES/P141.md) | Essais d’adamantine | Inconnu | 286 |
+| P142 | [Cha Hae-In](FICHES/P142.md) | Athlète | À établir | 302 corrigé |
+| P143 | [Kang Yu-ri](FICHES/P143.md) | Chasseuse blonde | À établir | 302 corrigé |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P142.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P144.
