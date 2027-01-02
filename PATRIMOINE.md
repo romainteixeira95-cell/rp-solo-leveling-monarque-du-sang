@@ -121,3 +121,6 @@ Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière p
 
 
 [361–365](CHAPITRES/361-365.md) · Nero annonce 27 parties à 500 ₩, soit 13 500 ₩ pour le dragon. Dépense déjà faite, compte payeur inconnu, aucun débit supplémentaire imputé à Vlad.
+
+
+[366–370](CHAPITRES/366-370.md) · Écoles à comparer. Devis, avance et acompte évoqués uniquement. Aucun engagement financier, aucune nouvelle vente.

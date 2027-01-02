@@ -105,3 +105,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [361–365](../CHAPITRES/361-365.md) · Réponse privée ou collective selon le destinataire réel. Photos montrées au 365, dessin de Lilith attendu et page d’Aureval ouverte.
+
+
+[366–370](../CHAPITRES/366-370.md) · Dessin de Lilith vu, bleu et six pattes en suspens. Orientation professionnelle et école distinctes. Alaric reste en vacances. Aucune sortie acceptée.

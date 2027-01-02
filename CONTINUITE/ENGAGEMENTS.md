@@ -21,9 +21,13 @@
 | E15 | 342–345 | Ordre de récupération exécuté | Matériel présenté, aucune cession |
 | E16 | 348–349 | Essais rémunérés, messages et photos, sans risque supplémentaire | Montant, fréquence et versement en suspens |
 | E17 | 350, Katerina | Dessin reconnu, confection promise au 351 | Robe à réaliser |
-| E18 | 355 | Dîner confirmé au 356 | Dîner en cours depuis 19 h 30 |
+| E18 | 355 | Dîner confirmé au 356 | Dîner terminé au 366 |
 | E19 | 360 | Alaric en vacances, travail interdit sauf urgence véritable | Les régents assurent le quotidien |
-| E20 | 365 | Lilith montrera son dessin après le repas | Aide pour les cheveux de Lyria demandée |
+| E20 | 365 | Dessin montré au 366 | Aide pour les cheveux de Lyria demandée |
+| E21 | 367 | Encadrement accepté par Lilith une fois le dessin terminé | Cadre non acheté |
+| E22 | 370 | Évangéline comparera les établissements pour six | Aucune inscription |
+
+[2 janvier 2027 · 366–370](../CHAPITRES/366-370.md)
 
 [2 janvier 2027 · 361–365](../CHAPITRES/361-365.md)
 

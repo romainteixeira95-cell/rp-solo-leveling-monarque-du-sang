@@ -528,3 +528,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [361–365](../CHAPITRES/361-365.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Choix 45, 1234, 4 et image, 45, correction HRP hors compteur, 12345. Au 364 Katerina répond à Vlad, tutoiement rétabli. Distinguer dessin de Lilith et carnet de Lyria, photo déjà vue par Lilith et partage à table. 26 échecs et une victoire. Saut et encadrement non décidés. Réserve 301–302 maintenue.
+
+
+[366–370](../CHAPITRES/366-370.md) · 2 janvier 2027 · Relecture 366–370, double contrôle 361–370. Archives 361–365, fil 366–369, scénario 370. MJ et agent indépendant concordent sur 45, 1234, 4 et image, 45 et rectification HRP, 12345, 25, 24, question libre, école puis 1, 12345. Contrôle final du menu ouvert. Croquis et dessin distincts. Aîné libre de converser, sans mission. E05 inchangé, prix après essais. D17 et E22 distinguent scolarité et inscriptions. Katerina reprend son idée du 353 et répond à Vlad. Réserve 301–302 maintenue.

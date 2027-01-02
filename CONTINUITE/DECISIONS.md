@@ -20,6 +20,9 @@
 | D14 | 351–354 | Dessin confié à Katerina, rendez-vous terminé | Robe encore à confectionner |
 | D15 | 360 | Alaric de retour par portail | Aucun changement permanent de fonction |
 | D16 | 364 HRP | Katerina répond directement à Vlad en le tutoyant | Respecter le destinataire même en groupe |
+| D17 | 369–370 | Les six mineurs P008 à P013 iront à l’école | Groupe de son âge pour Lilith |
+
+[2 janvier 2027 · 366–370](../CHAPITRES/366-370.md)
 
 [2 janvier 2027 · 361–365](../CHAPITRES/361-365.md)
 
