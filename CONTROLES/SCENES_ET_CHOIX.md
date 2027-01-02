@@ -519,3 +519,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [346–350](../CHAPITRES/346-350.md) · 2 janvier 2027. Relecture 346–350, double contrôle 341–350. Choix 5, ordre libre, question libre, 125, 235, 125, 12345, 12345, 145, 12345. Contrôle MJ : rémunération distincte du cadeau, rendez-vous respecté. Contrôle indépendant concordant, portière déjà ouverte tenue par Vlad et ceinture confectionnée avec le tissu choisi. Le dessin reste au joueur. [Audit 350 et vérification](AUDIT-350.md) : 50 titres, 46 menus numérotés complets dans les fichiers, 165 identifiants. Réserve 301–302. Prochaines bornes 355, 360, 400.
+
+
+[351–355](../CHAPITRES/351-355.md) · Relecture 5/5 · Méthode E renforcée. 351 choix 1, 352 choix 1345 et illustration HRP, 353 choix 24, 354 ellipse, 355 choix 12345. Menu 355 ouvert. Aucun achat commercial, aucune livraison des appareils. Don maintenu, rémunérations distinctes. Réserve 301–302 maintenue. Double contrôle 5/10, audit 5/50.

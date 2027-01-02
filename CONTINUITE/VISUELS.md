@@ -1266,3 +1266,6 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 
 [341–345](../CHAPITRES/341-345.md) · P164 · [Sung Jinah](../PERSONNAGES/FICHES/P164.md) évoquée seulement, aucun modèle local validé.
+
+
+[351–355](../CHAPITRES/351-355.md) · P095 · [Robe future, face et dos](../PERSONNAGES/IMAGES/Katerina-352.png). Illustration du projet uniquement.

@@ -96,3 +96,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [346–350](../CHAPITRES/346-350.md) · J16, 15 h 02, Séoul. Vlad et Katerina sur la banquette arrière de la berline noire en mouvement. Baiser partagé. Ceinture assortie cousue par Katerina, chauve-souris argentée sous le nœud. Tissu sur le genou de Vlad, craie tendue, défi de dessin sans réponse. Destination inconnue. Reprendre au menu 350.
+
+
+[351–355](../CHAPITRES/351-355.md) · Dessin et sortie clos. Tarif partiel et relevé des réserves à distinguer. Dîner à confirmer.

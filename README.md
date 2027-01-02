@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 350 · Le fil d’argent** · Trois ans avant le double donjon.
+**Chapitre 355 · Une place à table** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -189,3 +189,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [346–350](CHAPITRES/346-350.md) · J16, 15 h 02, Séoul. Vlad et Katerina sur la banquette arrière de la berline noire en mouvement. Baiser partagé. Ceinture assortie cousue par Katerina, chauve-souris argentée sous le nœud. Tissu sur le genou de Vlad, craie tendue, défi de dessin sans réponse. Destination inconnue. Reprendre au menu 350. [Audit 350](CONTROLES/AUDIT-350.md).
+
+
+[351–355](CHAPITRES/351-355.md) · Une place à table · J16, 18 h 47.

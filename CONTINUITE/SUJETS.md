@@ -19,7 +19,8 @@
 | S13 | Vlad et Jinwoo, 336 | Salutation et présentation de Jinwoo | Présentations terminées au 337 |
 | S14 | 337–340 | Métier, famille, risques, revenus et équipement de Jinwoo abordés | Épées présentées au 345 |
 | S15 | 343–345 | Familles et âge de Jinwoo abordés | Essais et remise réalisés aux 346–348 |
-| S16 | 349–350 | Tissu bleu nuit choisi la veille, explication de la ceinture | Défi de dessin en cours |
+| S16 | 349–350 | Tissu bleu nuit choisi la veille, explication de la ceinture | Défi achevé au 351 |
+| S17 | 355 | Fours, appareils, mines, passerelle, tarifs partiels | Relevé et devis presse attendus |
 
 [2 janvier 2027 · 346–350](../CHAPITRES/346-350.md)
 
