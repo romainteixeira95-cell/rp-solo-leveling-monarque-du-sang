@@ -21,3 +21,5 @@ Pour reproduire, utiliser la révision Git de cette migration avec Python 3. Dep
 ## Ateliers complémentaires hors récit
 
 [Campagne 11, tests programmés](11/README.md) · [Atelier 12, échange improvisé et relecture qualitative](12/README.md)
+
+[Campagne 13 · 1 000 simulations à deux instants et vérification documentaire](13/README.md)

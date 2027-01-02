@@ -1,0 +1,10 @@
+établi/établi|établi/établi|attente/établi|attente/établi
+attente/attente|attente/attente|attente/attente|attente/attente
+attente/attente|attente/attente|attente/attente|attente/attente
+attente/attente|attente/attente|attente/attente|attente/attente
+attente/attente|attente/attente|attente/attente|attente/attente
+attente/attente|attente/attente|attente/attente|attente/attente
+retiré/retiré|établi/retiré|attente/retiré|attente/établi
+établi/établi|établi/établi|attente/établi|attente/établi
+pause/pause|pause/pause|attente/pause|attente/pause
+attente/attente|attente/attente|attente/attente|attente/attente
