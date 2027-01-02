@@ -29,7 +29,10 @@
 | S23 | 383–385 | Bar repéré sur téléphone, pari commencé | Bar rejoint au 387, souhait révélé |
 | S24 | 389–390 | Perception de Vlad décrite par Morgana | Vlad perçoit violette et bois fumé au 391 |
 | S25 | 392–395 | Défi des regards au bar, charme naturel, un point concédé à Vlad | Jeu distinct du pari de la rue. Aucun vainqueur annoncé |
-| S26 | 398–400 | Studio gothique, trois décors vus. Carte reçue | Pose ou mouvement à décider |
+| S26 | 398–400 | Studio gothique, trois décors vus. Carte reçue | Portrait en pied et photos spontanées retenus |
+| S27 | 402–405 | Intimité et jalousie discutées par télépathie | Morgana propose une valse ce soir, réponse libre |
+
+[2 janvier 2027 · 401–405](../CHAPITRES/401-405.md)
 
 [2 janvier 2027 · 396–400](../CHAPITRES/396-400.md)
 

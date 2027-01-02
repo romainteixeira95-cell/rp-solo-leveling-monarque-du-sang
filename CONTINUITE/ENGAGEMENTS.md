@@ -29,7 +29,10 @@
 | E23 | 372 | Randonnée à deux J18, Sigrid prépare le trajet et réveille Vlad | Aucun gage convenu |
 | E24 | 377 | Pari accepté, un souhait dans les limites de chacun | Gagné par Vlad au 386, voir D18 et E25 |
 | E25 | 387 | Une nuit à Vesperis pour créer deux parfums ensemble | Date ouverte, aucun prélèvement |
-| E26 | 400 | Na-ri préparera un devis privé, sans portfolio ni réseaux | Aucun prix ou créneau accepté. E08 concerne uniquement Seo-ah |
+| E26 | 400 | Devis privé pour trois tenues chacun, sans diffusion. Na-ri attend un message | Aucun prix ou créneau accepté. E08 concerne uniquement Seo-ah |
+| E27 | 404 | Addition présentée, 43 000 ₩ | Règlement à jouer |
+
+[2 janvier 2027 · 401–405](../CHAPITRES/401-405.md)
 
 [2 janvier 2027 · 396–400](../CHAPITRES/396-400.md)
 

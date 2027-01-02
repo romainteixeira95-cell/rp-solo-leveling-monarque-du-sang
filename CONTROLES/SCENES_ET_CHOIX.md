@@ -549,3 +549,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [396–400](../CHAPITRES/396-400.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Double contrôle 391–400. 315+libre, libre+1345, 125, 1+libre+25, 24, 1, 1345, 124, 35, 1235. Le contrôleur a relevé au 392 le regroupement des choix 3 et 5 avant le 4. Vérifié sur le fil et consigné en R09. Contrôles concordants sur le 400 et son menu. [Audit 400 et vérification](AUDIT-400.md) · 10 fichiers, 50 titres en ordre, 50 menus de cinq, 181 fiches, quatre images récupérées. Vérification des horaires, paiements et contre-exemples sur le 355 et l’accord distinct aux 283–284. Reprise et répertoire visuel corrigés. Réserve 301–302 maintenue. Bornes 405, 410, 450.
+
+
+[401–405](../CHAPITRES/401-405.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Libre et 3, libre, libre, 1235, libre. Télépathie privée, baiser visible au 404. Valse non demandée à Na-ri. Trois tenues par personne pour deux. 22 000 + 21 000 = 43 000 ₩, addition présentée, ni paiement ni message. Question de Soo-ah ouverte. Réserve 301–302 maintenue.

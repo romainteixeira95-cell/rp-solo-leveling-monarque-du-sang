@@ -133,3 +133,6 @@ Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière p
 
 
 [396–400](CHAPITRES/396-400.md) · Séance privée souhaitée. Devis à venir, aucun tarif, engagement ou paiement. Les 43 000 ₩ des deux cocktails restent dus. Taxi non chiffré.
+
+
+[401–405](CHAPITRES/401-405.md) · Addition présentée pour les deux verres terminés, toujours 43 000 ₩ dus. Aucun débit joué.
