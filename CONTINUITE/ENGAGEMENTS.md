@@ -14,7 +14,7 @@
 | E08 | Image, 283–284 et suivi | Portfolio de Seo-ah limité au portrait de profil | Autorisation distincte d’une publication constatée |
 | E09 | Association, 321–324 | 13 h 30 confirmé avec quatre volontaires et Yu-ri | Six essais réalisés au 330, voir E11 |
 | E10 | Balthazar, 324 | Trois exemplaires prêts aux forges au 355 | Aucun transfert établi |
-| E11 | Go, 330 | Accepte après le départ des volontaires | Confidentialité, demain proposé au 341 sans confirmation |
+| E11 | Go, 330 | Accepte après le départ des volontaires | Confidentialité, J17 proposé au 341 sans horaire confirmé |
 | E12 | Go et Balthazar, 334 | Prêt proposé d’un appareil coréen | Effacement préalable, aucun transfert |
 | E13 | 332–334 | Invitations S en préparation, Choi sollicite sa guilde, Yu-ri rédige | Aucun autre accord établi |
 | E14 | P152, 340 | Accepte de rester quelques minutes après Go | Essais acceptés et contacts échangés ensuite au 348 |

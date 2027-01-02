@@ -32,6 +32,9 @@
 | S26 | 398–400 | Studio gothique, trois décors vus. Carte reçue | Portrait en pied et photos spontanées retenus |
 | S27 | 402–405 | Intimité et jalousie discutées par télépathie | Valse acceptée au 406 et dansée aux 407–408 |
 | S28 | 409–410 | Valse ancienne, pays non nommé, deux angles reçus | Instagram et TikTok envisagés |
+| S29 | 411–415 | Retour par portail et nuit ensemble | Morgana demande cinq minutes au réveil |
+
+[2 janvier 2027 · 411–415](../CHAPITRES/411-415.md)
 
 [2 janvier 2027 · 406–410](../CHAPITRES/406-410.md)
 

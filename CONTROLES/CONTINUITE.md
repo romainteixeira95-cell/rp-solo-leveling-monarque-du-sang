@@ -132,3 +132,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [406–410](../CHAPITRES/406-410.md) · Danse terminée. Accord pour les deux vidéos de la place uniquement, distinct du devis de studio. Manteau repris au 408.
+
+
+[411–415](../CHAPITRES/411-415.md) · Départ des deux spectatrices sans demande de liens. Portail refermé, aucun taxi retour. Nuit passée ensemble. J17 à 9 h pour les cristaux, horaire distinct non confirmé pour Go.

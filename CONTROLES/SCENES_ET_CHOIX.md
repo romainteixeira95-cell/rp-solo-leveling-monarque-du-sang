@@ -555,3 +555,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [406–410](../CHAPITRES/406-410.md) · 2 janvier 2027 · Relecture 406–410 et double contrôle 401–410. Libre+3, libre, libre, 1235, libre, 125, 12345, 12345, 145, 12345. Contrôle indépendant concordant sur les effets et menu. Paiement unique au 406, pas de message à Na-ri, transfert des deux angles au 410. Correction visuelle HRP hors compteur, appuis séparés, bras de soutien, manteau au banc pendant le baiser. Pas de révélation du nom de Varden ni de promesse de cinq danses. Réserve 301–302 maintenue.
+
+
+[411–415](../CHAPITRES/411-415.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Choix 4, 15, 1234, 12345, 12345. Trois temps rappelés du 405. Ellipse au J17 sans autre engagement. Téléphone non lu, ni diffusion ni message supposés. Randonnée au J18. Réserve 301–302 maintenue.
