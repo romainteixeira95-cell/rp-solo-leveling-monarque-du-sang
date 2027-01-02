@@ -16,7 +16,11 @@
 | K09 | Choi | 329, Vlad évoque Eldarion | Rencontre non établie |
 | K10 | Techniciens | 330, fonctionnement et relevés | Origine de Varden non divulguée |
 | K11 | Go et équipe de mesure, 335 | Chevauchement des réserves D et C observé | Aucun seuil ni cause établis |
-| K12 | Vlad | 336, P152 se présente comme Sung Jinwoo | Pas de connaissance de sa vie privée |
+| K12 | Vlad | 336, P152 se présente comme Sung Jinwoo | À cette date, informations ultérieures en K13 |
+| K13 | Vlad | 337–339, Jinwoo parle de ses raids et de sa famille | Aucun diagnostic ni durée d’hospitalisation communiqués |
+| K14 | Vlad et Balthazar | 339–340, télépathie sur l’équipement de Vesperis | Jinwoo ignore le contenu |
+
+[2 janvier 2027 · 337–340](../CHAPITRES/337-340.md)
 
 [Correction du 2 janvier 2027](../CHAPITRES/336.md)
 

@@ -18,5 +18,6 @@ Au 320, 186 450 ÷ 37 290 = 5 et 12 780 ÷ 2 840 = 4,5. Écart de stabilité de 
 | Borne | Source et périmètre | Affirmation précédente | Contre-exemple recherché | Recalcul | Fichiers corrigés | Vérification et réserve |
 |---|---|---|---|---|---|---|
 | [330](../CHAPITRES/326-330.md), 321–330 | Fil et chapitres | Essai accepté au 322 | Une mesure après déjeuner ne donne pas un maximum | +4 870 Ar, +80 Ar/s, stabilité inchangée | Reprise, fiches, E07, S08 | Contrôle indépendant concordant, réserve 301–302 maintenue |
+| [340](../CHAPITRES/337-340.md), 331–340 | Fil et correction 336 | P152 corrigé | Ne pas confondre avec P144, pas de 2e essai | 11 profils sur 20, écarts D/C 50 Ar et 37 Ar/s | Reprise et registres | Contrôles concordants, réserve 301–302 maintenue |
 
 Classer chaque conclusion comme confirmée, corrigée, partielle ou invérifiable. Une nouvelle preuve peut lever une réserve. Un bon score simulé ne le peut pas.

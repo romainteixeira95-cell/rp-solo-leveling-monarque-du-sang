@@ -14,6 +14,9 @@
 | D08 | 329–330 | Déjeuner payé par Choi, six essais effectués | Conserver les mesures du matin |
 | D09 | 331–335 | Onze essais complémentaires réalisés sur vingt profils | Six initiaux séparés, S hors échelle |
 | D10 | Accord HRP au 336 | P152 désigne Jinwoo dès le 334 | Autres valeurs et compteurs préservés |
+| D11 | 339 | Balthazar a examiné l’épée et l’a rendue à son propriétaire | Aucune réparation ni remise de pièce |
+
+[2 janvier 2027 · 337–340](../CHAPITRES/337-340.md)
 
 [Correction du 2 janvier 2027](../CHAPITRES/336.md)
 

@@ -17,6 +17,9 @@
 | E11 | Go, 330 | Accepte après le départ des volontaires | Confidentialité, mesure en attente |
 | E12 | Go et Balthazar, 334 | Prêt proposé d’un appareil coréen | Effacement préalable, aucun transfert |
 | E13 | 332–334 | Invitations S en préparation, Choi sollicite sa guilde, Yu-ri rédige | Aucun autre accord établi |
+| E14 | P152, 340 | Accepte de rester quelques minutes après Go | Aucun essai ni échange de coordonnées accepté |
+
+[2 janvier 2027 · 337–340](../CHAPITRES/337-340.md)
 
 [2 janvier 2027 · 331–335](../CHAPITRES/331-335.md)
 

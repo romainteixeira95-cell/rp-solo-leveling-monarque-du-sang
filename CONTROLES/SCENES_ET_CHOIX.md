@@ -510,3 +510,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [336 corrigé](../CHAPITRES/336.md) · Correction HRP du 2 janvier 2027. P152 rectifié au 334 et au 336. Aucun changement de mesure au 335. Le témoignage du premier chasseur E reste P144. Une seule scène 336, intervention libre au 335, aucun choix du 336. Sauvegarde exceptionnelle sans décalage du 340.
+
+
+[337–340](../CHAPITRES/337-340.md) · 2 janvier 2027. Relecture 336 corrigé–340, contrôle croisé 331–340. Fil — demande de profils, pause hors compteur, 123, 3, 1234, 1234, intervention libre et correction, présentation libre et 234, 1234, 124, question mentale puis 5. Contrôle MJ — P144 et P152 distincts, pas de nouvel essai. Paiement du dernier raid distinct du revenu mensuel. Modèles évoqués en privé, aucune commande. Contrôle indépendant — 48 Ar, 4 Ar/s, 89,4 % pour P152. Go encore présent. Rester ne vaut pas accord pour tester. Menu recentré sur la prise en main plutôt que la spécialité déjà connue. Contrôle suivant 350, réserve 301–302 maintenue.
