@@ -1,4 +1,4 @@
-# Répertoire visuel · 144 identifiants
+# Répertoire visuel · 149 identifiants
 
 [Tableau](README.md) · [Reprise unique](../REPRISE.md) · [Consignes](../AGENTS.md)
 
@@ -1157,3 +1157,43 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 **Référence** — [Hall corrigé, scène 303](../PERSONNAGES/IMAGES/303-hall.png)
 
 **À exclure** — Inversion des deux blondes. P142 ne porte pas l’armure de P143.
+
+## P144 · Volontaire de rang E pour les mesures
+
+[Fiche source](../PERSONNAGES/FICHES/P144.md) · Participation prévue, aucune apparence établie.
+
+**Référence** — Aucun portrait validé.
+
+**À exclure** — Ne pas déduire la tenue ni les traits à partir de la fonction.
+
+## P145 · Volontaire de rang D pour les mesures
+
+[Fiche source](../PERSONNAGES/FICHES/P145.md) · Participation prévue, aucune apparence établie.
+
+**Référence** — Aucun portrait validé.
+
+**À exclure** — Ne pas déduire la tenue ni les traits à partir de la fonction.
+
+## P146 · Volontaire de rang C pour les mesures
+
+[Fiche source](../PERSONNAGES/FICHES/P146.md) · Participation prévue, aucune apparence établie.
+
+**Référence** — Aucun portrait validé.
+
+**À exclure** — Ne pas déduire la tenue ni les traits à partir de la fonction.
+
+## P147 · Volontaire de rang B pour les mesures
+
+[Fiche source](../PERSONNAGES/FICHES/P147.md) · Participation prévue, aucune apparence établie.
+
+**Référence** — Aucun portrait validé.
+
+**À exclure** — Ne pas déduire la tenue ni les traits à partir de la fonction.
+
+## P148 · Serveuse du salon privé face à la guilde
+
+[Fiche source](../PERSONNAGES/FICHES/P148.md) · Service du Hanwoo au salon privé, nom et apparence non établis.
+
+**Référence** — Aucun portrait validé.
+
+**À exclure** — Ne pas déduire la tenue ni les traits à partir de la fonction.

@@ -17,3 +17,7 @@ Cinq demandes × cinq formulations × cinq circonstances × quatre relances. Cha
 25 faits annotés manuellement × quatre dossiers (direct, version périmée, pièce absente, conflit) × cinq interventions (affirmation, option écartée, ellipse, rectification, reprise). Les contradictions et messages sont synthétiques. Le programme contrôle la présence du repère dans la source, puis traite les statuts fournis. Il ne comprend pas lui-même le texte. Les 500 résultats attendus sont retrouvés, y compris les suspensions et la relecture inversée en double. Suivre mécaniquement le dernier élément donnerait 175 correspondances sur 500 dans cette grille volontairement piégée. Ce témoin rudimentaire ne représente pas une autre méthode de MJ.
 
 Pour reproduire, utiliser la révision Git de cette migration avec Python 3. Depuis ce dossier, lancer `python3 jouer.py` puis `python3 verifier.py`. Chaque programme compare sa sortie au CSV archivé. L’option `--csv` écrit sur la sortie standard. Une évolution du récit peut déplacer les repères et nécessite alors une nouvelle série séparée.
+
+## Ateliers complémentaires hors récit
+
+[Campagne 11, tests programmés](11/README.md) · [Atelier 12, échange improvisé et relecture qualitative](12/README.md)
