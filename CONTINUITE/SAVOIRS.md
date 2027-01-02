@@ -30,6 +30,9 @@
 | K23 | Vlad | Morgana prétend que quelqu’un s’est retourné | Plaisanterie du pin au 376 |
 | K24 | Morgana | 380, Vlad évoque le goût d’Alaric pour le patinage | Aucun autre élément de leur conversation privée transmis |
 | K25 | Vlad | P171 a complimenté le manteau de Morgana | Seule Morgana affirme qu’elle s’est retournée |
+| K26 | Vlad et Morgana | Télépathie sur le sang, la peau et les cristaux | Personnel et clients hors de ce lien |
+
+[2 janvier 2027 · 386–390](../CHAPITRES/386-390.md)
 
 [2 janvier 2027 · 381–385](../CHAPITRES/381-385.md)
 

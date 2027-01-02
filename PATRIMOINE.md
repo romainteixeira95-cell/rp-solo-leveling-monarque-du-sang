@@ -127,3 +127,6 @@ Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière p
 
 
 [381–385](CHAPITRES/381-385.md) · Taxi jusqu’à Hongdae. Tarif et paiement non documentés, aucun montant inventé.
+
+
+[386–390](CHAPITRES/386-390.md) · Bloody Empress 22 000 ₩ et Black Rose 21 000 ₩ servis. 43 000 ₩ dus, aucun règlement joué. Tarif du taxi inconnu.

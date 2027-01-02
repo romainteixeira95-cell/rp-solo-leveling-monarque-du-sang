@@ -176,5 +176,9 @@
 | P169 | [Ami du passant de Hongdae](FICHES/P169.md) | Séoul | Inconnu | 384 |
 | P170 | [Passant en veste en jean](FICHES/P170.md) | Séoul | Inconnu | 385 |
 | P171 | [Passante au béret rouge](FICHES/P171.md) | Séoul | Inconnu | 385 |
+| P172 | [Passante près du lampadaire](FICHES/P172.md) | Hongdae | Inconnu | 386 |
+| P173 | [Hôtesse du bar au croissant violet](FICHES/P173.md) | Hongdae | Inconnu | 387 |
+| P174 | [Barman du bar au croissant violet](FICHES/P174.md) | Hongdae | Inconnu | 387 |
+| P175 | [Cliente en veste crème](FICHES/P175.md) | Hongdae | Inconnu | 390 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P172.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P176.

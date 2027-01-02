@@ -26,7 +26,10 @@
 | S20 | 368–370 | Aspirations des Treize et des Roses, commerce sur commande envisagé | Randonnée confirmée au 372 |
 | S21 | 374–375 | Jeu des regards expliqué | Pari accepté au 377 |
 | S22 | 379–380 | Liberté, enfants, monde changé et style gothique | Vlad accepte au 381, aucun achat |
-| S23 | 383–385 | Bar repéré sur téléphone, pari commencé | Pas de visite convenue, souhait non révélé |
+| S23 | 383–385 | Bar repéré sur téléphone, pari commencé | Bar rejoint au 387, souhait révélé |
+| S24 | 389–390 | Perception de Vlad décrite par Morgana | Réciproque en attente |
+
+[2 janvier 2027 · 386–390](../CHAPITRES/386-390.md)
 
 [2 janvier 2027 · 381–385](../CHAPITRES/381-385.md)
 

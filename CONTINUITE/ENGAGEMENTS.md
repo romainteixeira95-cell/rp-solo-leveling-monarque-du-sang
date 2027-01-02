@@ -27,7 +27,10 @@
 | E21 | 367 | Encadrement accepté par Lilith une fois le dessin terminé | Cadre non acheté |
 | E22 | 370 | Évangéline comparera les établissements pour six | Aucune inscription |
 | E23 | 372 | Randonnée à deux J18, Sigrid prépare le trajet et réveille Vlad | Aucun gage convenu |
-| E24 | 377 | Pari accepté, un souhait dans les limites de chacun | En cours au 385, aucun gagnant ni inversion |
+| E24 | 377 | Pari accepté, un souhait dans les limites de chacun | Gagné par Vlad au 386, voir D18 et E25 |
+| E25 | 387 | Une nuit à Vesperis pour créer deux parfums ensemble | Date ouverte, aucun prélèvement |
+
+[2 janvier 2027 · 386–390](../CHAPITRES/386-390.md)
 
 [2 janvier 2027 · 381–385](../CHAPITRES/381-385.md)
 

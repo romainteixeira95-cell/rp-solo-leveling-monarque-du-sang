@@ -117,3 +117,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [381–385](../CHAPITRES/381-385.md) · Pari E24 commencé, jeu de bluff. Vlad fait perdre le compte à Morgana sans se retourner. Aucune victoire.
+
+
+[386–390](../CHAPITRES/386-390.md) · Pari gagné. Filature inventée. Souhait utilisé, laboratoire à venir. À distinguer des cocktails servis. Perception personnelle de Morgana uniquement.

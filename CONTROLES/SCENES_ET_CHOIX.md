@@ -540,3 +540,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [381–385](../CHAPITRES/381-385.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Réponse libre, réplique et baiser, 1245 et illustration hors compteur, 45, 2345. Trajet 21 h 31 + 32 min = 22 h 03. Tenues gothiques seulement évoquées. Réactions variables, aucune hypnose. Ligne franchie au 385, issue ouverte. Réserve 301–302 maintenue.
+
+
+[386–390](../CHAPITRES/386-390.md) · 2 janvier 2027 · Relecture des cinq scènes et menus, double contrôle 381–390. Archives et fil comparés, contrôle indépendant du scénario et relecture finale MJ concordants. Libre, libre et baiser, 1245 et portrait, 45, 2345, 15, 145, 2345, 4512, 1245. Aucun prélèvement, aucune date imposée. Perception de Vlad libre. 22 000 + 21 000 = 43 000 ₩ dus. Réserve 301–302 maintenue.

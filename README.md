@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 385 · Une longueur d’avance** · Trois ans avant le double donjon.
+**Chapitre 390 · Avant la première gorgée** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -210,3 +210,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [381–385](CHAPITRES/381-385.md) · Une longueur d’avance · J16, 22 h 05.
+
+
+[386–390](CHAPITRES/386-390.md) · Avant la première gorgée · J16, 22 h 23.

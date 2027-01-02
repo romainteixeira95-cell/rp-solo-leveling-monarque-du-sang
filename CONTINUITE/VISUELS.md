@@ -1278,3 +1278,6 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 
 [381–385](../CHAPITRES/381-385.md) · [Vlad et Morgana au 383](../PERSONNAGES/IMAGES/Vlad-Morgana-383.png) · Devant la résidence, tenues contemporaines. P165–P171 sans portrait.
+
+
+[386–390](../CHAPITRES/386-390.md) · P172 à P175 sans portrait. P173 chemise blanche et pantalon noir, P175 veste crème.
