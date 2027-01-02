@@ -103,3 +103,6 @@ Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière p
 
 
 [301–305](CHAPITRES/301-305.md) · J16, 11 h, hall de la guilde à Séoul. Vlad avec Choi, Cha Hae-In (P142, athlète non éveillée) et la chasseuse blonde Kang Yu-ri (P143). Hae-In demande si le changement de rythme était volontaire. Reprendre au menu 305. Déjeuner privé avec Choi à midi, Katerina à 15 h. Demain à 9 h, mesures confidentielles des deux exceptionnels avec Go. Balthazar avec Han, relevé de prix demandé, aucun achat. Trois jours demandés par Choi, non accordés. Essai avant discussion du prix. Aucune vente.
+
+
+[316–320](CHAPITRES/316-320.md) · Épée de Yu-ri achetée 80 M ₩ par elle. Han estime 10 M ₩ pour réparer (1,5 + 5 + 3,5 M). Amélioration non chiffrée, aucun engagement, aucun débit. Instrument transporté à Séoul sans cession.

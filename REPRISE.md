@@ -1,6 +1,6 @@
-# Reprise active · Chapitre 315 · Le choix du terrain
+# Reprise active · Chapitre 320 · Le retour de raid
 
-Jour 16 · 315 scènes jouées. Départ trois ans avant le double donjon.
+Jour 16 · 320 scènes jouées. Départ trois ans avant le double donjon.
 
 Les [treize enfants](PERSONNAGES/README.md) sont validés intégralement. L’écart de 5 383 ans entre Evangeline et Kaïren est établi. Sa cause reste inconnue. Nom complet donné par son père — Vladimir Țepeș, usuellement Vlad. Vlad paraît avoir 23 ans sous forme humaine. Il mesure 1,90 m sous cette forme. Son physique surnaturel présente une symétrie presque parfaite et des proportions idéalisées. Son visage de beauté divine est parfaitement symétrique. Ses cheveux sont noir de jais. Coupe 3 validée, mi-longs sauvages. Visage officiel validé — [portrait pensif](PERSONNAGES/IMAGES/Vlad-pensif.png). Les deux iris sont bleu glacial. Crocs vampiriques légèrement visibles, non rétractables, et oreilles légèrement pointues. Quand Vlad a soif, des veines écarlates apparaissent autour de ses yeux. Ses iris restent bleu glacial. Ses ongles peuvent se transformer en griffes. Chevalière écartée.
 
@@ -34,7 +34,7 @@ Vlad a été créé en même temps que les autres Monarques. Depuis la création
 
 Dans cette campagne, Vlad a vécu plusieurs siècles sur Terre sous différentes identités avant le scellement de Varden. Il a résidé en Transylvanie et a été Vlad III l’Empaleur. Son existence a directement inspiré le mythe de Dracula. Choi lui apprend la célébrité de Dracula au 13. Au 239 il observe des couvertures sans lire les ouvrages en entier. Voir la fiche de Vlad pour son regard sur les humains. Lassé, Vlad est rentré en 1476 sans souvenir matériel. Les humains l’ont supposé mort au combat. Ses enfants ont entendu quelques anecdotes de sa bouche. Des récits circulent à Varden. Les connaissances varient selon les individus. Aucun savoir préalable sur les chasseurs modernes. Étapes 76 à 80 terminées. Démarrage autorisé après la préparation.
 
-## Chapitre 315 · Le choix du terrain
+## Chapitre 320 · Le retour de raid
 
 [Chapitre 261 rectifié](CHAPITRES/261.md) · [Décisions à vérifier avant chaque scène](CONTROLES/CONTINUITE.md) · [Contrôles](CONTROLES/SCENES_ET_CHOIX.md)
 
@@ -42,7 +42,7 @@ Directive HRP au chapitre 177. Proposer jusqu’à cinq choix numérotés et cum
 
 Depuis plusieurs siècles, les cinq Roses sont les maîtresses de Vlad. Aucune n’est son épouse. Toutes connaissent l’existence des autres, certaines peuvent ressentir de la jalousie. Les treize enfants connaissent leur relation. Chacune a ses appartements au château, peut rejoindre spontanément Vlad chez lui et décide librement de ses rencontres. Tutoiement et prénom en privé, vouvoiement en public. Vlad a dit à Katerina qu’il ferait venir les cinq Roses une fois sa famille installée sur Terre et passerait du temps avec elles. Première visite effective au 243, sans divulgation du sommet. Les six ont établi une liaison mentale volontaire, privée ou collective, révocable, sans lecture des pensées, prévue pour fonctionner entre dimensions, testée localement avec les Roses. Fête et moment privé passés au J2. [Portrait validé](PERSONNAGES/IMAGES/Roses-de-Varden.png).
 
-[311–315](CHAPITRES/311-315.md) · J16, 11 h 28. Départ imminent de la salle de mesure vers la forge avec Choi et Yu-ri. Hae-In prend congé pour déjeuner avec son amie. Han et Balthazar à l’atelier. Coffret encore aux forges royales. Aucun transfert, aucun volontaire sollicité. Reprendre au menu 315. Mesures locales anonymes conservées. Vlad a dissimulé de nouveau son mana. Choi doit se renseigner auprès de Go sans nommer Vlad. Déjeuner privé avec Choi à midi, Katerina à 15 h. Demain à 9 h, mesures confidentielles des deux exceptionnels avec Go. Balthazar avec Han, relevé de prix demandé, aucun achat. Trois jours demandés par Choi, non accordés. Essai avant discussion du prix. Aucune vente.
+[316–320](CHAPITRES/316-320.md) · J16, 11 h 45, atelier de la guilde à Séoul. Vlad, Balthazar, Han, Choi et Yu-ri. Hae-In partie. Coffret récupéré et ouvert. Yu-ri, mesurée après le raid, aimerait refaire le test reposée. Aucune réponse encore. Reprendre au menu 320. Épée en attente du coût supplémentaire. Mesures de la guilde anonymes conservées. Vlad a dissimulé de nouveau son mana. Choi doit se renseigner auprès de Go sans nommer Vlad. Déjeuner privé avec Choi à midi, Katerina à 15 h. Demain à 9 h, mesures confidentielles des deux exceptionnels avec Go. Balthazar avec Han, relevé de prix demandé, aucun achat. Trois jours demandés par Choi, non accordés. Essai avant discussion du prix. Aucune vente.
 
 Ordre privé de constituer un stock de cinq fours, prototype compris. Aucune livraison. Prévoir 500 ordinaires gratuits par four. Ni contrat ni cession séparée. Choi envisage 1,5 Md ₩ pour le premier sous conditions. Essais comparatifs proposés. Pas de garantie d’autonomie. Projet d’anneau, double alimentation et prêt de deux rang A en attente. Équipes minières à prévenir, capacités à relever. Dispositif en préparation, transmission interdite sans nouvel ordre. Origine et réserves confidentielles. Accord de Go relayé par Choi. Aucune vente, aucun débit. Katerina à 15 h. T-shirt blanc, pantalon noir, baskets noires, bracelet gauche. Seo-ah sur KakaoTalk, quatre photos reçues, accord pour le portrait de profil dans son portfolio, elle promet des nouvelles. Aucune publication constatée. Valéria sortie de son côté, Évangéline non invitée.
 
@@ -62,12 +62,12 @@ Portail du trésor fermé au 196. Choi parti au 198 avec les échantillons remis
 
 Les sept projections ont disparu. Sceau levé et portail rouge fermé, aucune protection de remplacement. Les aînés se relaieront. Projet de maison en montagne avec dix-neuf chambres dont cinq pour les Roses. Apprentissage des portails envisagé, sans transmission pour le moment. Régence collégiale en exercice, arbitrage de Vlad. Liaison des 18 active, échanges Vlad et quatre régents confirmés entre dimensions. Barrière expressément refusée, surveillance confiée aux régents. Aucun savoir du sommet transmis aux humains au-delà de la levée du sceau. Promesses maintenues envers Lilith et Alaric, soleil miniature, araignées et légitime défense à suivre.
 
-**Suivi synchronisé · chapitre 315**
+**Suivi synchronisé · chapitre 320**
 
-- 💾 Sauvegarde 5/5 · prochaine au 320
-- 📖 Réapplication des règles 5/5 · 311–315 relus, réserve 301–302
-- 🔍 Double contrôle 5/10 · prochain au 320, réserve 301–302
-- 📊 Audit et vérification 15/50 · prochain au 350
+- 💾 Sauvegarde 5/5 · prochaine au 325
+- 📖 Réapplication des règles 5/5 · 316–320 relus, réserve 301–302
+- 🔍 Double contrôle 10/10 · vérifié, prochain au 330, réserve 301–302
+- 📊 Audit et vérification 20/50 · prochain au 350
 
 [Portrait corrigé de Vlad](PERSONNAGES/IMAGES/Vlad-balcon-Vesperis-v2.png) · [Panorama d’Aureval](PERSONNAGES/IMAGES/Vlad-panorama-Aureval.png)
 

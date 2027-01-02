@@ -163,3 +163,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [311–315](CHAPITRES/311-315.md) · J16, 11 h 28. Départ imminent de la salle de mesure vers la forge avec Choi et Yu-ri. Hae-In prend congé pour déjeuner avec son amie. Han et Balthazar à l’atelier. Coffret encore aux forges royales. Aucun transfert, aucun volontaire sollicité. Reprendre au menu 315.
+
+
+[316–320](CHAPITRES/316-320.md) · J16, 11 h 45, atelier de la guilde à Séoul. Vlad, Balthazar, Han, Choi et Yu-ri. Hae-In partie. Coffret récupéré et ouvert. Yu-ri, mesurée après le raid, aimerait refaire le test reposée. Aucune réponse encore. Reprendre au menu 320.

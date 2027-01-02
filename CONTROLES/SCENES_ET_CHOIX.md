@@ -495,3 +495,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [311–315](../CHAPITRES/311-315.md) · Relecture 311–315, menus et actions libres. 12345, 12345, 1235, 1234, télépathie puis 145. Pas d’effacement au 313. Émission variable, réserve inconnue. Titre lié à Kamish (manhwa 115). Position du coffret uniquement mentale. Aucun transport ou accès à Varden accordé. Aucune dépense. Réserve 301–302 maintenue.
+
+
+[316–320](../CHAPITRES/316-320.md) · Relecture 316–320 et contrôle indépendant croisé 311–320. Sélections 12345, 12345, 1235, 1234, demande mentale puis 145, 145, 1 et texte puis 23, 125, 345, 2. Contrôle du 320 effectué avant publication. Accord du 316 respecté. Rapports 5 et 4,5, stabilité +0,4 point. Raid antérieur pris en compte, aucune généralisation. Pas de test de Vlad ou Balthazar avec le coffret. Réserve documentaire 301–302 distincte.
