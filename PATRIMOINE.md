@@ -112,3 +112,6 @@ Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière p
 
 
 [326–330](CHAPITRES/326-330.md) · Choi a payé le déjeuner. Solde inchangé 85 033 100 ₩. Aucun transfert commercial.
+
+
+[341–345](CHAPITRES/341-345.md) · Balthazar apporte la sélection du 344 et ses outils. Deux épées sur la table, aucune cession ou dépense. Solde inchangé.

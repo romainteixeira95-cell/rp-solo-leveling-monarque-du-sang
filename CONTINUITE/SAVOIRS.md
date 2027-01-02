@@ -19,6 +19,10 @@
 | K12 | Vlad | 336, P152 se présente comme Sung Jinwoo | À cette date, informations ultérieures en K13 |
 | K13 | Vlad | 337–339, Jinwoo parle de ses raids et de sa famille | Aucun diagnostic ni durée d’hospitalisation communiqués |
 | K14 | Vlad et Balthazar | 339–340, télépathie sur l’équipement de Vesperis | Jinwoo ignore le contenu |
+| K15 | Jinwoo | Vlad évoque treize enfants et élude son âge | Aucun âge ni secret de Varden révélé |
+| K16 | Vlad | Jinwoo parle de Jinah et déclare 21 ans | Échange privé avec Balthazar par télépathie |
+
+[2 janvier 2027 · 341–345](../CHAPITRES/341-345.md)
 
 [2 janvier 2027 · 337–340](../CHAPITRES/337-340.md)
 

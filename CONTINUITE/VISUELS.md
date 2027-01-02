@@ -1259,3 +1259,6 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 ## P163 · Responsable du personnel de la guilde
 
 [Fiche](../PERSONNAGES/FICHES/P163.md) · Aucun portrait validé. Apparence non établie.
+
+
+[341–345](../CHAPITRES/341-345.md) · P164 · [Sung Jinah](../PERSONNAGES/FICHES/P164.md) évoquée seulement, aucun modèle local validé.

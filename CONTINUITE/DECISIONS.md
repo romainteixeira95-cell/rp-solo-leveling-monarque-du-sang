@@ -15,6 +15,9 @@
 | D09 | 331–335 | Onze essais complémentaires réalisés sur vingt profils | Six initiaux séparés, S hors échelle |
 | D10 | Accord HRP au 336 | P152 désigne Jinwoo dès le 334 | Autres valeurs et compteurs préservés |
 | D11 | 339 | Balthazar a examiné l’épée et l’a rendue à son propriétaire | Aucune réparation ni remise de pièce |
+| D12 | 342 et 345 | Aller et retour de Balthazar accomplis | Deux portails fermés |
+
+[2 janvier 2027 · 341–345](../CHAPITRES/341-345.md)
 
 [2 janvier 2027 · 337–340](../CHAPITRES/337-340.md)
 

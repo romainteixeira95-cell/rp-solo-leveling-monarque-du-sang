@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 340 · Quelques minutes de plus** · Trois ans avant le double donjon.
+**Chapitre 345 · Les deux épées** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -183,3 +183,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [337–340](CHAPITRES/337-340.md) · J16, 14 h 26, salle d’évaluation privée à Séoul. Jinwoo accepte seulement de rester quelques minutes après le départ de Go et demande si c’est au sujet de son épée. Celle-ci est dans son sac. Go présent, réunion à 14 h 30. Reprendre au menu 340.
+
+
+[341–345](CHAPITRES/341-345.md) · J16, 14 h 37, Association à Séoul. Balthazar revenu par portail discret avec les équipements et ses outils. Passage refermé. Deux épées courtes au fourreau sur la table. Jinwoo demande la permission de les prendre en main. Aucune réponse, aucun essai, prêt, don ou achat. Reprendre au menu 345.

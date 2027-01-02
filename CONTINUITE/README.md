@@ -2,15 +2,15 @@
 
 [Reprise active](../REPRISE.md) · [Conduite](../AGENTS.md) · [Sources de la migration](https://github.com/romainteixeira95-cell/rp-solo-leveling-monarque-du-sang/tree/8457330bbae2a7a058bfff31d42b12e8c68b8bbc)
 
-**Vlad · J16, 14 h 26 · Association** — [Chapitre 340 et menu ouvert](../CHAPITRES/337-340.md). Question mentale puis choix 5 du 339 joués.
+**Vlad · J16, 14 h 37 · Association** — [Chapitre 345 et menu ouvert](../CHAPITRES/341-345.md). Choix 2, 3 et 5 du 344 exécutés.
 
-| À vérifier | État au 340 |
+| À vérifier | État au 345 |
 |---|---|
-| Présences | Vlad, Go, Choi, Balthazar, Yu-ri, techniciens et Sung Jinwoo (P152) qui accepte de rester après le départ de Go. Question sur l’épée en attente. Aucun départ collectif confirmé. Aucun essai privé. |
+| Présences | Vlad, Jinwoo et Balthazar autour de deux épées au fourreau. Go et Yu-ri partis. Choi vu avec les techniciens au 341. Aucune salle demandée. |
 | Mesures | Six essais initiaux et onze complémentaires. P152 rectifié à 48 Ar, 4 Ar/s et 89,4 %. Manquent E max., D min., C moyenne haute et max., B min. et max., A min., moyenne basse et max. Aucune conversion générale. |
 | Argent | 85 033 100 ₩. Ni achat de four ni paiement de l’épée. |
-| Agenda | Go disponible jusqu’à 14 h 30. Test accepté en privé, non effectué. Katerina à 15 h, deux cristaux demain à 9 h. |
-| Cycles | Sauvegarde et relecture 5/5, double contrôle 10/10, audit 40/50. Prochaines bornes 345 et 350. Réserve 301–302 maintenue. |
+| Agenda | Go propose demain pour son test privé, horaire à confirmer. Katerina à 15 h, deux cristaux demain à 9 h. |
+| Cycles | Sauvegarde et relecture 5/5, double contrôle 5/10, audit 45/50. Prochaine borne 350. Réserve 301–302 maintenue. |
 
 [Table des sujets](../CONTROLES/CONTINUITE.md) · [Contrôles par lot](../CONTROLES/SCENES_ET_CHOIX.md) · [Atelier 316–320](../CHAPITRES/316-320.md) · [Comptes](../PATRIMOINE.md) · [Lois](../ROYAUME.md)
 

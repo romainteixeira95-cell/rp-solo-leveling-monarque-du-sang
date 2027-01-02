@@ -17,7 +17,10 @@
 | S11 | Association, 330 | Deux séries comparées | Étalonnage à approfondir |
 | S12 | 334–335 | Confidentialité proposée, compatibilité à mesurer arme en main | Aucun essai d’arme réalisé |
 | S13 | Vlad et Jinwoo, 336 | Salutation et présentation de Jinwoo | Présentations terminées au 337 |
-| S14 | 337–340 | Métier, famille, risques, revenus et équipement de Jinwoo abordés | Jinwoo attend de savoir si Vlad veut parler de son épée |
+| S14 | 337–340 | Métier, famille, risques, revenus et équipement de Jinwoo abordés | Épées présentées au 345 |
+| S15 | 343–345 | Familles et âge de Jinwoo abordés | Jinwoo attend de pouvoir soupeser les armes |
+
+[2 janvier 2027 · 341–345](../CHAPITRES/341-345.md)
 
 [2 janvier 2027 · 337–340](../CHAPITRES/337-340.md)
 

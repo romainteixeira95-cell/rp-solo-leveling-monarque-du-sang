@@ -90,3 +90,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [337–340](../CHAPITRES/337-340.md) · J16, 14 h 26, salle d’évaluation privée à Séoul. Jinwoo accepte seulement de rester quelques minutes après le départ de Go et demande si c’est au sujet de son épée. Celle-ci est dans son sac. Go présent, réunion à 14 h 30. Reprendre au menu 340.
+
+
+[341–345](../CHAPITRES/341-345.md) · J16, 14 h 37, Association à Séoul. Balthazar revenu par portail discret avec les équipements et ses outils. Passage refermé. Deux épées courtes au fourreau sur la table. Jinwoo demande la permission de les prendre en main. Aucune réponse, aucun essai, prêt, don ou achat. Reprendre au menu 345.

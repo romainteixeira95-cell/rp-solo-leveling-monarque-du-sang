@@ -156,7 +156,7 @@
 | P149 | [Technicien de l’Association aux relevés locaux](FICHES/P149.md) | Évaluation | À établir | 329 |
 | P150 | [Technicien aux relevés en Arcans](FICHES/P150.md) | Évaluation | À établir | 329 |
 | P151 | [Assistante de la salle d’évaluation](FICHES/P151.md) | Association | À établir | 333 |
-| P152 | [Sung Jinwoo](FICHES/P152.md) | Chasseur de rang E | À établir | 334 et 336 corrigés |
+| P152 | [Sung Jinwoo](FICHES/P152.md) | Chasseur de rang E | 21 ans | 334 et 336 corrigés, 345 |
 | P153 | [Volontaire E · moyenne basse](FICHES/P153.md) | Association | À établir | 334 |
 | P154 | [Volontaire E · moyenne haute](FICHES/P154.md) | Association | À établir | 334 |
 | P155 | [Volontaire D · moyenne basse](FICHES/P155.md) | Association | À établir | 335 |
@@ -168,5 +168,6 @@
 | P161 | [Volontaire B · moyenne haute](FICHES/P161.md) | Association | À établir | 335 |
 | P162 | [Volontaire A · moyenne haute](FICHES/P162.md) | Association | À établir | 335 |
 | P163 | [Responsable du personnel de la guilde](FICHES/P163.md) | Association | À établir | 333 |
+| P164 | [Sung Jinah](FICHES/P164.md) | Sœur de Jinwoo, évoquée | À établir | Nommée au 343 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P164.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P165.
