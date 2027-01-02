@@ -111,3 +111,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [371–375](../CHAPITRES/371-375.md) · Invitation de Sigrid confirmée. Jeu des regards proposé par Morgana. Aucun départ en taxi.
+
+
+[376–380](../CHAPITRES/376-380.md) · Pari E24. Le regard vers le pin précède le départ. Tenue P096 inchangée depuis le 373. Suggestion de style, pas d’achat.

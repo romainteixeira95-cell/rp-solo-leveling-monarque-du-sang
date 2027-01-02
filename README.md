@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 375 · Le premier qui se retourne** · Trois ans avant le double donjon.
+**Chapitre 380 · Une touche de dentelle** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -204,3 +204,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [371–375](CHAPITRES/371-375.md) · Le premier qui se retourne · J16, 20 h 59.
+
+
+[376–380](CHAPITRES/376-380.md) · Une touche de dentelle · J16, 21 h 13.

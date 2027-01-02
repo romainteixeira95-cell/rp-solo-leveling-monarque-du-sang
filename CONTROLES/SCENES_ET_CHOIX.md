@@ -534,3 +534,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [371–375](../CHAPITRES/371-375.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Choix 125, 1 puis parole, 13, 123 et portrait, compliment puis 124. Vérification du calendrier J16–J18, du tutoiement en privé, du portrait P096 et de la distinction entre influence passive et hypnose. Ni réaction humaine acquise, ni pari accepté, ni débit. Menu ouvert. Réserve 301–302 maintenue.
+
+
+[376–380](../CHAPITRES/376-380.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Double contrôle 371–380. Archives et fil comparés, contrôle indépendant du scénario et relecture finale MJ concordants. 125, 1 et question, 13, 123 et portrait, compliment et 124, 24, 134, 3 et réplique, 14, 234 et suggestion. Le souhait reste inconnu, la défaite volontaire hypothétique. Ni taxi ni achat ni début du jeu. Vêtements de Varden distingués de la tenue terrestre. Réserve 301–302 maintenue.

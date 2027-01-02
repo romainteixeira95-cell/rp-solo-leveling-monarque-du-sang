@@ -24,7 +24,10 @@
 | S18 | 358–360 | Vacances et intérêt d’Alaric pour la vitesse sur glace | Course proposée par Valéria, aucune sortie fixée |
 | S19 | 361–365 | Journées racontées, photos montrées, avis sur Terre | Croquis remis au 366 |
 | S20 | 368–370 | Aspirations des Treize et des Roses, commerce sur commande envisagé | Randonnée confirmée au 372 |
-| S21 | 374–375 | Jeu des regards expliqué | Réaction de Vlad libre |
+| S21 | 374–375 | Jeu des regards expliqué | Pari accepté au 377 |
+| S22 | 379–380 | Liberté, enfants, monde changé et style gothique | Morgana demande à choisir une tenue assortie pour Vlad |
+
+[2 janvier 2027 · 376–380](../CHAPITRES/376-380.md)
 
 [2 janvier 2027 · 371–375](../CHAPITRES/371-375.md)
 
