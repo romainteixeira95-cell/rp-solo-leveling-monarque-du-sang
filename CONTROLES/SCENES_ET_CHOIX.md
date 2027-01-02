@@ -543,3 +543,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [386–390](../CHAPITRES/386-390.md) · 2 janvier 2027 · Relecture des cinq scènes et menus, double contrôle 381–390. Archives et fil comparés, contrôle indépendant du scénario et relecture finale MJ concordants. Libre, libre et baiser, 1245 et portrait, 45, 2345, 15, 145, 2345, 4512, 1245. Aucun prélèvement, aucune date imposée. Perception de Vlad libre. 22 000 + 21 000 = 43 000 ₩ dus. Réserve 301–302 maintenue.
+
+
+[391–395](../CHAPITRES/391-395.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Choix 315 et proposition libre, confirmation et 1345, 125, 1 et question puis 25, 24. Amie venue spontanément. Pas de place offerte au 395. Le miroir renvoie au 390. Télépathie privée, pas d’hypnose. 43 000 ₩ dus. Contrôle et audit au 400, réserve 301–302 maintenue.

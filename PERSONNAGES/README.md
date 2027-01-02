@@ -179,6 +179,11 @@
 | P172 | [Passante près du lampadaire](FICHES/P172.md) | Hongdae | Inconnu | 386 |
 | P173 | [Hôtesse du bar au croissant violet](FICHES/P173.md) | Hongdae | Inconnu | 387 |
 | P174 | [Barman du bar au croissant violet](FICHES/P174.md) | Hongdae | Inconnu | 387 |
-| P175 | [Cliente en veste crème](FICHES/P175.md) | Hongdae | Inconnu | 390 |
+| P175 | [Han Soo-ah · Cliente en veste crème](FICHES/P175.md) | Hongdae | Env. 25 ans | 390 |
+| P176 | [Kim Na-ri](FICHES/P176.md) | Hongdae | Adulte | 391 |
+| P177 | [Joueur aux dés près de la fenêtre](FICHES/P177.md) | Hongdae | Inconnu | 392 |
+| P178 | [Amie du joueur aux dés](FICHES/P178.md) | Hongdae | Inconnu | 392 |
+| P179 | [Cliente près de la piste avec son téléphone](FICHES/P179.md) | Hongdae | Inconnu | 392 |
+| P180 | [Amie près de la piste](FICHES/P180.md) | Hongdae | Inconnu | 392 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P176.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P181.

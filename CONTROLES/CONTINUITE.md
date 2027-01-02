@@ -120,3 +120,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [386–390](../CHAPITRES/386-390.md) · Pari gagné. Filature inventée. Souhait utilisé, laboratoire à venir. À distinguer des cocktails servis. Perception personnelle de Morgana uniquement.
+
+
+[391–395](../CHAPITRES/391-395.md) · Le reflet du 390 est un souvenir de P175. Comparaison avec les vampires au conditionnel. Pas de confidence sur le royaume ni sur l’âge.

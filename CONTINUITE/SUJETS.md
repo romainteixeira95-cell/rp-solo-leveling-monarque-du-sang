@@ -27,7 +27,10 @@
 | S21 | 374–375 | Jeu des regards expliqué | Pari accepté au 377 |
 | S22 | 379–380 | Liberté, enfants, monde changé et style gothique | Vlad accepte au 381, aucun achat |
 | S23 | 383–385 | Bar repéré sur téléphone, pari commencé | Bar rejoint au 387, souhait révélé |
-| S24 | 389–390 | Perception de Vlad décrite par Morgana | Réciproque en attente |
+| S24 | 389–390 | Perception de Vlad décrite par Morgana | Vlad perçoit violette et bois fumé au 391 |
+| S25 | 392–395 | Défi des regards au bar, charme naturel, un point concédé à Vlad | Jeu distinct du pari de la rue. Aucun vainqueur annoncé |
+
+[2 janvier 2027 · 391–395](../CHAPITRES/391-395.md)
 
 [2 janvier 2027 · 386–390](../CHAPITRES/386-390.md)
 

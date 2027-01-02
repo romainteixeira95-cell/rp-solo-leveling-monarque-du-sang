@@ -640,7 +640,7 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 ## P079 · Écureuil de la passerelle
 
-[Fiche source](../PERSONNAGES/FICHES/P079.md) · Repère à dater dans la fiche — Nom et âge inconnus. Deux queues, pelage argenté. Traverse le ravin sous les abris de brindilles. Identité commune avec P074 non établie.
+[Fiche source](../PERSONNAGES/FICHES/P079.md) · Repère à dater dans la fiche — Nom et âge encore inconnus au 390. Deux queues, pelage argenté. Traverse le ravin sous les abris de brindilles. Identité commune avec P074 non établie.
 
 **Référence** — —
 
@@ -1281,3 +1281,6 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 
 [386–390](../CHAPITRES/386-390.md) · P172 à P175 sans portrait. P173 chemise blanche et pantalon noir, P175 veste crème.
+
+
+[391–395](../CHAPITRES/391-395.md) · P175 Han Soo-ah, veste crème. P176 Kim Na-ri, carré noir et robe bordeaux. P177–P180 sans portrait.
