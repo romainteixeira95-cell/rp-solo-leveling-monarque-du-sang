@@ -35,6 +35,10 @@
 | K28 | Soo-ah et Na-ri | 396–400, Vlad dit qu’ils ne sont pas chasseurs. Projets commerciaux et cosmétiques évoqués | Aucune confidence sur Varden, la valse ou le projet de couture familial |
 | K29 | Soo-ah et Na-ri | Baiser visible, nombre de tenues annoncé | Aucun accès aux échanges mentaux |
 | K30 | Ji-eun et Min-ji | Tradition du pays d’origine, années de pratique | Ni Varden ni échange mental sur les Roses |
+| K31 | Vlad et Morgana | 416–420, lien Instagram puis écran à 201 306 vues | Dernière remarque mentale privée. Les commentaires ne prouvent aucune identification |
+| K32 | Évangéline et table | 419–420, demande de visites et préférence de Nero | Pas de connaissance automatique pour les absents |
+
+[2 janvier 2027 · 416–420](../CHAPITRES/416-420.md)
 
 [2 janvier 2027 · 406–410](../CHAPITRES/406-410.md)
 

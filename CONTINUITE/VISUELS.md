@@ -1,4 +1,4 @@
-# Répertoire visuel · 185 identifiants
+# Répertoire visuel · 191 identifiants
 
 [Tableau](README.md) · [Reprise unique](../REPRISE.md) · [Consignes](../AGENTS.md)
 
@@ -1373,3 +1373,27 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 [Fiche](../PERSONNAGES/FICHES/P184.md) · Aucun portrait individuel validé.
 
 [407 · Valse](../PERSONNAGES/IMAGES/Valse-407.png) · [408 · Baiser corrigé](../PERSONNAGES/IMAGES/Baiser-408.png). Première anatomie rejetée. Nouvelle proposition avec bascule plus légère, sans validation HRP présumée.
+
+## P185 · @Minji_92
+
+[Fiche](../PERSONNAGES/FICHES/P185.md) · Aucun visuel connu.
+
+## P186 · @SeoulDanceAcademy
+
+[Fiche](../PERSONNAGES/FICHES/P186.md) · Aucun visuel connu.
+
+## P187 · @DarkMoon
+
+[Fiche](../PERSONNAGES/FICHES/P187.md) · Aucun visuel connu.
+
+## P188 · @Hyun_woo
+
+[Fiche](../PERSONNAGES/FICHES/P188.md) · Aucun visuel connu.
+
+## P189 · @YunaKim
+
+[Fiche](../PERSONNAGES/FICHES/P189.md) · Aucun visuel connu.
+
+## P190 · @Jisoo_art
+
+[Fiche](../PERSONNAGES/FICHES/P190.md) · Aucun visuel connu.

@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 415 · Encore cinq minutes** · Trois ans avant le double donjon.
+**Chapitre 420 · Le premier joueur** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -228,3 +228,5 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [411–415](CHAPITRES/411-415.md) · Encore cinq minutes · J17, 7 h 12.
+
+[416–420](CHAPITRES/416-420.md) · Le premier joueur · J17, 7 h 52.

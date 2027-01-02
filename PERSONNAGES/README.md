@@ -189,5 +189,11 @@
 | P182 | [Park Min-ji](FICHES/P182.md) | Hongdae | Inconnu | 407 |
 | P183 | [Premier membre du couple près de la fontaine](FICHES/P183.md) | Hongdae | Inconnu | 407 |
 | P184 | [Second membre du couple près de la fontaine](FICHES/P184.md) | Hongdae | Inconnu | 407 |
+| P185 | [@Minji_92](FICHES/P185.md) | Instagram | Inconnu | 417 |
+| P186 | [@SeoulDanceAcademy](FICHES/P186.md) | Instagram | Inconnu | 417 |
+| P187 | [@DarkMoon](FICHES/P187.md) | Instagram | Inconnu | 417 |
+| P188 | [@Hyun_woo](FICHES/P188.md) | Instagram | Inconnu | 417 |
+| P189 | [@YunaKim](FICHES/P189.md) | Instagram | Inconnu | 417 |
+| P190 | [@Jisoo_art](FICHES/P190.md) | Instagram | Inconnu | 417 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P185.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P191.

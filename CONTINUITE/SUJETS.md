@@ -33,6 +33,9 @@
 | S27 | 402–405 | Intimité et jalousie discutées par télépathie | Valse acceptée au 406 et dansée aux 407–408 |
 | S28 | 409–410 | Valse ancienne, pays non nommé, deux angles reçus | Instagram et TikTok envisagés |
 | S29 | 411–415 | Retour par portail et nuit ensemble | Morgana demande cinq minutes au réveil |
+| S30 | 416–420 | Instagram de Ji-eun, école, projets du matin | Danse de Lilith jouée, celle de Katerina en attente. Nero veut créer des jeux en groupe |
+
+[2 janvier 2027 · 416–420](../CHAPITRES/416-420.md)
 
 [2 janvier 2027 · 411–415](../CHAPITRES/411-415.md)
 

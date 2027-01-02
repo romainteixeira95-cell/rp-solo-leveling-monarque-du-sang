@@ -135,3 +135,5 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [411–415](../CHAPITRES/411-415.md) · Départ des deux spectatrices sans demande de liens. Portail refermé, aucun taxi retour. Nuit passée ensemble. J17 à 9 h pour les cristaux, horaire distinct non confirmé pour Go.
+
+[416–420](../CHAPITRES/416-420.md) · J17 · Vidéo de Ji-eun publique, devis Na-ri toujours privé. Lilith a dansé, Katerina attend. Écoles et clubs à contacter. Choi à 9 h, Go sans horaire.

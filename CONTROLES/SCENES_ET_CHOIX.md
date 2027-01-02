@@ -558,3 +558,5 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [411–415](../CHAPITRES/411-415.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Choix 4, 15, 1234, 12345, 12345. Trois temps rappelés du 405. Ellipse au J17 sans autre engagement. Téléphone non lu, ni diffusion ni message supposés. Randonnée au J18. Réserve 301–302 maintenue.
+
+[416–420](../CHAPITRES/416-420.md) · 2 janvier 2027 · Réapplication 416–420. Menus 416–418 reconstitués du résumé, 419 du fil, 420 archivé. Réponses 12345, 12345, 12345, 23, 12345. Au 419, ni frais, ni test, ni consultation générale. Au 420, aucune inscription, activité de création à confirmer. Double contrôle 411–420 par MJ et agent indépendant sur archive 411–415, résumé 416–418, fil 419 et projet 420. Concordance sur le retour, le réveil, les choix et les contraintes. Préférence de Nero précisée, Instagram distingué de TikTok. Pas de visuel nouveau. Réserve historique 301–302 maintenue.

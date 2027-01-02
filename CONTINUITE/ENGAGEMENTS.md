@@ -25,13 +25,17 @@
 | E19 | 360 | Alaric en vacances, travail interdit sauf urgence véritable | Les régents assurent le quotidien |
 | E20 | 365 | Dessin montré au 366 | Bleu terminé au 371, six pattes à corriger |
 | E21 | 367 | Encadrement accepté par Lilith une fois le dessin terminé | Cadre non acheté |
-| E22 | 370 | Évangéline comparera les établissements pour six | Aucune inscription |
+| E22 | 370 | 418–420, premières pistes pour six, appels prévus pour visites et club | Aucune inscription |
 | E23 | 372 | Randonnée à deux J18, Sigrid prépare le trajet et réveille Vlad | Aucun gage convenu |
 | E24 | 377 | Pari accepté, un souhait dans les limites de chacun | Gagné par Vlad au 386, voir D18 et E25 |
 | E25 | 387 | Une nuit à Vesperis pour créer deux parfums ensemble | Date ouverte, aucun prélèvement |
 | E26 | 400 | Devis privé pour trois tenues chacun, sans diffusion. Na-ri attend un message | Aucun prix ou créneau accepté. E08 concerne uniquement Seo-ah |
 | E27 | 404 | Addition présentée, 43 000 ₩ | Réglée par carte au 406 |
-| E28 | 409–410 | Publication de la danse autorisée par les deux danseurs | Aucune publication constatée. E26 reste privé |
+| E28 | 409–410 | Publication de la danse autorisée par les deux danseurs | 416–420, Instagram de Ji-eun constaté, TikTok inconnu. E26 reste privé |
+| E29 | 420 | Lilith pourra inviter ses copines chez elle | Aucune visite fixée |
+| E30 | 416–417 | Choi et Vlad confirment 9 h pour les deux cristaux | Go reste distinct |
+
+[2 janvier 2027 · 416–420](../CHAPITRES/416-420.md)
 
 [2 janvier 2027 · 406–410](../CHAPITRES/406-410.md)
 

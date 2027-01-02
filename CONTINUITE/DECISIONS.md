@@ -24,6 +24,9 @@
 | D18 | 386–387 | Victoire de Vlad et souhait utilisé pour réaliser celui de Morgana | Aucun second souhait |
 | D19 | 400 | Vlad préfère une séance privée payante avec Morgana | Aucune autorisation de diffusion ni réservation |
 | D20 | 406 et 410 | Paiement du bar puis réception de deux vidéos | Aucun second débit. Aucun message envoyé à Na-ri |
+| D21 | 416–420 | Instagram de Ji-eun publié et consulté. Visites scolaires demandées | Ni choix de collège ni inscription |
+
+[2 janvier 2027 · 416–420](../CHAPITRES/416-420.md)
 
 [2 janvier 2027 · 406–410](../CHAPITRES/406-410.md)
 
