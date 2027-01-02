@@ -22,6 +22,9 @@
 | D16 | 364 HRP | Katerina répond directement à Vlad en le tutoyant | Respecter le destinataire même en groupe |
 | D17 | 369–370 | Les six mineurs P008 à P013 iront à l’école | Groupe de son âge pour Lilith |
 | D18 | 386–387 | Victoire de Vlad et souhait utilisé pour réaliser celui de Morgana | Aucun second souhait |
+| D19 | 400 | Vlad préfère une séance privée payante avec Morgana | Aucune autorisation de diffusion ni réservation |
+
+[2 janvier 2027 · 396–400](../CHAPITRES/396-400.md)
 
 [2 janvier 2027 · 386–390](../CHAPITRES/386-390.md)
 

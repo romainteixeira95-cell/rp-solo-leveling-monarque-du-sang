@@ -123,3 +123,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [391–395](../CHAPITRES/391-395.md) · Le reflet du 390 est un souvenir de P175. Comparaison avec les vampires au conditionnel. Pas de confidence sur le royaume ni sur l’âge.
+
+
+[396–400](../CHAPITRES/396-400.md) · Han Soo-ah P175 déclare être guérisseuse E, sans raid. Photographe indépendante Kim Na-ri P176 distincte de Yoon Seo-ah P135. Carte reçue, aucune diffusion autorisée. [Audit 400](AUDIT-400.md).

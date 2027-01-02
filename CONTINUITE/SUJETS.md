@@ -29,6 +29,9 @@
 | S23 | 383–385 | Bar repéré sur téléphone, pari commencé | Bar rejoint au 387, souhait révélé |
 | S24 | 389–390 | Perception de Vlad décrite par Morgana | Vlad perçoit violette et bois fumé au 391 |
 | S25 | 392–395 | Défi des regards au bar, charme naturel, un point concédé à Vlad | Jeu distinct du pari de la rue. Aucun vainqueur annoncé |
+| S26 | 398–400 | Studio gothique, trois décors vus. Carte reçue | Pose ou mouvement à décider |
+
+[2 janvier 2027 · 396–400](../CHAPITRES/396-400.md)
 
 [2 janvier 2027 · 391–395](../CHAPITRES/391-395.md)
 

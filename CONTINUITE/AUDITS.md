@@ -20,5 +20,6 @@ Au 320, 186 450 ÷ 37 290 = 5 et 12 780 ÷ 2 840 = 4,5. Écart de stabilité de 
 | [330](../CHAPITRES/326-330.md), 321–330 | Fil et chapitres | Essai accepté au 322 | Une mesure après déjeuner ne donne pas un maximum | +4 870 Ar, +80 Ar/s, stabilité inchangée | Reprise, fiches, E07, S08 | Contrôle indépendant concordant, réserve 301–302 maintenue |
 | [340](../CHAPITRES/337-340.md), 331–340 | Fil et correction 336 | P152 corrigé | Ne pas confondre avec P144, pas de 2e essai | 11 profils sur 20, écarts D/C 50 Ar et 37 Ar/s | Reprise et registres | Contrôles concordants, réserve 301–302 maintenue |
 | [350](../CONTROLES/AUDIT-350.md), 301–350 | Onze fichiers et fil | 50 chapitres | Doublon 336, salaire supposé, double débit | 50 uniques, 95 M ₩ estimés, solde 85 033 100 ₩ | Reprise, fiches, inventaire et registres | Relu, réserve 301–302 maintenue |
+| [400](../CONTROLES/AUDIT-400.md), 351–400 | Dix archives et fil | Fiches, mines et choix | Ordre au 392, ancien index et état minier | 50 chapitres, 250 choix, 181 fiches, 43 000 ₩ dus | Reprise, registres, fiches, index visuel | Rapport relu, réserve 301–302 maintenue |
 
 Classer chaque conclusion comme confirmée, corrigée, partielle ou invérifiable. Une nouvelle preuve peut lever une réserve. Un bon score simulé ne le peut pas.

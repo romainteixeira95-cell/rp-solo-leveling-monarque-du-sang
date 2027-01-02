@@ -2,15 +2,15 @@
 
 [Reprise active](../REPRISE.md) · [Conduite](../AGENTS.md) · [Sources de la migration](https://github.com/romainteixeira95-cell/rp-solo-leveling-monarque-du-sang/tree/8457330bbae2a7a058bfff31d42b12e8c68b8bbc)
 
-**Vlad · J16, 22 h 35 · Hongdae** — [Chapitre 395 et menu ouvert](../CHAPITRES/391-395.md). Choix 2 et 4.
+**Vlad · J16, 22 h 48 · Hongdae** — [Chapitre 400 et menu ouvert](../CHAPITRES/396-400.md). Choix 1, 2, 3 et 5.
 
-| À vérifier | État au 395 |
+| À vérifier | État au 400 |
 |---|---|
-| Présences | Vlad et Morgana au comptoir, Han Soo-ah et Kim Na-ri auprès d’eux. Pouvoir hypothétique à choisir. |
+| Présences | Au comptoir avec Morgana, Soo-ah et Na-ri. Carte de Na-ri reçue. Devis privé à venir. Valse suggérée en privé. |
 | Mesures | Six essais initiaux et onze complémentaires. P152 rectifié à 48 Ar, 4 Ar/s et 89,4 %. Manquent E max., D min., C moyenne haute et max., B min. et max., A min., moyenne basse et max. Aucune conversion générale. |
 | Argent | 85 033 100 ₩ documentés avant taxi, tarif inconnu. 43 000 ₩ à régler au bar. Nero annonce 13 500 ₩, source à identifier. Équipement donné à Jinwoo. Rémunération des essais à fixer. |
 | Agenda | Go propose demain pour son test privé, horaire à confirmer. Randonnée J18 à l’aube avec Sigrid, dessin de Lilith à terminer, écoles à comparer, patinage non décidé, deux cristaux demain à 9 h. |
-| Cycles | Sauvegarde et relecture 5/5, double contrôle 5/10, audit 45/50. Prochaine borne 400. [Réserve 301–302](../CONTROLES/AUDIT-350.md) maintenue. |
+| Cycles | Sauvegarde et relecture 5/5, double contrôle 10/10, [audit vérifié 50/50](../CONTROLES/AUDIT-400.md). Prochaines bornes 405, 410 et 450. [Réserve 301–302](../CONTROLES/AUDIT-350.md) maintenue. |
 
 [Table des sujets](../CONTROLES/CONTINUITE.md) · [Contrôles par lot](../CONTROLES/SCENES_ET_CHOIX.md) · [Atelier 316–320](../CHAPITRES/316-320.md) · [Comptes](../PATRIMOINE.md) · [Lois](../ROYAUME.md)
 

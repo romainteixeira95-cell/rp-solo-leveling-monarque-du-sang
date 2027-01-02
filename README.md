@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 395 · Le miroir derrière le bar** · Trois ans avant le double donjon.
+**Chapitre 400 · Derrière les vitraux** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -216,3 +216,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [391–395](CHAPITRES/391-395.md) · Le miroir derrière le bar · J16, 22 h 35.
+
+
+[396–400](CHAPITRES/396-400.md) · Derrière les vitraux · [Audit 400](CONTROLES/AUDIT-400.md).

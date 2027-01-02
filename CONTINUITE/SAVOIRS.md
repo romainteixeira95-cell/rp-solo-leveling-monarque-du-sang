@@ -32,6 +32,9 @@
 | K25 | Vlad | P171 a complimenté le manteau de Morgana | Seule Morgana affirme qu’elle s’est retournée |
 | K26 | Vlad et Morgana | Télépathie sur le sang, la peau et les cristaux | Personnel et clients hors de ce lien |
 | K27 | P175 et P176 | Prénoms, canines naturelles, connaissance ancienne et plaisanterie sur les vampires | Ni nature révélée, ni durée exacte, ni lien mental connu |
+| K28 | Soo-ah et Na-ri | 396–400, Vlad dit qu’ils ne sont pas chasseurs. Projets commerciaux et cosmétiques évoqués | Aucune confidence sur Varden, la valse ou le projet de couture familial |
+
+[2 janvier 2027 · 396–400](../CHAPITRES/396-400.md)
 
 [2 janvier 2027 · 391–395](../CHAPITRES/391-395.md)
 

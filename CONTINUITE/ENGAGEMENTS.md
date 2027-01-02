@@ -11,7 +11,7 @@
 | E05 | Production | Cinq fours dont le prototype, 500 ordinaires gratuits par unité | 2 500 prévus, aucun débit par anticipation |
 | E06 | Épée, 318 | Estimation de 10 M ₩ hors amélioration | Supplément et accord définitif requis. Cadeau non choisi |
 | E07 | Essais, 316–320 | Premier essai de Yu-ri effectué | Deuxième mesure réalisée au 330 |
-| E08 | Image, 283 et suivi | Portfolio de Seo-ah limité au portrait de profil | Autorisation distincte d’une publication constatée |
+| E08 | Image, 283–284 et suivi | Portfolio de Seo-ah limité au portrait de profil | Autorisation distincte d’une publication constatée |
 | E09 | Association, 321–324 | 13 h 30 confirmé avec quatre volontaires et Yu-ri | Six essais réalisés au 330, voir E11 |
 | E10 | Balthazar, 324 | Trois exemplaires prêts aux forges au 355 | Aucun transfert établi |
 | E11 | Go, 330 | Accepte après le départ des volontaires | Confidentialité, demain proposé au 341 sans confirmation |
@@ -29,6 +29,9 @@
 | E23 | 372 | Randonnée à deux J18, Sigrid prépare le trajet et réveille Vlad | Aucun gage convenu |
 | E24 | 377 | Pari accepté, un souhait dans les limites de chacun | Gagné par Vlad au 386, voir D18 et E25 |
 | E25 | 387 | Une nuit à Vesperis pour créer deux parfums ensemble | Date ouverte, aucun prélèvement |
+| E26 | 400 | Na-ri préparera un devis privé, sans portfolio ni réseaux | Aucun prix ou créneau accepté. E08 concerne uniquement Seo-ah |
+
+[2 janvier 2027 · 396–400](../CHAPITRES/396-400.md)
 
 [2 janvier 2027 · 386–390](../CHAPITRES/386-390.md)
 

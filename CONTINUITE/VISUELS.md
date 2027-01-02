@@ -1,4 +1,4 @@
-# Répertoire visuel · 149 identifiants
+# Répertoire visuel · 181 identifiants
 
 [Tableau](README.md) · [Reprise unique](../REPRISE.md) · [Consignes](../AGENTS.md)
 
@@ -1264,6 +1264,76 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 [Fiche](../PERSONNAGES/FICHES/P163.md) · Aucun portrait validé. Apparence non établie.
 
+
+## P164 · Sung Jinah
+
+[Fiche](../PERSONNAGES/FICHES/P164.md) · Aucun portrait validé. 
+
+## P165 · Chauffeur du taxi vers Hongdae
+
+[Fiche](../PERSONNAGES/FICHES/P165.md) · Aucun portrait validé. 
+
+## P166 · Première passante de Hongdae
+
+[Fiche](../PERSONNAGES/FICHES/P166.md) · Aucun portrait validé. 
+
+## P167 · Seconde passante de Hongdae
+
+[Fiche](../PERSONNAGES/FICHES/P167.md) · Aucun portrait validé. 
+
+## P168 · Passant attiré par Morgana à Hongdae
+
+[Fiche](../PERSONNAGES/FICHES/P168.md) · Aucun portrait validé. 
+
+## P169 · Ami du passant de Hongdae
+
+[Fiche](../PERSONNAGES/FICHES/P169.md) · Aucun portrait validé. 
+
+## P170 · Passant en veste en jean
+
+[Fiche](../PERSONNAGES/FICHES/P170.md) · Aucun portrait validé. 
+
+## P171 · Passante au béret rouge
+
+[Fiche](../PERSONNAGES/FICHES/P171.md) · Aucun portrait validé. 
+
+## P172 · Passante près du lampadaire
+
+[Fiche](../PERSONNAGES/FICHES/P172.md) · Aucun portrait validé. 
+
+## P173 · Hôtesse du bar au croissant violet
+
+[Fiche](../PERSONNAGES/FICHES/P173.md) · Aucun portrait validé. 
+
+## P174 · Barman du bar au croissant violet
+
+[Fiche](../PERSONNAGES/FICHES/P174.md) · Aucun portrait validé. 
+
+## P175 · Han Soo-ah · Cliente en veste crème
+
+[Fiche](../PERSONNAGES/FICHES/P175.md) · Aucun portrait validé. Cheveux châtain foncé, veste crème et jupe noire.
+
+## P176 · Kim Na-ri
+
+[Fiche](../PERSONNAGES/FICHES/P176.md) · Aucun portrait validé. Carré noir, robe bordeaux et veste de cuir noir.
+
+## P177 · Joueur aux dés près de la fenêtre
+
+[Fiche](../PERSONNAGES/FICHES/P177.md) · Aucun portrait validé. 
+
+## P178 · Amie du joueur aux dés
+
+[Fiche](../PERSONNAGES/FICHES/P178.md) · Aucun portrait validé. 
+
+## P179 · Cliente près de la piste avec son téléphone
+
+[Fiche](../PERSONNAGES/FICHES/P179.md) · Aucun portrait validé. 
+
+## P180 · Amie près de la piste
+
+[Fiche](../PERSONNAGES/FICHES/P180.md) · Aucun portrait validé. 
+
+## Illustrations et compléments par chapitre
 
 [341–345](../CHAPITRES/341-345.md) · P164 · [Sung Jinah](../PERSONNAGES/FICHES/P164.md) évoquée seulement, aucun modèle local validé.
 
