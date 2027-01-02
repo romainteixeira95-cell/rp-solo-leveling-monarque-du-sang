@@ -1,4 +1,4 @@
-# Répertoire visuel · 181 identifiants
+# Répertoire visuel · 185 identifiants
 
 [Tableau](README.md) · [Reprise unique](../REPRISE.md) · [Consignes](../AGENTS.md)
 
@@ -1354,3 +1354,22 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 
 [391–395](../CHAPITRES/391-395.md) · P175 Han Soo-ah, veste crème. P176 Kim Na-ri, carré noir et robe bordeaux. P177–P180 sans portrait.
+
+
+## P181 · Lee Ji-eun
+
+[Fiche](../PERSONNAGES/FICHES/P181.md) · Aucun portrait individuel validé.
+
+## P182 · Park Min-ji
+
+[Fiche](../PERSONNAGES/FICHES/P182.md) · Aucun portrait individuel validé.
+
+## P183 · Premier membre du couple près de la fontaine
+
+[Fiche](../PERSONNAGES/FICHES/P183.md) · Aucun portrait individuel validé.
+
+## P184 · Second membre du couple près de la fontaine
+
+[Fiche](../PERSONNAGES/FICHES/P184.md) · Aucun portrait individuel validé.
+
+[407 · Valse](../PERSONNAGES/IMAGES/Valse-407.png) · [408 · Baiser corrigé](../PERSONNAGES/IMAGES/Baiser-408.png). Première anatomie rejetée. Nouvelle proposition avec bascule plus légère, sans validation HRP présumée.

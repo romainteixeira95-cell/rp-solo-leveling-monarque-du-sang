@@ -185,5 +185,9 @@
 | P178 | [Amie du joueur aux dés](FICHES/P178.md) | Hongdae | Inconnu | 392 |
 | P179 | [Cliente près de la piste avec son téléphone](FICHES/P179.md) | Hongdae | Inconnu | 392 |
 | P180 | [Amie près de la piste](FICHES/P180.md) | Hongdae | Inconnu | 392 |
+| P181 | [Lee Ji-eun](FICHES/P181.md) | Hongdae | Inconnu | 407 |
+| P182 | [Park Min-ji](FICHES/P182.md) | Hongdae | Inconnu | 407 |
+| P183 | [Premier membre du couple près de la fontaine](FICHES/P183.md) | Hongdae | Inconnu | 407 |
+| P184 | [Second membre du couple près de la fontaine](FICHES/P184.md) | Hongdae | Inconnu | 407 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P181.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P185.

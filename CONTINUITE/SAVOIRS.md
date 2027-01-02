@@ -34,6 +34,9 @@
 | K27 | P175 et P176 | Prénoms, canines naturelles, connaissance ancienne et plaisanterie sur les vampires | Ni nature révélée, ni durée exacte, ni lien mental connu |
 | K28 | Soo-ah et Na-ri | 396–400, Vlad dit qu’ils ne sont pas chasseurs. Projets commerciaux et cosmétiques évoqués | Aucune confidence sur Varden, la valse ou le projet de couture familial |
 | K29 | Soo-ah et Na-ri | Baiser visible, nombre de tenues annoncé | Aucun accès aux échanges mentaux |
+| K30 | Ji-eun et Min-ji | Tradition du pays d’origine, années de pratique | Ni Varden ni échange mental sur les Roses |
+
+[2 janvier 2027 · 406–410](../CHAPITRES/406-410.md)
 
 [2 janvier 2027 · 401–405](../CHAPITRES/401-405.md)
 

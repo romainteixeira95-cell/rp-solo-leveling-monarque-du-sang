@@ -129,3 +129,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [401–405](../CHAPITRES/401-405.md) · Invitation à danser ce soir distincte de la valse non retenue au devis. Pas de départ décidé.
+
+
+[406–410](../CHAPITRES/406-410.md) · Danse terminée. Accord pour les deux vidéos de la place uniquement, distinct du devis de studio. Manteau repris au 408.

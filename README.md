@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 405 · À deux, ce soir** · Trois ans avant le double donjon.
+**Chapitre 410 · Deux angles pour une valse** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -222,3 +222,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [401–405](CHAPITRES/401-405.md) · À deux, ce soir · J16, 22 h 57.
+
+
+[406–410](CHAPITRES/406-410.md) · Deux angles pour une valse · J16, 23 h 16.

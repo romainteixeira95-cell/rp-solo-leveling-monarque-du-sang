@@ -30,7 +30,10 @@
 | S24 | 389–390 | Perception de Vlad décrite par Morgana | Vlad perçoit violette et bois fumé au 391 |
 | S25 | 392–395 | Défi des regards au bar, charme naturel, un point concédé à Vlad | Jeu distinct du pari de la rue. Aucun vainqueur annoncé |
 | S26 | 398–400 | Studio gothique, trois décors vus. Carte reçue | Portrait en pied et photos spontanées retenus |
-| S27 | 402–405 | Intimité et jalousie discutées par télépathie | Morgana propose une valse ce soir, réponse libre |
+| S27 | 402–405 | Intimité et jalousie discutées par télépathie | Valse acceptée au 406 et dansée aux 407–408 |
+| S28 | 409–410 | Valse ancienne, pays non nommé, deux angles reçus | Instagram et TikTok envisagés |
+
+[2 janvier 2027 · 406–410](../CHAPITRES/406-410.md)
 
 [2 janvier 2027 · 401–405](../CHAPITRES/401-405.md)
 

@@ -552,3 +552,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [401–405](../CHAPITRES/401-405.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Libre et 3, libre, libre, 1235, libre. Télépathie privée, baiser visible au 404. Valse non demandée à Na-ri. Trois tenues par personne pour deux. 22 000 + 21 000 = 43 000 ₩, addition présentée, ni paiement ni message. Question de Soo-ah ouverte. Réserve 301–302 maintenue.
+
+
+[406–410](../CHAPITRES/406-410.md) · 2 janvier 2027 · Relecture 406–410 et double contrôle 401–410. Libre+3, libre, libre, 1235, libre, 125, 12345, 12345, 145, 12345. Contrôle indépendant concordant sur les effets et menu. Paiement unique au 406, pas de message à Na-ri, transfert des deux angles au 410. Correction visuelle HRP hors compteur, appuis séparés, bras de soutien, manteau au banc pendant le baiser. Pas de révélation du nom de Varden ni de promesse de cinq danses. Réserve 301–302 maintenue.

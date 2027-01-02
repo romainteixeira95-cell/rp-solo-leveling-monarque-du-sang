@@ -136,3 +136,6 @@ Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière p
 
 
 [401–405](CHAPITRES/401-405.md) · Addition présentée pour les deux verres terminés, toujours 43 000 ₩ dus. Aucun débit joué.
+
+
+[406–410](CHAPITRES/406-410.md) · Addition payée par carte au 406 une seule fois. 85 033 100 − 43 000 = 84 990 100 ₩ avant rapprochement du taxi et de la dépense de Nero, compte payeur inconnu.

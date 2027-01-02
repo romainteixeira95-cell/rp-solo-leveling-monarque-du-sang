@@ -2,15 +2,15 @@
 
 [Reprise active](../REPRISE.md) · [Conduite](../AGENTS.md) · [Sources de la migration](https://github.com/romainteixeira95-cell/rp-solo-leveling-monarque-du-sang/tree/8457330bbae2a7a058bfff31d42b12e8c68b8bbc)
 
-**Vlad · J16, 22 h 57 · Hongdae** — [Chapitre 405 et menu ouvert](../CHAPITRES/401-405.md). Intervention télépathique libre.
+**Vlad · J16, 23 h 16 · Hongdae** — [Chapitre 410 et menu ouvert](../CHAPITRES/406-410.md). Choix 1 à 5.
 
-| À vérifier | État au 405 |
+| À vérifier | État au 410 |
 |---|---|
-| Présences | Au comptoir avec Morgana, Soo-ah et Na-ri. Verres terminés. Valse proposée en privé et question de Soo-ah en attente. |
+| Présences | Place de la fontaine. Vlad, Morgana, Lee Ji-eun et Park Min-ji. Deux vidéos reçues. |
 | Mesures | Six essais initiaux et onze complémentaires. P152 rectifié à 48 Ar, 4 Ar/s et 89,4 %. Manquent E max., D min., C moyenne haute et max., B min. et max., A min., moyenne basse et max. Aucune conversion générale. |
-| Argent | 85 033 100 ₩ documentés avant taxi, tarif inconnu. 43 000 ₩ à régler au bar. Nero annonce 13 500 ₩, source à identifier. Équipement donné à Jinwoo. Rémunération des essais à fixer. |
+| Argent | 43 000 ₩ réglés. 84 990 100 ₩ hors taxi non chiffré et autres écarts non rapprochés. Nero annonce 13 500 ₩, source à identifier. Équipement donné à Jinwoo. Rémunération des essais à fixer. |
 | Agenda | Go propose demain pour son test privé, horaire à confirmer. Randonnée J18 à l’aube avec Sigrid, dessin de Lilith à terminer, écoles à comparer, patinage non décidé, deux cristaux demain à 9 h. |
-| Cycles | Sauvegarde et relecture 5/5, double contrôle 5/10, audit 5/50. Prochaines bornes 410 et 450. [Réserve 301–302](../CONTROLES/AUDIT-350.md) maintenue. |
+| Cycles | Sauvegarde et relecture 5/5, double contrôle 10/10, audit 10/50. Prochaines bornes 415, 420 et 450. [Réserve 301–302](../CONTROLES/AUDIT-350.md) maintenue. |
 
 [Table des sujets](../CONTROLES/CONTINUITE.md) · [Contrôles par lot](../CONTROLES/SCENES_ET_CHOIX.md) · [Atelier 316–320](../CHAPITRES/316-320.md) · [Comptes](../PATRIMOINE.md) · [Lois](../ROYAUME.md)
 

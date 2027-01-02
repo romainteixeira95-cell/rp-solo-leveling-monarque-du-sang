@@ -30,7 +30,10 @@
 | E24 | 377 | Pari accepté, un souhait dans les limites de chacun | Gagné par Vlad au 386, voir D18 et E25 |
 | E25 | 387 | Une nuit à Vesperis pour créer deux parfums ensemble | Date ouverte, aucun prélèvement |
 | E26 | 400 | Devis privé pour trois tenues chacun, sans diffusion. Na-ri attend un message | Aucun prix ou créneau accepté. E08 concerne uniquement Seo-ah |
-| E27 | 404 | Addition présentée, 43 000 ₩ | Règlement à jouer |
+| E27 | 404 | Addition présentée, 43 000 ₩ | Réglée par carte au 406 |
+| E28 | 409–410 | Publication de la danse autorisée par les deux danseurs | Aucune publication constatée. E26 reste privé |
+
+[2 janvier 2027 · 406–410](../CHAPITRES/406-410.md)
 
 [2 janvier 2027 · 401–405](../CHAPITRES/401-405.md)
 
