@@ -109,3 +109,6 @@ Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière p
 
 
 [321–325](CHAPITRES/321-325.md) · 85 033 100 ₩ inchangés. Choi invite au déjeuner. Nomenclature indicative au 324, aucun débit de matériaux pour les trois appareils déjà fabriqués.
+
+
+[326–330](CHAPITRES/326-330.md) · Choi a payé le déjeuner. Solde inchangé 85 033 100 ₩. Aucun transfert commercial.

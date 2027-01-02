@@ -501,3 +501,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [321–325](../CHAPITRES/321-325.md) · 2 janvier 2027. Méthode E, référentiel 11e945e2, consignes locales a6d37764. Relecture 321–325. Demande libre, 12345, deux questions, pause sans décompte, 12345 puis 12. Rendez-vous et test personnel de Go distincts. Trois appareils à préparer, aucune livraison. Épée et mesures inchangées. Aucun achat ni commande de boisson. 325 vérifié, prochain double contrôle au 330. Réserve 301–302 maintenue.
+
+
+[326–330](../CHAPITRES/326-330.md) · 2 janvier 2027. Relecture 326–330 et double contrôle 321–330. Demande libre, 12345, questions libres, pause et reprise sans incrément, 12345, 12, 123, 45, 1235, Eldarion et ellipse, 12345. Vérification MJ — un coffret, menu 329 consommé, pas de test de Go, pas de contrat. La plaisanterie de Choi reprend le gril du 326 sans divulguer la conversation privée. Contrôle indépendant — même ordre, deux séries conservées, aucune extrapolation de la récupération. Écart de 4 870 Ar et 80 Ar/s confirmé. Menu revu pour permettre à Yu-ri de répondre avant le départ. Réserve 301–302 maintenue.

@@ -1152,6 +1152,8 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 ## P143 · Kang Yu-ri
 
+[Ch. 329–330](../CHAPITRES/326-330.md) · À l’Association, pantalon noir, chemisier blanc et bottines en cuir. Armure retirée.
+
 [Fiche source](../PERSONNAGES/FICHES/P143.md) · Blonde aux cheveux courts, armure rouge et blanche, épée à la taille, garde ébréchée.
 
 **Référence** — [Hall corrigé, scène 303](../PERSONNAGES/IMAGES/303-hall.png)
@@ -1197,3 +1199,11 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 **Référence** — Aucun portrait validé.
 
 **À exclure** — Ne pas déduire la tenue ni les traits à partir de la fonction.
+
+## P149 · Technicien de l’Association aux relevés locaux
+
+[Fiche](../PERSONNAGES/FICHES/P149.md) · Apparence inconnue, aucun portrait validé.
+
+## P150 · Technicien aux relevés en Arcans
+
+[Fiche](../PERSONNAGES/FICHES/P150.md) · Apparence inconnue, aucun portrait validé.

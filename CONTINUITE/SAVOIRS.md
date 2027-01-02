@@ -10,9 +10,13 @@
 | K04 | Han | 316–318, examen direct et chiffrage | Aucun accord final de la cliente |
 | K05 | Balthazar | 317–320, identification du coffret et lecture des inscriptions | Une explication de l’unité ne livre pas les secrets du royaume |
 | K06 | Choi | 319–320, lecture traduite puis comparaison orale | Aucune échelle générale des rangs |
-| K07 | Yu-ri | 318–320, estimation entendue et mesure personnelle | Ignore sa mesure au repos |
+| K07 | Yu-ri | 318–320, estimation entendue et mesure personnelle | Connaît son second résultat au 330, maximum inconnu |
 | K08 | Vlad | 315, position transmise mentalement puis récupération au 318 | Le canal mental ne renseigne pas tout le groupe |
 | K09 | Vlad | 324, message mental de Balthazar sur la transmission | Aucun témoin présumé |
+| K09 | Choi | 329, Vlad évoque Eldarion | Rencontre non établie |
+| K10 | Techniciens | 330, fonctionnement et relevés | Origine de Varden non divulguée |
+
+[2 janvier 2027 · 326–330](../CHAPITRES/326-330.md)
 
 [2 janvier 2027 · 321–325](../CHAPITRES/321-325.md)
 

@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 325 · La première bouchée** · Trois ans avant le double donjon.
+**Chapitre 330 · Les deux échelles** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -171,3 +171,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [321–325](CHAPITRES/321-325.md) · J16, 12 h 03, salon privé du restaurant coréen face à la guilde à Séoul. Choi invite Vlad, recommande le boricha et fait griller le Hanwoo. Aucune boisson commandée par Vlad, première bouchée en attente. Reprendre au menu 325.
+
+
+[326–330](CHAPITRES/326-330.md) · J16, 13 h 44, salle privée de l’Association à Séoul. Six essais comparatifs effectués, E, D, C, B, Yu-ri et Choi. Aucune conversion générale établie. Go accepte un test confidentiel après le départ des volontaires. Tous encore présents, aucune mesure de Go. Reprendre au menu 330.

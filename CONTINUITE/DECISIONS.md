@@ -11,6 +11,9 @@
 | D05 | 318, coffret récupéré et portail refermé | Objet maintenant à l’atelier | Ne pas rejouer le trajet |
 | D06 | 319–320, deux mesures effectuées | Observations historiques conservées | Une mesure ultérieure s’ajoute sans effacer le contexte |
 | D07 | 322–324, accord de Vlad | Yu-ri peut refaire la mesure et venir au rendez-vous | Ne pas rejouer le premier test |
+| D08 | 329–330 | Déjeuner payé par Choi, six essais effectués | Conserver les mesures du matin |
+
+[2 janvier 2027 · 326–330](../CHAPITRES/326-330.md)
 
 [2 janvier 2027 · 321–325](../CHAPITRES/321-325.md)
 

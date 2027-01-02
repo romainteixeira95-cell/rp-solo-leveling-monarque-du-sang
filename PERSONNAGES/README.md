@@ -153,5 +153,7 @@
 | P146 | [Volontaire de rang C pour les mesures](FICHES/P146.md) | Essais de l’Association | À établir | 322–323 |
 | P147 | [Volontaire de rang B pour les mesures](FICHES/P147.md) | Essais de l’Association | À établir | 322–323 |
 | P148 | [Serveuse du salon privé face à la guilde](FICHES/P148.md) | Restaurant | À établir | 324–325 |
+| P149 | [Technicien de l’Association aux relevés locaux](FICHES/P149.md) | Évaluation | À établir | 329 |
+| P150 | [Technicien aux relevés en Arcans](FICHES/P150.md) | Évaluation | À établir | 329 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P149.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P151.
