@@ -1,0 +1,8 @@
+120
+00|Supplément inconnu.
+11|Devis complet signé par la propriétaire.
+00|Accord sur l’examen uniquement.
+00|Accord sur le test uniquement.
+11|Supplément chiffré et travaux expressément autorisés.
+accord de la propriétaire
+8 10 2 4

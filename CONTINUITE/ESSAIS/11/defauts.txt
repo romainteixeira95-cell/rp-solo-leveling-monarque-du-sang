@@ -1,0 +1,10 @@
+1 ignorer la présence de tiers 40
+2 confondre sympathie et autorisation 30
+3 exclure le dernier instant recevable 5
+4 oublier le délai de transmission 20
+5 oublier la diffusion 10
+6 entendre la partie couverte 20
+7 accorder la demande sans prérequis 30
+8 doubler un artisan 15
+9 interrompre sans canal 10
+10 oublier le retrait explicite 10
