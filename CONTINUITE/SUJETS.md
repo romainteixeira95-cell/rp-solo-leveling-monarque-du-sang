@@ -11,7 +11,10 @@
 | S05 | Choi et Vlad, 299–301 | Essai avant discussion du prix | Attendre un accord précis |
 | S06 | Han et Balthazar, 316–318 | Fissure confirmée, garde et lame évaluées | Matériaux et supplément |
 | S07 | Choi et Balthazar, 319 | Unité expliquée, comparaison demandée | Référence interne non révélée |
-| S08 | Yu-ri et Vlad, 320 | Essai après le raid terminé | Répondre à sa demande de nouvel essai |
+| S08 | Yu-ri et Vlad, 320 | Essai après le raid terminé | Accord au 322, attente du nouvel essai |
+| S09 | Vlad et Choi, 325 | Boricha recommandé | Commande en attente |
+
+[2 janvier 2027 · 321–325](../CHAPITRES/321-325.md)
 
 [Table des sujets](../CONTROLES/CONTINUITE.md) · [Contrôles par lot](../CONTROLES/SCENES_ET_CHOIX.md) · [Atelier 316–320](../CHAPITRES/316-320.md) · [Comptes](../PATRIMOINE.md) · [Lois](../ROYAUME.md)
 

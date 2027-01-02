@@ -106,3 +106,6 @@ Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière p
 
 
 [316–320](CHAPITRES/316-320.md) · Épée de Yu-ri achetée 80 M ₩ par elle. Han estime 10 M ₩ pour réparer (1,5 + 5 + 3,5 M). Amélioration non chiffrée, aucun engagement, aucun débit. Instrument transporté à Séoul sans cession.
+
+
+[321–325](CHAPITRES/321-325.md) · 85 033 100 ₩ inchangés. Choi invite au déjeuner. Nomenclature indicative au 324, aucun débit de matériaux pour les trois appareils déjà fabriqués.

@@ -148,5 +148,10 @@
 | P141 | [Mage de feu des essais](FICHES/P141.md) | Essais d’adamantine | Inconnu | 286 |
 | P142 | [Cha Hae-In](FICHES/P142.md) | Athlète | À établir | 302 corrigé |
 | P143 | [Kang Yu-ri](FICHES/P143.md) | Chasseuse blonde | À établir | 302 corrigé |
+| P144 | [Volontaire de rang E pour les mesures](FICHES/P144.md) | Essais de l’Association | À établir | 322–323 |
+| P145 | [Volontaire de rang D pour les mesures](FICHES/P145.md) | Essais de l’Association | À établir | 322–323 |
+| P146 | [Volontaire de rang C pour les mesures](FICHES/P146.md) | Essais de l’Association | À établir | 322–323 |
+| P147 | [Volontaire de rang B pour les mesures](FICHES/P147.md) | Essais de l’Association | À établir | 322–323 |
+| P148 | [Serveuse du salon privé face à la guilde](FICHES/P148.md) | Restaurant | À établir | 324–325 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P144.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P149.

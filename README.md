@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 300 · La première place** · Trois ans avant le double donjon.
+**Chapitre 325 · La première bouchée** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -168,3 +168,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [316–320](CHAPITRES/316-320.md) · J16, 11 h 45, atelier de la guilde à Séoul. Vlad, Balthazar, Han, Choi et Yu-ri. Hae-In partie. Coffret récupéré et ouvert. Yu-ri, mesurée après le raid, aimerait refaire le test reposée. Aucune réponse encore. Reprendre au menu 320.
+
+
+[321–325](CHAPITRES/321-325.md) · J16, 12 h 03, salon privé du restaurant coréen face à la guilde à Séoul. Choi invite Vlad, recommande le boricha et fait griller le Hanwoo. Aucune boisson commandée par Vlad, première bouchée en attente. Reprendre au menu 325.

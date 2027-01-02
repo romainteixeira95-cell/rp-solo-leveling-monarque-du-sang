@@ -12,6 +12,9 @@
 | K06 | Choi | 319–320, lecture traduite puis comparaison orale | Aucune échelle générale des rangs |
 | K07 | Yu-ri | 318–320, estimation entendue et mesure personnelle | Ignore sa mesure au repos |
 | K08 | Vlad | 315, position transmise mentalement puis récupération au 318 | Le canal mental ne renseigne pas tout le groupe |
+| K09 | Vlad | 324, message mental de Balthazar sur la transmission | Aucun témoin présumé |
+
+[2 janvier 2027 · 321–325](../CHAPITRES/321-325.md)
 
 [Table des sujets](../CONTROLES/CONTINUITE.md) · [Contrôles par lot](../CONTROLES/SCENES_ET_CHOIX.md) · [Atelier 316–320](../CHAPITRES/316-320.md) · [Comptes](../PATRIMOINE.md) · [Lois](../ROYAUME.md)
 

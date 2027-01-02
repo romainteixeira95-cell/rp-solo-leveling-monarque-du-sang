@@ -75,3 +75,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [316–320](../CHAPITRES/316-320.md) · J16, 11 h 45, atelier de la guilde à Séoul. Vlad, Balthazar, Han, Choi et Yu-ri. Hae-In partie. Coffret récupéré et ouvert. Yu-ri, mesurée après le raid, aimerait refaire le test reposée. Aucune réponse encore. Reprendre au menu 320. L’Arcan est une unité locale. Ni étalon de Varden divulgué ni conversion entre rangs. Aucun devis complet ni travail commencé.
+
+
+[321–325](../CHAPITRES/321-325.md) · J16, 12 h 03, salon privé du restaurant coréen face à la guilde à Séoul. Choi invite Vlad, recommande le boricha et fait griller le Hanwoo. Aucune boisson commandée par Vlad, première bouchée en attente. Reprendre au menu 325. Association à 13 h 30 pour adapter les unités. Balthazar, Choi, Go, Yu-ri et quatre volontaires E à B attendus. Go disponible jusqu’à 14 h 30, test personnel non confirmé. Katerina à 15 h, deux cristaux demain à 9 h.

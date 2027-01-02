@@ -498,3 +498,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [316–320](../CHAPITRES/316-320.md) · Relecture 316–320 et contrôle indépendant croisé 311–320. Sélections 12345, 12345, 1235, 1234, demande mentale puis 145, 145, 1 et texte puis 23, 125, 345, 2. Contrôle du 320 effectué avant publication. Accord du 316 respecté. Rapports 5 et 4,5, stabilité +0,4 point. Raid antérieur pris en compte, aucune généralisation. Pas de test de Vlad ou Balthazar avec le coffret. Réserve documentaire 301–302 distincte.
+
+
+[321–325](../CHAPITRES/321-325.md) · 2 janvier 2027. Méthode E, référentiel 11e945e2, consignes locales a6d37764. Relecture 321–325. Demande libre, 12345, deux questions, pause sans décompte, 12345 puis 12. Rendez-vous et test personnel de Go distincts. Trois appareils à préparer, aucune livraison. Épée et mesures inchangées. Aucun achat ni commande de boisson. 325 vérifié, prochain double contrôle au 330. Réserve 301–302 maintenue.

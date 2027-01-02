@@ -10,5 +10,8 @@
 | D04 | 269, demande civile de 25 ans | Démarche distincte de l’apparence de 23 ans | Ni papiers délivrés par déduction ni nouvelle filiation |
 | D05 | 318, coffret récupéré et portail refermé | Objet maintenant à l’atelier | Ne pas rejouer le trajet |
 | D06 | 319–320, deux mesures effectuées | Observations historiques conservées | Une mesure ultérieure s’ajoute sans effacer le contexte |
+| D07 | 322–324, accord de Vlad | Yu-ri peut refaire la mesure et venir au rendez-vous | Ne pas rejouer le premier test |
+
+[2 janvier 2027 · 321–325](../CHAPITRES/321-325.md)
 
 [Table des sujets](../CONTROLES/CONTINUITE.md) · [Contrôles par lot](../CONTROLES/SCENES_ET_CHOIX.md) · [Atelier 316–320](../CHAPITRES/316-320.md) · [Comptes](../PATRIMOINE.md) · [Lois](../ROYAUME.md) · [Katerina](../PERSONNAGES/FICHES/P095.md)
