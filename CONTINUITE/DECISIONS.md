@@ -1,0 +1,14 @@
+# Décisions closes et actes sans retour
+
+[Tableau](README.md) · [Reprise unique](../REPRISE.md) · [Consignes](../AGENTS.md)
+
+| Code | Fait daté | Portée | À protéger |
+|---|---|---|---|
+| D01 | Ch. 56, levée du sceau et fermeture du portail rouge | Événement accompli | Aucun retour au scellement initial par simple reprise |
+| D02 | 203–204, Țepeș choisi | Vlad et ses treize enfants | Ne pas redemander le nom |
+| D03 | 226, portrait transmis à Katerina | Envoi privé accompli | Aucun droit de publication |
+| D04 | 269, demande civile de 25 ans | Démarche distincte de l’apparence de 23 ans | Ni papiers délivrés par déduction ni nouvelle filiation |
+| D05 | 318, coffret récupéré et portail refermé | Objet maintenant à l’atelier | Ne pas rejouer le trajet |
+| D06 | 319–320, deux mesures effectuées | Observations historiques conservées | Une mesure ultérieure s’ajoute sans effacer le contexte |
+
+[Table des sujets](../CONTROLES/CONTINUITE.md) · [Contrôles par lot](../CONTROLES/SCENES_ET_CHOIX.md) · [Atelier 316–320](../CHAPITRES/316-320.md) · [Comptes](../PATRIMOINE.md) · [Lois](../ROYAUME.md) · [Katerina](../PERSONNAGES/FICHES/P095.md)

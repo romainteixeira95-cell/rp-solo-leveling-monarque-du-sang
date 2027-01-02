@@ -1,0 +1,18 @@
+# Conversations à retrouver avant de les relancer
+
+[Tableau](README.md) · [Reprise unique](../REPRISE.md) · [Consignes](../AGENTS.md)
+
+| Code | Interlocuteurs | Acquis | Suite légitime |
+|---|---|---|---|
+| S01 | Go et Vlad, 203–204 et 219–220 | Patronyme et ressemblance abordés | Conséquence administrative nouvelle |
+| S02 | Go, Katerina, 245 | Présentation déjà établie | Ne pas simuler une découverte |
+| S03 | Katerina et Vlad, 221–230 | Demande puis réception du portrait | Préserver le caractère privé |
+| S04 | Famille, 250–251 | Film terminé | Autre dessin animé distinct |
+| S05 | Choi et Vlad, 299–301 | Essai avant discussion du prix | Attendre un accord précis |
+| S06 | Han et Balthazar, 316–318 | Fissure confirmée, garde et lame évaluées | Matériaux et supplément |
+| S07 | Choi et Balthazar, 319 | Unité expliquée, comparaison demandée | Référence interne non révélée |
+| S08 | Yu-ri et Vlad, 320 | Essai après le raid terminé | Répondre à sa demande de nouvel essai |
+
+[Table des sujets](../CONTROLES/CONTINUITE.md) · [Contrôles par lot](../CONTROLES/SCENES_ET_CHOIX.md) · [Atelier 316–320](../CHAPITRES/316-320.md) · [Comptes](../PATRIMOINE.md) · [Lois](../ROYAUME.md)
+
+Cette vue complète la table historique. Pour chaque sujet, chercher aussi les alias et les formulations équivalentes dans les chapitres.

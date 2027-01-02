@@ -1,0 +1,25 @@
+REPRISE|11 h 45|Horloge|J16 à 11 h 45|J16 à 11 h 28
+REPRISE|Hae-In partie|Présences|Hae-In a quitté le groupe|Hae-In écoute les mesures
+REPRISE|Coffret récupéré|Coffret|ouvert à l’atelier|encore aux forges royales
+CHAPITRES/316-320|Choix 2 uniquement|Menu 319|seul le deuxième choix est joué|le premier choix est aussi joué
+REPRISE|Aucune réponse encore|Essai au repos|demande en attente|nouveau rendez-vous accepté
+CHAPITRES/316-320|10 000 000|Réparation|dix millions de wons hors amélioration|supplément inclus
+CHAPITRES/316-320|définitivement mon accord|Yu-ri|attend le coût supplémentaire|autorise les travaux
+CHAPITRES/316-320|37 290|Réserve de Yu-ri|37 290 Ar après le raid|37 290 Ar à pleine forme
+CHAPITRES/316-320|186 450|Réserve de Choi|186 450 Ar|186 450 Ar par seconde
+CHAPITRES/316-320|99,1|Stabilité|Yu-ri devance Choi de 0,4 point|Choi devance Yu-ri
+CONTROLES/CONTINUITE|Ni étalon|Confidentialité|comparaison interne non divulguée|référence royale rendue publique
+PERSONNAGES/FICHES/P142|Athlète non éveillée|Cha Hae-In|sportive avec un sac|chasseuse en armure
+PERSONNAGES/FICHES/P143|rouge et blanche|Kang Yu-ri|épée fissurée et armure|sportive non éveillée
+REPRISE|hypnose par le regard|Influence|fascination possible sans obéissance|amour et obéissance garantis
+REPRISE|cinq fours|Production|cinq avec le prototype|six avec le prototype
+REPRISE|500 ordinaires|Dotation|2 500 prévus au total|2 500 déjà livrés
+PATRIMOINE|85 033 100|Solde|85 033 100 ₩|1 585 033 100 ₩
+PATRIMOINE|ni exclusivité|Priorité de Choi|priorité sans vente|exclusivité acquise
+CONTROLES/SCENES_ET_CHOIX|demande commerciale|Délai|trois jours demandés|trois jours accordés
+CONTROLES/CONTINUITE|sur les papiers|Famille|treize enfants réels|seulement deux enfants réels
+REPRISE|23 ans|Portrait|23 ans apparents|50 ans permanents
+AGENTS|aucun cheval|Varden|cerfs spectraux|chevaux de trait
+AGENTS|cinq choix|Options en jeu|cinq au plus et réponse libre à part|six numéros
+REPRISE|prochaine au 325|Sauvegarde|prochaine au 325|prochaine au 321
+CONTROLES/SCENES_ET_CHOIX|originaux 301–302 incomplets|Archives|texte partiel|mot à mot certifié

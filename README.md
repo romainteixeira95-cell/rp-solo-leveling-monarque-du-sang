@@ -1,5 +1,7 @@
 # Solo Leveling · Le Monarque du Sang
 
+[Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
+
 **Chapitre 300 · La première place** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)

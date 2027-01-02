@@ -68,3 +68,12 @@ Appliquer la directive 214 avant de rédiger puis sur le brouillon final. Lire [
 Pour chaque réplique factuelle, découverte, déplacement, plaisanterie et option, identifier en privé le dernier état, sa source, qui le connaît et ce qui change. Écarter toute redite déguisée. Résumer les formalités déjà convenues et ne jouer que les conséquences ou décisions ouvertes. Une option écartée, un projet et une action accomplie ont des statuts distincts. Aucune première rencontre ni première révélation par simple absence d’une mention dans une synthèse.
 
 Avant envoi, confronter le texte et chaque option aux choix exacts, à l’heure, au lieu, aux présences, aux promesses, aux objets et aux comptes. Corriger le brouillon avant publication. Si un détail reste incertain, l’omettre si possible. À la sauvegarde, actualiser la table des sujets, les fiches et la reprise avec les références des changements. Lors des contrôles périodiques, vérifier aussi les antécédents hors du lot. Rester en pause pendant le HRP sans publier de scène ni de choix.
+
+
+## Méthode E renforcée · migration documentaire du 2 janvier 2027
+
+Lire le [Tableau de continuité et contrôles](CONTINUITE/README.md) avec la reprise et les consignes ci-dessus. [Version de référence contrôlée](https://github.com/romainteixeira95-cell/referentiels-rp/blob/45d6808c41d200e808441f5725b4011edfb1c7f5/METHODE_E.md). Comparer les évolutions de main aux choix locaux avant application. Le guide en 41 sections complète les règles locales.
+
+Avant chaque réponse, identifier le mode et le dernier acte, vérifier la source décisive et les corrections, isoler ce que chacun sait, résoudre seulement les tentatives effectivement choisies puis contrôler conséquences et options. Un acquis reste acquis. Une innovation demande un apprentissage. Vérifier les obstacles réels sans imposer de victoire, de défaite ni de coût arbitraire. Ne pas décider des engagements majeurs du joueur.
+
+À chaque sauvegarde, actualiser la vue et les lignes affectées avec preuve datée. Garder REPRISE.md comme seul point actif. Si une contradiction décisive subsiste, suspendre uniquement la conséquence litigieuse. Appliquer le [contrôle des audits](CONTINUITE/AUDITS.md). Exclure CONTINUITE/ESSAIS de toute recherche narrative et de toute mémoire de personnage. Les archives, variantes et expériences ne donnent aucun droit en jeu.
