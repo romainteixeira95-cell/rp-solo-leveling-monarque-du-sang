@@ -169,5 +169,12 @@
 | P162 | [Volontaire A · moyenne haute](FICHES/P162.md) | Association | À établir | 335 |
 | P163 | [Responsable du personnel de la guilde](FICHES/P163.md) | Association | À établir | 333 |
 | P164 | [Sung Jinah](FICHES/P164.md) | Sœur de Jinwoo, évoquée | À établir | Nommée au 343 |
+| P165 | [Chauffeur du taxi vers Hongdae](FICHES/P165.md) | Séoul | Inconnu | 384 |
+| P166 | [Première passante de Hongdae](FICHES/P166.md) | Séoul | Inconnu | 384 |
+| P167 | [Seconde passante de Hongdae](FICHES/P167.md) | Séoul | Inconnu | 384 |
+| P168 | [Passant attiré par Morgana à Hongdae](FICHES/P168.md) | Séoul | Inconnu | 384 |
+| P169 | [Ami du passant de Hongdae](FICHES/P169.md) | Séoul | Inconnu | 384 |
+| P170 | [Passant en veste en jean](FICHES/P170.md) | Séoul | Inconnu | 385 |
+| P171 | [Passante au béret rouge](FICHES/P171.md) | Séoul | Inconnu | 385 |
 
-Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P165.
+Les treize profils ont été validés intégralement le 30 décembre 2026. Le prochain identifiant disponible est P172.

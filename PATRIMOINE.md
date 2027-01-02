@@ -124,3 +124,6 @@ Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière p
 
 
 [366–370](CHAPITRES/366-370.md) · Écoles à comparer. Devis, avance et acompte évoqués uniquement. Aucun engagement financier, aucune nouvelle vente.
+
+
+[381–385](CHAPITRES/381-385.md) · Taxi jusqu’à Hongdae. Tarif et paiement non documentés, aucun montant inventé.

@@ -114,3 +114,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [376–380](../CHAPITRES/376-380.md) · Pari E24. Le regard vers le pin précède le départ. Tenue P096 inchangée depuis le 373. Suggestion de style, pas d’achat.
+
+
+[381–385](../CHAPITRES/381-385.md) · Pari E24 commencé, jeu de bluff. Vlad fait perdre le compte à Morgana sans se retourner. Aucune victoire.

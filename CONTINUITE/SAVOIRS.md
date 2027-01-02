@@ -29,6 +29,9 @@
 | K22 | Évangéline | 370, demande de renseignements scolaires | Aucun mandat de dépense ou de création de société |
 | K23 | Vlad | Morgana prétend que quelqu’un s’est retourné | Plaisanterie du pin au 376 |
 | K24 | Morgana | 380, Vlad évoque le goût d’Alaric pour le patinage | Aucun autre élément de leur conversation privée transmis |
+| K25 | Vlad | P171 a complimenté le manteau de Morgana | Seule Morgana affirme qu’elle s’est retournée |
+
+[2 janvier 2027 · 381–385](../CHAPITRES/381-385.md)
 
 [2 janvier 2027 · 376–380](../CHAPITRES/376-380.md)
 

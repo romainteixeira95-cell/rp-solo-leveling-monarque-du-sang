@@ -2,7 +2,7 @@
 
 [Tableau de continuité et contrôles](CONTINUITE/README.md) · Les essais restent hors récit.
 
-**Chapitre 380 · Une touche de dentelle** · Trois ans avant le double donjon.
+**Chapitre 385 · Une longueur d’avance** · Trois ans avant le double donjon.
 
 [Reprise active](REPRISE.md) · [Contrôle des scènes et des choix](CONTROLES/SCENES_ET_CHOIX.md) · [Vlad, Monarque du Sang](PERSONNAGES/FICHES/P000.md) · [Toutes les fiches](PERSONNAGES/README.md) · [Galerie](PERSONNAGES/GALERIE.md)
 
@@ -207,3 +207,6 @@ Les fiches distinguent les décisions du joueur des propositions de création. L
 
 
 [376–380](CHAPITRES/376-380.md) · Une touche de dentelle · J16, 21 h 13.
+
+
+[381–385](CHAPITRES/381-385.md) · Une longueur d’avance · J16, 22 h 05.

@@ -2,15 +2,15 @@
 
 [Reprise active](../REPRISE.md) · [Conduite](../AGENTS.md) · [Sources de la migration](https://github.com/romainteixeira95-cell/rp-solo-leveling-monarque-du-sang/tree/8457330bbae2a7a058bfff31d42b12e8c68b8bbc)
 
-**Vlad · J16, 21 h 13 · Belvédère** — [Chapitre 380 et menu ouvert](../CHAPITRES/376-380.md). Choix 2, 3, 4 et suggestion gothique.
+**Vlad · J16, 22 h 05 · Hongdae** — [Chapitre 385 et menu ouvert](../CHAPITRES/381-385.md). Choix 2 à 5.
 
-| À vérifier | État au 380 |
+| À vérifier | État au 385 |
 |---|---|
-| Présences | Vlad et Morgana seuls. Pari accepté, jeu en attente. Taxi non commandé. Tenue assortie proposée. |
+| Présences | Vlad et Morgana, rue piétonne. Environ 200 m restants, aucun regard en arrière. |
 | Mesures | Six essais initiaux et onze complémentaires. P152 rectifié à 48 Ar, 4 Ar/s et 89,4 %. Manquent E max., D min., C moyenne haute et max., B min. et max., A min., moyenne basse et max. Aucune conversion générale. |
-| Argent | 85 033 100 ₩ documentés. Nero annonce 13 500 ₩, source à identifier. Équipement donné à Jinwoo. Rémunération des essais à fixer. |
+| Argent | 85 033 100 ₩ documentés avant taxi, tarif inconnu. Nero annonce 13 500 ₩, source à identifier. Équipement donné à Jinwoo. Rémunération des essais à fixer. |
 | Agenda | Go propose demain pour son test privé, horaire à confirmer. Randonnée J18 à l’aube avec Sigrid, dessin de Lilith à terminer, écoles à comparer, patinage non décidé, deux cristaux demain à 9 h. |
-| Cycles | Sauvegarde et relecture 5/5, double contrôle 10/10, audit 30/50. Prochaines bornes 385, 390 et 400. [Réserve 301–302](../CONTROLES/AUDIT-350.md) maintenue. |
+| Cycles | Sauvegarde et relecture 5/5, double contrôle 5/10, audit 35/50. Prochaines bornes 390 et 400. [Réserve 301–302](../CONTROLES/AUDIT-350.md) maintenue. |
 
 [Table des sujets](../CONTROLES/CONTINUITE.md) · [Contrôles par lot](../CONTROLES/SCENES_ET_CHOIX.md) · [Atelier 316–320](../CHAPITRES/316-320.md) · [Comptes](../PATRIMOINE.md) · [Lois](../ROYAUME.md)
 

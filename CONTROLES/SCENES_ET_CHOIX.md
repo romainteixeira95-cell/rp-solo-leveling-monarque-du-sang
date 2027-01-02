@@ -537,3 +537,6 @@ Contrôle de structure des 65 archives, 50 titres du cycle, 142 identifiants et 
 
 
 [376–380](../CHAPITRES/376-380.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Double contrôle 371–380. Archives et fil comparés, contrôle indépendant du scénario et relecture finale MJ concordants. 125, 1 et question, 13, 123 et portrait, compliment et 124, 24, 134, 3 et réplique, 14, 234 et suggestion. Le souhait reste inconnu, la défaite volontaire hypothétique. Ni taxi ni achat ni début du jeu. Vêtements de Varden distingués de la tenue terrestre. Réserve 301–302 maintenue.
+
+
+[381–385](../CHAPITRES/381-385.md) · 2 janvier 2027 · Relecture des cinq scènes et menus. Réponse libre, réplique et baiser, 1245 et illustration hors compteur, 45, 2345. Trajet 21 h 31 + 32 min = 22 h 03. Tenues gothiques seulement évoquées. Réactions variables, aucune hypnose. Ligne franchie au 385, issue ouverte. Réserve 301–302 maintenue.

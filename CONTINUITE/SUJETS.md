@@ -25,7 +25,10 @@
 | S19 | 361–365 | Journées racontées, photos montrées, avis sur Terre | Croquis remis au 366 |
 | S20 | 368–370 | Aspirations des Treize et des Roses, commerce sur commande envisagé | Randonnée confirmée au 372 |
 | S21 | 374–375 | Jeu des regards expliqué | Pari accepté au 377 |
-| S22 | 379–380 | Liberté, enfants, monde changé et style gothique | Morgana demande à choisir une tenue assortie pour Vlad |
+| S22 | 379–380 | Liberté, enfants, monde changé et style gothique | Vlad accepte au 381, aucun achat |
+| S23 | 383–385 | Bar repéré sur téléphone, pari commencé | Pas de visite convenue, souhait non révélé |
+
+[2 janvier 2027 · 381–385](../CHAPITRES/381-385.md)
 
 [2 janvier 2027 · 376–380](../CHAPITRES/376-380.md)
 

@@ -1275,3 +1275,6 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 
 [371–375](../CHAPITRES/371-375.md) · [Morgana en pied au 374](../PERSONNAGES/IMAGES/Morgana-374.png) · Tenue terrestre de soirée, d’après la deuxième Rose du portrait de groupe.
+
+
+[381–385](../CHAPITRES/381-385.md) · [Vlad et Morgana au 383](../PERSONNAGES/IMAGES/Vlad-Morgana-383.png) · Devant la résidence, tenues contemporaines. P165–P171 sans portrait.
