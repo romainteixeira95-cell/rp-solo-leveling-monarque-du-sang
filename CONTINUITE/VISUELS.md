@@ -768,6 +768,8 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 
 ## P095 · Katerina
 
+[349–350](../CHAPITRES/346-350.md) · Robe portefeuille bleu nuit légèrement fendue, ceinture assortie avec chauve-souris brodée au fil d’argent sous le nœud, cuissardes noires à talons fins et pendentif rubis. Cette tenue prévaut pour la sortie.
+
 [Fiche source](../PERSONNAGES/FICHES/P095.md) · Vampire de sang pur adulte · 28 ans en apparence · 1,78 m. Âge réel inconnu.  Cheveux bordeaux, yeux rubis, robe écarlate, cuissardes noires ornées d’or. Canines fines visibles et ongles courts pointus. Longues ondulations bordeaux, corsage brodé d’or et pendentif rubis. Silhouette élancée, poitrine généreuse. Sur le portrait, 1ᵉ en partant de la gauche.
 
 **Référence** — [Portrait validé](../PERSONNAGES/IMAGES/Roses-de-Varden.png) · position 1 depuis la gauche · [prêt de vêtements](../PERSONNAGES/IMAGES/Roses-246.png)
@@ -1213,6 +1215,8 @@ Une fiche par identifiant. Les portraits ne figent ni la pose ni l’expression.
 [Fiche](../PERSONNAGES/FICHES/P151.md) · Aucun portrait validé. Apparence non établie.
 
 ## P152 · Sung Jinwoo
+
+[346–349](../CHAPITRES/346-350.md) · Veste noire ajustée et protections passives. La veste brune est écartée. Ne pas présumer que tout le lot est porté après rangement.
 
 [Fiche](../PERSONNAGES/FICHES/P152.md) · [336 corrigé](../CHAPITRES/336.md). Mince, traits juvéniles, cheveux noirs en bataille. Aucune apparence ultérieure. Aucun portrait local validé.
 

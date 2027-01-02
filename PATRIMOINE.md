@@ -115,3 +115,6 @@ Besoins prévisionnels. Aucun prélèvement constaté. Si la dotation entière p
 
 
 [341–345](CHAPITRES/341-345.md) · Balthazar apporte la sélection du 344 et ses outils. Deux épées sur la table, aucune cession ou dépense. Solde inchangé.
+
+
+[346–350](CHAPITRES/346-350.md) · D13, don au 348. Une épée courte choisie, paire de dagues, veste noire ajustée, protège-bras, jambières et bottes. Valeur estimée par Choi 95 M ₩. Veste brune, seconde épée et outils exclus. Aucun mouvement de trésorerie, solde 85 033 100 ₩. E16 non chiffré, aucun versement.

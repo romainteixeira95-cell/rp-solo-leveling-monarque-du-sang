@@ -18,7 +18,10 @@
 | S12 | 334–335 | Confidentialité proposée, compatibilité à mesurer arme en main | Aucun essai d’arme réalisé |
 | S13 | Vlad et Jinwoo, 336 | Salutation et présentation de Jinwoo | Présentations terminées au 337 |
 | S14 | 337–340 | Métier, famille, risques, revenus et équipement de Jinwoo abordés | Épées présentées au 345 |
-| S15 | 343–345 | Familles et âge de Jinwoo abordés | Jinwoo attend de pouvoir soupeser les armes |
+| S15 | 343–345 | Familles et âge de Jinwoo abordés | Essais et remise réalisés aux 346–348 |
+| S16 | 349–350 | Tissu bleu nuit choisi la veille, explication de la ceinture | Défi de dessin en cours |
+
+[2 janvier 2027 · 346–350](../CHAPITRES/346-350.md)
 
 [2 janvier 2027 · 341–345](../CHAPITRES/341-345.md)
 

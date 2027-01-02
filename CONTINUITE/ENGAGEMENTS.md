@@ -6,7 +6,7 @@
 |---|---|---|---|
 | E01 | Politique, royaume | Neutralité et lois de Varden | Aucun accès collectif par le portail du 318. Consentement requis pour vampiriser |
 | E02 | Famille, 269 | Treize enfants informés du projet civil | Onze présentés comme fratrie sur les papiers seulement |
-| E03 | Personnel, J16 | Sortie à deux avec Katerina prévue à 15 h | Aucune promesse sentimentale supplémentaire |
+| E03 | Personnel, J16 | Sortie commencée à 15 h au 349 | Aucune promesse sentimentale supplémentaire |
 | E04 | Commerce, 299–310 | Choi prioritaire, 1,5 Md ₩ envisagé pour le premier | Ni exclusivité, ni vente, ni délai de trois jours accepté |
 | E05 | Production | Cinq fours dont le prototype, 500 ordinaires gratuits par unité | 2 500 prévus, aucun débit par anticipation |
 | E06 | Épée, 318 | Estimation de 10 M ₩ hors amélioration | Supplément et accord définitif requis. Cadeau non choisi |
@@ -17,8 +17,12 @@
 | E11 | Go, 330 | Accepte après le départ des volontaires | Confidentialité, demain proposé au 341 sans confirmation |
 | E12 | Go et Balthazar, 334 | Prêt proposé d’un appareil coréen | Effacement préalable, aucun transfert |
 | E13 | 332–334 | Invitations S en préparation, Choi sollicite sa guilde, Yu-ri rédige | Aucun autre accord établi |
-| E14 | P152, 340 | Accepte de rester quelques minutes après Go | Aucun essai ni échange de coordonnées accepté |
+| E14 | P152, 340 | Accepte de rester quelques minutes après Go | Essais acceptés et contacts échangés ensuite au 348 |
 | E15 | 342–345 | Ordre de récupération exécuté | Matériel présenté, aucune cession |
+| E16 | 348–349 | Essais rémunérés, messages et photos, sans risque supplémentaire | Montant, fréquence et versement en suspens |
+| E17 | 350, Katerina | Propose de confectionner la pièce si elle reconnaît le dessin | Aucun dessin encore réalisé |
+
+[2 janvier 2027 · 346–350](../CHAPITRES/346-350.md)
 
 [2 janvier 2027 · 341–345](../CHAPITRES/341-345.md)
 

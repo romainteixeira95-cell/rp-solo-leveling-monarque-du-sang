@@ -93,3 +93,6 @@ J16, 10 h 48 à Séoul. Vlad, Choi et Park dans la salle d’essais réservée j
 
 
 [341–345](../CHAPITRES/341-345.md) · J16, 14 h 37, Association à Séoul. Balthazar revenu par portail discret avec les équipements et ses outils. Passage refermé. Deux épées courtes au fourreau sur la table. Jinwoo demande la permission de les prendre en main. Aucune réponse, aucun essai, prêt, don ou achat. Reprendre au menu 345.
+
+
+[346–350](../CHAPITRES/346-350.md) · J16, 15 h 02, Séoul. Vlad et Katerina sur la banquette arrière de la berline noire en mouvement. Baiser partagé. Ceinture assortie cousue par Katerina, chauve-souris argentée sous le nœud. Tissu sur le genou de Vlad, craie tendue, défi de dessin sans réponse. Destination inconnue. Reprendre au menu 350.

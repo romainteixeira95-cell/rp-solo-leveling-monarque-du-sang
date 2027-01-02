@@ -16,6 +16,9 @@
 | D10 | Accord HRP au 336 | P152 désigne Jinwoo dès le 334 | Autres valeurs et compteurs préservés |
 | D11 | 339 | Balthazar a examiné l’épée et l’a rendue à son propriétaire | Aucune réparation ni remise de pièce |
 | D12 | 342 et 345 | Aller et retour de Balthazar accomplis | Deux portails fermés |
+| D13 | 348 | Don du lot sélectionné à Jinwoo, coordonnées échangées | Pas de remboursement ni de second transfert |
+
+[2 janvier 2027 · 346–350](../CHAPITRES/346-350.md)
 
 [2 janvier 2027 · 341–345](../CHAPITRES/341-345.md)
 
